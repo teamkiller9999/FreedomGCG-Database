@@ -7584,7 +7584,7 @@
     "updated_at": "2026-07-10",
     "card_no": "GD05-073",
     "title_jp": "GD05-073 アルトロンガンダム（EW版）",
-    "question_jp": "この効果はレストの〔プリベンター〕/〔Gチーム〕の自分のリンクユニットがいないときでも、この効果で選べる自分のユニットがいれば選ばなければいけませんか？",
+    "question_jp": "この効果で選んだユニットは、「GD01-121 空中換装」の【バースト】で発動した【メイン】の効果ではアクティブになりますか？",
     "answer_jp": "はい、アクティブになります。指定されたターンのスタートフェイズにアクティブにならないだけで、別のフェイズに効果でアクティブにするのは有効です。",
     "title_en": "GD05-073 Altron Gundam (EW)",
     "question_en": "Does the Unit chosen by this effect get set as active by the 【Main】 effect on GD01-121 Midair Modifications after that card's 【Burst】 effect activates it?",

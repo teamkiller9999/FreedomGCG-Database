@@ -1,0 +1,502 @@
+[
+  {
+    "jp": "CB",
+    "en": "CB",
+    "zh-tw": "CB",
+    "zh-cn": "CB",
+    "th": "CB",
+    "zh-hk": "CB",
+    "link_trait_id": "001",
+    "order": "001"
+  },
+  {
+    "jp": "Gチーム",
+    "en": "G Team",
+    "zh-tw": "G小隊",
+    "zh-cn": "G小队",
+    "th": "ทีม G",
+    "zh-hk": "G小隊",
+    "link_trait_id": "002",
+    "order": "002"
+  },
+  {
+    "jp": "OZ",
+    "en": "OZ",
+    "zh-tw": "OZ",
+    "zh-cn": "OZ",
+    "th": "OZ",
+    "zh-hk": "OZ",
+    "link_trait_id": "003",
+    "order": "003"
+  },
+  {
+    "jp": "WB隊",
+    "en": "White Base Team",
+    "zh-tw": "WB隊",
+    "zh-cn": "WB隊",
+    "th": "หน่วยไวท์เบส",
+    "zh-hk": "WB隊",
+    "link_trait_id": "004",
+    "order": "004"
+  },
+  {
+    "jp": "Xラウンダー",
+    "en": "X-Rounder",
+    "zh-tw": "X行者",
+    "zh-cn": "X-Rounder",
+    "th": "เอ็กซ์ราวเดอร์",
+    "zh-hk": "X行者",
+    "link_trait_id": "005",
+    "order": "005"
+  },
+  {
+    "jp": "アスノ家",
+    "en": "Asuno Family",
+    "zh-tw": "明日野家",
+    "zh-cn": "明日野家",
+    "th": "ตระกูลอาซุโนะ",
+    "zh-hk": "明日野家",
+    "link_trait_id": "006",
+    "order": "006"
+  },
+  {
+    "jp": "アルビオン隊",
+    "en": "Albion Squad",
+    "zh-tw": "亞爾比翁隊",
+    "zh-cn": "阿尔比恩队",
+    "th": "หน่วยอัลเบียน",
+    "zh-hk": "亞爾比翁隊",
+    "link_trait_id": "007",
+    "order": "007"
+  },
+  {
+    "jp": "エゥーゴ",
+    "en": "AEUG",
+    "zh-tw": "幽谷",
+    "zh-cn": "奥古",
+    "th": "เอวโก้",
+    "zh-hk": "奧干",
+    "link_trait_id": "008",
+    "order": "008"
+  },
+  {
+    "jp": "オペレーション・メテオ",
+    "en": "Operation Meteor",
+    "zh-tw": "流星作戰",
+    "zh-cn": "流星作战",
+    "th": "โอเปอเรชั่นเมเทโอ",
+    "zh-hk": "流星作戰",
+    "link_trait_id": "009",
+    "order": "009"
+  },
+  {
+    "jp": "オーブ",
+    "en": "Orb",
+    "zh-tw": "歐普",
+    "zh-cn": "奥布",
+    "th": "ออร์บ",
+    "zh-hk": "奧布",
+    "link_trait_id": "010",
+    "order": "010"
+  },
+  {
+    "jp": "ガンダムチーム",
+    "en": "Gundam Team",
+    "zh-tw": "高達小隊",
+    "zh-cn": "高达小队",
+    "th": "กันดั้มทีม",
+    "zh-hk": "高達小隊",
+    "link_trait_id": "011",
+    "order": "011"
+  },
+  {
+    "jp": "ガンダムファイター",
+    "en": "Gundam Fighter",
+    "zh-tw": "高達鬥士",
+    "zh-cn": "高达斗士",
+    "th": "กันดั้มไฟท์เตอร์",
+    "zh-hk": "高達鬥士",
+    "link_trait_id": "012",
+    "order": "012"
+  },
+  {
+    "jp": "ギャラルホルン",
+    "en": "Gjallarhorn",
+    "zh-tw": "末日號角士官",
+    "zh-cn": "加拉尔霍恩",
+    "th": "กาลาร์ฮอร์น",
+    "zh-hk": "末日號角",
+    "link_trait_id": "013",
+    "order": "013"
+  },
+  {
+    "jp": "クラン",
+    "en": "Clan",
+    "zh-tw": "戰團",
+    "zh-cn": "军团",
+    "th": "แคลน",
+    "zh-hk": "軍團",
+    "link_trait_id": "014",
+    "order": "014"
+  },
+  {
+    "jp": "コーディネイター",
+    "en": "Coordinator",
+    "zh-tw": "調整者",
+    "zh-cn": "调整者",
+    "th": "โคออร์ดิเนเตอร์",
+    "zh-hk": "調整者",
+    "link_trait_id": "015",
+    "order": "015"
+  },
+  {
+    "jp": "サイクロプス隊",
+    "en": "Cyclops Team",
+    "zh-tw": "獨眼巨人隊",
+    "zh-cn": "独眼巨人队",
+    "th": "หน่วยไซคลอปส์",
+    "zh-hk": "獨眼巨人隊",
+    "link_trait_id": "016",
+    "order": "016"
+  },
+  {
+    "jp": "ザフト",
+    "en": "ZAFT",
+    "zh-tw": "札夫特",
+    "zh-cn": "扎夫特",
+    "th": "ซาฟท์",
+    "zh-hk": "札夫特",
+    "link_trait_id": "017",
+    "order": "017"
+  },
+  {
+    "jp": "シュラク隊",
+    "en": "Shrike Team",
+    "zh-tw": "伯勞隊",
+    "zh-cn": "修拉克队",
+    "th": "หน่วยไชรค์",
+    "zh-hk": "伯勞隊",
+    "link_trait_id": "018",
+    "order": "018"
+  },
+  {
+    "jp": "ジオン",
+    "en": "Zeon",
+    "zh-tw": "吉翁",
+    "zh-cn": "吉翁",
+    "th": "ซีอ้อน",
+    "zh-hk": "自護",
+    "link_trait_id": "019",
+    "order": "019"
+  },
+  {
+    "jp": "ジュピトリス",
+    "en": "Jupitris",
+    "zh-tw": "丘比特里斯號",
+    "zh-cn": "朱庇特利斯",
+    "th": "จูปิทริส",
+    "zh-hk": "朱比多利斯",
+    "link_trait_id": "020",
+    "order": "020"
+  },
+  {
+    "jp": "ジージェネ",
+    "en": "G Generation",
+    "zh-tw": "G世代",
+    "zh-cn": "G世代",
+    "th": "จีเจน",
+    "zh-hk": "G世代",
+    "link_trait_id": "021",
+    "order": "021"
+  },
+  {
+    "jp": "ティターンズ",
+    "en": "Titans",
+    "zh-tw": "泰坦斯",
+    "zh-cn": "提坦斯",
+    "th": "ทิทานส์",
+    "zh-hk": "泰坦斯",
+    "link_trait_id": "022",
+    "order": "022"
+  },
+  {
+    "jp": "テイワズ",
+    "en": "Teiwaz",
+    "zh-tw": "迪瓦茲",
+    "zh-cn": "迪瓦兹",
+    "th": "เทวาซ",
+    "zh-hk": "迪瓦茲",
+    "link_trait_id": "023",
+    "order": "023"
+  },
+  {
+    "jp": "デラーズ・フリート",
+    "en": "Delaz Fleet",
+    "zh-tw": "迪拉茲艦隊",
+    "zh-cn": "迪拉兹舰队",
+    "th": "เดลาส ฟลีท",
+    "zh-hk": "迪拉茲艦隊",
+    "link_trait_id": "024",
+    "order": "024"
+  },
+  {
+    "jp": "トリニティ",
+    "en": "Trinity",
+    "zh-tw": "崔尼提",
+    "zh-cn": "特里尼迪",
+    "th": "ทรินิตี้",
+    "zh-hk": "三位一體",
+    "link_trait_id": "025",
+    "order": "025"
+  },
+  {
+    "jp": "ニュータイプ",
+    "en": "Newtype",
+    "zh-tw": "新人類",
+    "zh-cn": "新人类",
+    "th": "นิวไทป์",
+    "zh-hk": "新人類",
+    "link_trait_id": "026",
+    "order": "026"
+  },
+  {
+    "jp": "ネオ・ジオン",
+    "en": "Neo Zeon",
+    "zh-tw": "新吉翁",
+    "zh-cn": "新吉翁",
+    "th": "นีโอ・ซีอ้อน",
+    "zh-hk": "新自護",
+    "link_trait_id": "027",
+    "order": "027"
+  },
+  {
+    "jp": "バルチャー",
+    "en": "Vulture",
+    "zh-tw": "禿鷹",
+    "zh-cn": "猎鹰",
+    "th": "กลุ่มวัลเจอร์",
+    "zh-hk": "禿鷹",
+    "link_trait_id": "028",
+    "order": "028"
+  },
+  {
+    "jp": "フォルドの夜明け",
+    "en": "Dawn of Fold",
+    "zh-tw": "弗德之黎明",
+    "zh-cn": "弗尔德的黎明",
+    "th": "รุ่งอรุณแห่งโฟลด์",
+    "zh-hk": "弗魯德之黎明",
+    "link_trait_id": "029",
+    "order": "029"
+  },
+  {
+    "jp": "プリベンター",
+    "en": "Preventer",
+    "zh-tw": "預防者",
+    "zh-cn": "预防者",
+    "th": "พรีเวนเตอร์",
+    "zh-hk": "預防者",
+    "link_trait_id": "030",
+    "order": "030"
+  },
+  {
+    "jp": "マグアナック隊",
+    "en": "Maganac Corps",
+    "zh-tw": "馬格亞那克隊",
+    "zh-cn": "马格亚那克队",
+    "th": "หน่วยแม็กกาแน็ค",
+    "zh-hk": "馬格亞那克隊",
+    "link_trait_id": "031",
+    "order": "031"
+  },
+  {
+    "jp": "マフティー",
+    "en": "Mafty",
+    "zh-tw": "馬法狄",
+    "zh-cn": "马夫蒂",
+    "th": "มาฟตี้",
+    "zh-hk": "馬法堤",
+    "link_trait_id": "032",
+    "order": "032"
+  },
+  {
+    "jp": "ミネルバ隊",
+    "en": "Minerva Squad",
+    "zh-tw": "智慧女神號隊",
+    "zh-cn": "密涅瓦队",
+    "th": "กองยานมิเนอร์วา",
+    "zh-hk": "密涅瓦隊",
+    "link_trait_id": "033",
+    "order": "033"
+  },
+  {
+    "jp": "ミリシャ",
+    "en": "Militia",
+    "zh-tw": "民兵團",
+    "zh-cn": "民兵团",
+    "th": "มิลิชา",
+    "zh-hk": "民兵團",
+    "link_trait_id": "034",
+    "order": "034"
+  },
+  {
+    "jp": "ムーンレィス",
+    "en": "Moonrace",
+    "zh-tw": "月之民",
+    "zh-cn": "月之民",
+    "th": "มูนเรซ",
+    "zh-hk": "月之民",
+    "link_trait_id": "035",
+    "order": "035"
+  },
+  {
+    "jp": "リガ・ミリティア",
+    "en": "League Militaire",
+    "zh-tw": "神聖軍事同盟",
+    "zh-cn": "神圣军事同盟",
+    "th": "ลีกมิลิเทียร์",
+    "zh-hk": "神聖軍事同盟",
+    "link_trait_id": "036",
+    "order": "036"
+  },
+  {
+    "jp": "ロンド・ベル",
+    "en": "Londo Bell",
+    "zh-tw": "隆德・貝爾",
+    "zh-cn": "隆德·贝尔",
+    "th": "ลอนโดเบล",
+    "zh-hk": "隆德・貝爾",
+    "link_trait_id": "037",
+    "order": "037"
+  },
+  {
+    "jp": "国連",
+    "en": "UN",
+    "zh-tw": "國聯",
+    "zh-cn": "国联",
+    "th": "สหประชาชาติ",
+    "zh-hk": "國聯",
+    "link_trait_id": "038",
+    "order": "038"
+  },
+  {
+    "jp": "地球連合",
+    "en": "Earth Alliance",
+    "zh-tw": "地球聯合",
+    "zh-cn": "地球联合",
+    "th": "พันธมิตรโลก",
+    "zh-hk": "地球聯合",
+    "link_trait_id": "039",
+    "order": "039"
+  },
+  {
+    "jp": "地球連邦",
+    "en": "Earth Federation",
+    "zh-tw": "地球聯邦",
+    "zh-cn": "地球联邦",
+    "th": "สหพันธ์โลก",
+    "zh-hk": "地球聯邦",
+    "link_trait_id": "040",
+    "order": "040"
+  },
+  {
+    "jp": "学園",
+    "en": "Academy",
+    "zh-tw": "學園",
+    "zh-cn": "学园",
+    "th": "โรงเรียน",
+    "zh-hk": "學園",
+    "link_trait_id": "041",
+    "order": "041"
+  },
+  {
+    "jp": "強化人間",
+    "en": "Cyber-Newtype",
+    "zh-tw": "強化人",
+    "zh-cn": "强化人",
+    "th": "มนุษย์เสริมสมรรถนะ",
+    "zh-hk": "強化人",
+    "link_trait_id": "042",
+    "order": "042"
+  },
+  {
+    "jp": "支援型",
+    "en": "Support",
+    "zh-tw": "支援型",
+    "zh-cn": "支援型",
+    "th": "ประเภทสนับสนุน",
+    "zh-hk": "支援型",
+    "link_trait_id": "043",
+    "order": "043"
+  },
+  {
+    "jp": "攻撃型",
+    "en": "Attack",
+    "zh-tw": "攻擊型",
+    "zh-cn": "攻击型",
+    "th": "ประเภทโจมตี",
+    "zh-hk": "攻擊型",
+    "link_trait_id": "044",
+    "order": "044"
+  },
+  {
+    "jp": "新連邦",
+    "en": "New UNE",
+    "zh-tw": "新聯邦",
+    "zh-cn": "新联邦",
+    "th": "สหพันธ์โลกใหม่",
+    "zh-hk": "新聯邦",
+    "link_trait_id": "045",
+    "order": "045"
+  },
+  {
+    "jp": "生体CPU",
+    "en": "Biological CPU",
+    "zh-tw": "生體CPU",
+    "zh-cn": "生体CPU",
+    "th": "CPUชีวภาพ",
+    "zh-hk": "生體CPU",
+    "link_trait_id": "046",
+    "order": "046"
+  },
+  {
+    "jp": "耐久型",
+    "en": "Durability",
+    "zh-tw": "耐久型",
+    "zh-cn": "耐久型",
+    "th": "ประเภทป้องกัน",
+    "zh-hk": "耐久型",
+    "link_trait_id": "047",
+    "order": "047"
+  },
+  {
+    "jp": "超兵",
+    "en": "Super Soldier",
+    "zh-tw": "超兵",
+    "zh-cn": "超兵",
+    "th": "ซูเปอร์โซลเจอร์",
+    "zh-hk": "超兵",
+    "link_trait_id": "048",
+    "order": "048"
+  },
+  {
+    "jp": "超大国群",
+    "en": "Superpower Bloc",
+    "zh-tw": "超大國群",
+    "zh-cn": "超大国群",
+    "th": "กลุ่มมหาอำนาจ",
+    "zh-hk": "超大國群",
+    "link_trait_id": "049",
+    "order": "049"
+  },
+  {
+    "jp": "鉄華団",
+    "en": "Tekkadan",
+    "zh-tw": "鐵華團",
+    "zh-cn": "铁华团",
+    "th": "เท็กกะดัน",
+    "zh-hk": "鐵華團",
+    "link_trait_id": "050",
+    "order": "050"
+  }
+]
