@@ -16693,5 +16693,680 @@
     "card_id": "ST14-011_p1",
     "date": "23/Nov/2026",
     "price": "680"
+  },
+  {
+    "card_id": "EB01-056",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "EXRP-015",
+    "date": "30/Nov/2026",
+    "price": "3980"
+  },
+  {
+    "card_id": "GD01-001_p2",
+    "date": "30/Nov/2026",
+    "price": "79800"
+  },
+  {
+    "card_id": "GD01-003_p1",
+    "date": "30/Nov/2026",
+    "price": "1480"
+  },
+  {
+    "card_id": "GD01-002_p1",
+    "date": "30/Nov/2026",
+    "price": "1280"
+  },
+  {
+    "card_id": "GD01-003",
+    "date": "30/Nov/2026",
+    "price": "220"
+  },
+  {
+    "card_id": "GD01-005_p3",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD01-025_p1",
+    "date": "30/Nov/2026",
+    "price": "1280"
+  },
+  {
+    "card_id": "GD01-044",
+    "date": "30/Nov/2026",
+    "price": "1280"
+  },
+  {
+    "card_id": "GD01-065",
+    "date": "30/Nov/2026",
+    "price": "220"
+  },
+  {
+    "card_id": "GD01-065_p3",
+    "date": "30/Nov/2026",
+    "price": "220"
+  },
+  {
+    "card_id": "GD01-067",
+    "date": "30/Nov/2026",
+    "price": "220"
+  },
+  {
+    "card_id": "GD01-067_p2",
+    "date": "30/Nov/2026",
+    "price": "39800"
+  },
+  {
+    "card_id": "GD01-067_p1",
+    "date": "30/Nov/2026",
+    "price": "2480"
+  },
+  {
+    "card_id": "GD01-066_p1",
+    "date": "30/Nov/2026",
+    "price": "3980"
+  },
+  {
+    "card_id": "GD01-069_p1",
+    "date": "30/Nov/2026",
+    "price": "500"
+  },
+  {
+    "card_id": "GD01-071_p1",
+    "date": "30/Nov/2026",
+    "price": "500"
+  },
+  {
+    "card_id": "GD01-073",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD01-087_p1",
+    "date": "30/Nov/2026",
+    "price": "980"
+  },
+  {
+    "card_id": "GD01-090_p1",
+    "date": "30/Nov/2026",
+    "price": "680"
+  },
+  {
+    "card_id": "GD01-093_p1",
+    "date": "30/Nov/2026",
+    "price": "3480"
+  },
+  {
+    "card_id": "GD01-093_p2",
+    "date": "30/Nov/2026",
+    "price": "3480"
+  },
+  {
+    "card_id": "GD01-098_p2",
+    "date": "30/Nov/2026",
+    "price": "320"
+  },
+  {
+    "card_id": "GD01-111_p2",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "GD01-111_p1",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "GD01-118_p5",
+    "date": "30/Nov/2026",
+    "price": "14800"
+  },
+  {
+    "card_id": "GD01-118_p1",
+    "date": "30/Nov/2026",
+    "price": "14800"
+  },
+  {
+    "card_id": "GD01-118_p3",
+    "date": "30/Nov/2026",
+    "price": "14800"
+  },
+  {
+    "card_id": "GD02-006_p2",
+    "date": "30/Nov/2026",
+    "price": "1480"
+  },
+  {
+    "card_id": "GD02-021",
+    "date": "30/Nov/2026",
+    "price": "220"
+  },
+  {
+    "card_id": "GD02-024_p1",
+    "date": "30/Nov/2026",
+    "price": "580"
+  },
+  {
+    "card_id": "GD02-039_p2",
+    "date": "30/Nov/2026",
+    "price": "500"
+  },
+  {
+    "card_id": "GD02-053_p1",
+    "date": "30/Nov/2026",
+    "price": "1480"
+  },
+  {
+    "card_id": "GD02-054",
+    "date": "30/Nov/2026",
+    "price": "2980"
+  },
+  {
+    "card_id": "GD02-058_p1",
+    "date": "30/Nov/2026",
+    "price": "1480"
+  },
+  {
+    "card_id": "GD02-069_p1",
+    "date": "30/Nov/2026",
+    "price": "1280"
+  },
+  {
+    "card_id": "GD02-129",
+    "date": "30/Nov/2026",
+    "price": "580"
+  },
+  {
+    "card_id": "GD02-129_p1",
+    "date": "30/Nov/2026",
+    "price": "1980"
+  },
+  {
+    "card_id": "GD03-003_p1",
+    "date": "30/Nov/2026",
+    "price": "980"
+  },
+  {
+    "card_id": "GD02-129_p2",
+    "date": "30/Nov/2026",
+    "price": "3980"
+  },
+  {
+    "card_id": "GD03-002_p1",
+    "date": "30/Nov/2026",
+    "price": "1780"
+  },
+  {
+    "card_id": "GD03-056",
+    "date": "30/Nov/2026",
+    "price": "1780"
+  },
+  {
+    "card_id": "GD03-063_p2",
+    "date": "30/Nov/2026",
+    "price": "4980"
+  },
+  {
+    "card_id": "GD03-084_p1",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "GD03-109_p1",
+    "date": "30/Nov/2026",
+    "price": "4980"
+  },
+  {
+    "card_id": "GD03-114_p1",
+    "date": "30/Nov/2026",
+    "price": "1280"
+  },
+  {
+    "card_id": "GD04-018_p1",
+    "date": "30/Nov/2026",
+    "price": "580"
+  },
+  {
+    "card_id": "GD04-049",
+    "date": "30/Nov/2026",
+    "price": "320"
+  },
+  {
+    "card_id": "GD04-050_p2",
+    "date": "30/Nov/2026",
+    "price": "108000"
+  },
+  {
+    "card_id": "GD04-053_p1",
+    "date": "30/Nov/2026",
+    "price": "680"
+  },
+  {
+    "card_id": "GD04-068",
+    "date": "30/Nov/2026",
+    "price": "2980"
+  },
+  {
+    "card_id": "GD04-089_p1",
+    "date": "30/Nov/2026",
+    "price": "1780"
+  },
+  {
+    "card_id": "GD04-093_p1",
+    "date": "30/Nov/2026",
+    "price": "1480"
+  },
+  {
+    "card_id": "GD04-102_p1",
+    "date": "30/Nov/2026",
+    "price": "980"
+  },
+  {
+    "card_id": "GD04-107_p2",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "GD04-109",
+    "date": "30/Nov/2026",
+    "price": "420"
+  },
+  {
+    "card_id": "GD04-110_p1",
+    "date": "30/Nov/2026",
+    "price": "1280"
+  },
+  {
+    "card_id": "GD05-004_p1",
+    "date": "30/Nov/2026",
+    "price": "1980"
+  },
+  {
+    "card_id": "GD05-002_p2",
+    "date": "30/Nov/2026",
+    "price": "198000"
+  },
+  {
+    "card_id": "GD05-018",
+    "date": "30/Nov/2026",
+    "price": "320"
+  },
+  {
+    "card_id": "GD05-034",
+    "date": "30/Nov/2026",
+    "price": "220"
+  },
+  {
+    "card_id": "GD05-042_p1",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD05-049",
+    "date": "30/Nov/2026",
+    "price": "500"
+  },
+  {
+    "card_id": "GD05-051",
+    "date": "30/Nov/2026",
+    "price": "180"
+  },
+  {
+    "card_id": "GD05-059_p1",
+    "date": "30/Nov/2026",
+    "price": "180"
+  },
+  {
+    "card_id": "GD05-085_p1",
+    "date": "30/Nov/2026",
+    "price": "2480"
+  },
+  {
+    "card_id": "GD05-094_p1",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD05-111",
+    "date": "30/Nov/2026",
+    "price": "420"
+  },
+  {
+    "card_id": "GD05-123_p1",
+    "date": "30/Nov/2026",
+    "price": "7980"
+  },
+  {
+    "card_id": "GD06-003",
+    "date": "30/Nov/2026",
+    "price": "980"
+  },
+  {
+    "card_id": "GD06-002_p1",
+    "date": "30/Nov/2026",
+    "price": "3980"
+  },
+  {
+    "card_id": "GD06-001",
+    "date": "30/Nov/2026",
+    "price": "320"
+  },
+  {
+    "card_id": "GD06-006",
+    "date": "30/Nov/2026",
+    "price": "80"
+  },
+  {
+    "card_id": "GD06-004_p1",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "GD06-013",
+    "date": "30/Nov/2026",
+    "price": "30"
+  },
+  {
+    "card_id": "GD06-016",
+    "date": "30/Nov/2026",
+    "price": "50"
+  },
+  {
+    "card_id": "GD06-017",
+    "date": "30/Nov/2026",
+    "price": "30"
+  },
+  {
+    "card_id": "GD06-018_p1",
+    "date": "30/Nov/2026",
+    "price": "2480"
+  },
+  {
+    "card_id": "GD06-019",
+    "date": "30/Nov/2026",
+    "price": "580"
+  },
+  {
+    "card_id": "GD06-021_p1",
+    "date": "30/Nov/2026",
+    "price": "580"
+  },
+  {
+    "card_id": "GD06-021",
+    "date": "30/Nov/2026",
+    "price": "80"
+  },
+  {
+    "card_id": "GD06-029_p1",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD06-033",
+    "date": "30/Nov/2026",
+    "price": "2480"
+  },
+  {
+    "card_id": "GD06-037_p1",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD06-035_p1",
+    "date": "30/Nov/2026",
+    "price": "980"
+  },
+  {
+    "card_id": "GD06-038_p1",
+    "date": "30/Nov/2026",
+    "price": "980"
+  },
+  {
+    "card_id": "GD06-044",
+    "date": "30/Nov/2026",
+    "price": "30"
+  },
+  {
+    "card_id": "GD06-038",
+    "date": "30/Nov/2026",
+    "price": "80"
+  },
+  {
+    "card_id": "GD06-045",
+    "date": "30/Nov/2026",
+    "price": "30"
+  },
+  {
+    "card_id": "GD06-051_p1",
+    "date": "30/Nov/2026",
+    "price": "1480"
+  },
+  {
+    "card_id": "GD06-051",
+    "date": "30/Nov/2026",
+    "price": "320"
+  },
+  {
+    "card_id": "GD06-050_p1",
+    "date": "30/Nov/2026",
+    "price": "1980"
+  },
+  {
+    "card_id": "GD06-050",
+    "date": "30/Nov/2026",
+    "price": "320"
+  },
+  {
+    "card_id": "GD06-049",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD06-048",
+    "date": "30/Nov/2026",
+    "price": "30"
+  },
+  {
+    "card_id": "GD06-053_p1",
+    "date": "30/Nov/2026",
+    "price": "1280"
+  },
+  {
+    "card_id": "GD06-055_p1",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD06-052_p1",
+    "date": "30/Nov/2026",
+    "price": "680"
+  },
+  {
+    "card_id": "GD06-065",
+    "date": "30/Nov/2026",
+    "price": "220"
+  },
+  {
+    "card_id": "GD06-064_p1",
+    "date": "30/Nov/2026",
+    "price": "6980"
+  },
+  {
+    "card_id": "GD06-069",
+    "date": "30/Nov/2026",
+    "price": "80"
+  },
+  {
+    "card_id": "GD06-066_p1",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "GD06-080",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "GD06-080_p1",
+    "date": "30/Nov/2026",
+    "price": "980"
+  },
+  {
+    "card_id": "GD06-081",
+    "date": "30/Nov/2026",
+    "price": "180"
+  },
+  {
+    "card_id": "GD06-081_p1",
+    "date": "30/Nov/2026",
+    "price": "3980"
+  },
+  {
+    "card_id": "GD06-088_p1",
+    "date": "30/Nov/2026",
+    "price": "1780"
+  },
+  {
+    "card_id": "GD06-094",
+    "date": "30/Nov/2026",
+    "price": "180"
+  },
+  {
+    "card_id": "GD06-097_p1",
+    "date": "30/Nov/2026",
+    "price": "3480"
+  },
+  {
+    "card_id": "GD06-105",
+    "date": "30/Nov/2026",
+    "price": "80"
+  },
+  {
+    "card_id": "GD06-110",
+    "date": "30/Nov/2026",
+    "price": "680"
+  },
+  {
+    "card_id": "GD06-114",
+    "date": "30/Nov/2026",
+    "price": "80"
+  },
+  {
+    "card_id": "GD06-118_p1",
+    "date": "30/Nov/2026",
+    "price": "500"
+  },
+  {
+    "card_id": "R-001_p5",
+    "date": "30/Nov/2026",
+    "price": "2980"
+  },
+  {
+    "card_id": "R-002_p2",
+    "date": "30/Nov/2026",
+    "price": "1980"
+  },
+  {
+    "card_id": "RP-014",
+    "date": "30/Nov/2026",
+    "price": "1780"
+  },
+  {
+    "card_id": "RP-025",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "RP-054",
+    "date": "30/Nov/2026",
+    "price": "500"
+  },
+  {
+    "card_id": "RP-049",
+    "date": "30/Nov/2026",
+    "price": "1480"
+  },
+  {
+    "card_id": "RP-053",
+    "date": "30/Nov/2026",
+    "price": "500"
+  },
+  {
+    "card_id": "RP-067",
+    "date": "30/Nov/2026",
+    "price": "2480"
+  },
+  {
+    "card_id": "ST03-008",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "ST03-008_p2",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "ST03-008_p4",
+    "date": "30/Nov/2026",
+    "price": "120"
+  },
+  {
+    "card_id": "ST04-010_p1",
+    "date": "30/Nov/2026",
+    "price": "1280"
+  },
+  {
+    "card_id": "ST04-010_p4",
+    "date": "30/Nov/2026",
+    "price": "12800"
+  },
+  {
+    "card_id": "ST06-006_p1",
+    "date": "30/Nov/2026",
+    "price": "320"
+  },
+  {
+    "card_id": "ST09-003",
+    "date": "30/Nov/2026",
+    "price": "80"
+  },
+  {
+    "card_id": "ST09-007_p1",
+    "date": "30/Nov/2026",
+    "price": "980"
+  },
+  {
+    "card_id": "ST10-015",
+    "date": "30/Nov/2026",
+    "price": "50"
+  },
+  {
+    "card_id": "ST11-008_p1",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "ST11-011_p2",
+    "date": "30/Nov/2026",
+    "price": "500"
+  },
+  {
+    "card_id": "ST11-013_p1",
+    "date": "30/Nov/2026",
+    "price": "780"
+  },
+  {
+    "card_id": "ST12-001_p1",
+    "date": "30/Nov/2026",
+    "price": "1980"
+  },
+  {
+    "card_id": "ST13-001_p1",
+    "date": "30/Nov/2026",
+    "price": "4980"
   }
 ]
