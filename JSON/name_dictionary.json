@@ -1,0 +1,7506 @@
+[
+  {
+    "name_tw": "∀高達",
+    "name_hk": "∀高達",
+    "name_cn": "∀高达",
+    "name_jp": "∀ガンダム",
+    "name_en": "∀ Gundam",
+    "name_th": "เทิร์นเอกันดั้ม"
+  },
+  {
+    "name_tw": "01高達",
+    "name_hk": "01高達",
+    "name_cn": "高达一号机",
+    "name_jp": "01ガンダム",
+    "name_en": "01 Gundam",
+    "name_th": "01กันดั้ม"
+  },
+  {
+    "name_tw": "0高達",
+    "name_hk": "0高達",
+    "name_cn": "0高达",
+    "name_jp": "0ガンダム",
+    "name_en": "0 Gundam",
+    "name_th": "โอกันดั้ม"
+  },
+  {
+    "name_tw": "30cm砲（APFSDS彈）",
+    "name_hk": "30cm砲（APFSDS彈）",
+    "name_cn": "30cm炮（APFSDS弹）",
+    "name_jp": "30cm砲（APFSDS弾）",
+    "name_en": "30cm Cannon (APFSDS Round)",
+    "name_th": "ปืนใหญ่ 30 ซม. (กระสุน APFSDS)"
+  },
+  {
+    "name_tw": "5th月神",
+    "name_hk": "5th月神",
+    "name_cn": "月神五号",
+    "name_jp": "5thルナ",
+    "name_en": "5th Luna",
+    "name_th": "ลูนาที่ 5"
+  },
+  {
+    "name_tw": "AEU制定式（展示機色）",
+    "name_hk": "AEU依拉古頓（示範機色）",
+    "name_cn": "AEU制定式（试验色）",
+    "name_jp": "AEUイナクト（デモカラー）",
+    "name_en": "AEU Enact Demonstration Color",
+    "name_th": "AEU อีแน็ค (สีเดโม่)"
+  },
+  {
+    "name_tw": "AEU暴徒式",
+    "name_hk": "AEU凱里昂",
+    "name_cn": "AEU暴徒式",
+    "name_jp": "AEUヘリオン",
+    "name_en": "AEU Hellion",
+    "name_th": "AEU เฮลเลี่ยน"
+  },
+  {
+    "name_tw": "AGE裝置",
+    "name_hk": "AGE裝置",
+    "name_cn": "AGE装置",
+    "name_jp": "AGEデバイス",
+    "name_en": "AGE Device",
+    "name_th": "อุปกรณ์ AGE"
+  },
+  {
+    "name_tw": "Asupite",
+    "name_hk": "Asupite",
+    "name_cn": "盾火山号",
+    "name_jp": "アスピーテ",
+    "name_en": "Aspite",
+    "name_th": "แอสไพต์"
+  },
+  {
+    "name_tw": "Bit/感應砲",
+    "name_hk": "Bit/感應砲",
+    "name_cn": "Bit/浮游炮",
+    "name_jp": "ビット/ファンネル",
+    "name_en": "Bit / Funnel",
+    "name_th": "บิต/ฟันเนล"
+  },
+  {
+    "name_tw": "CGS機動工兵",
+    "name_hk": "CGS機動工兵",
+    "name_cn": "CGS机动工兵",
+    "name_jp": "CGSモビルワーカー",
+    "name_en": "CGS Mobile Worker",
+    "name_th": "CGS โมบิลเวิร์คเกอร์"
+  },
+  {
+    "name_tw": "CGS機動工兵（指揮官機）",
+    "name_hk": "CGS機動工兵（指揮官機）",
+    "name_cn": "CGS机动工兵（指挥官机）",
+    "name_jp": "CGSモビルワーカー（指揮官機）",
+    "name_en": "CGS Mobile Worker (Commander Type)",
+    "name_th": "CGS โมบิลเวิร์คเกอร์ (เครื่อง ผบ.)"
+  },
+  {
+    "name_tw": "CORE-BASE",
+    "name_hk": "CORE-BASE",
+    "name_cn": "核心底机",
+    "name_jp": "コア・ベース",
+    "name_en": "Core Base",
+    "name_th": "คอร์เบส"
+  },
+  {
+    "name_tw": "CORE-TOP",
+    "name_hk": "CORE-TOP",
+    "name_cn": "核心顶机",
+    "name_jp": "コア・トップ",
+    "name_en": "Core Top",
+    "name_th": "คอร์ท็อป"
+  },
+  {
+    "name_tw": "Esperansa",
+    "name_hk": "Esperansa",
+    "name_cn": "艾斯佩兰扎",
+    "name_jp": "エスペランサ",
+    "name_en": "Esperansa",
+    "name_th": "เอสเปรันซา"
+  },
+  {
+    "name_tw": "EX能源",
+    "name_hk": "EX資源",
+    "name_cn": "EX能源",
+    "name_jp": "EXリソース",
+    "name_en": "EX Resource",
+    "name_th": "Exรีซอร์ส"
+  },
+  {
+    "name_tw": "EX基地",
+    "name_hk": "EX基地",
+    "name_cn": "EX基地",
+    "name_jp": "EXベース",
+    "name_en": "EX Base",
+    "name_th": "Exเบส"
+  },
+  {
+    "name_tw": "GFreD",
+    "name_hk": "GFreD",
+    "name_cn": "GFreD",
+    "name_jp": "GFreD",
+    "name_en": "GFreD",
+    "name_th": "GFreD"
+  },
+  {
+    "name_tw": "GN-X",
+    "name_hk": "GN-X",
+    "name_cn": "厄运式",
+    "name_jp": "ジンクス",
+    "name_en": "GN-X",
+    "name_th": "จิงซ์"
+  },
+  {
+    "name_tw": "GN裝甲模組D型（TRANS-AM）",
+    "name_hk": "GN裝甲 TYPE-D （TRANS-AM）",
+    "name_cn": "GN装甲 TYPE-D（Trans-Am）",
+    "name_jp": "GNアーマー TYPE-D（トランザム）",
+    "name_en": "GN Armor Type-D (Trans-Am)",
+    "name_th": "GN อาร์เมอร์ ไทป์ D (แทรนซั่ม)"
+  },
+  {
+    "name_tw": "GN裝甲模組E型",
+    "name_hk": "GN裝甲 TYPE-E",
+    "name_cn": "GN装甲 TYPE-E",
+    "name_jp": "GNアーマー TYPE-E",
+    "name_en": "GN Armor Type-E",
+    "name_th": "GN อาร์เมอร์ ไทป์ E"
+  },
+  {
+    "name_tw": "GQuuuuuuX",
+    "name_hk": "GQuuuuuuX",
+    "name_cn": "GQuuuuuuX",
+    "name_jp": "GQuuuuuuX",
+    "name_en": "GQuuuuuuX",
+    "name_th": "GQuuuuuuX"
+  },
+  {
+    "name_tw": "GQuuuuuuX（Ω腦波傳導啟動時）",
+    "name_hk": "GQuuuuuuX（Ω精神感應起動時）",
+    "name_cn": "GQuuuuuuX（Ω精神感应启动时）",
+    "name_jp": "GQuuuuuuX（オメガ・サイコミュ起動時）",
+    "name_en": "GQuuuuuuX (Omega Psycommu)",
+    "name_th": "GQuuuuuuX (เมื่อเดินระบบโอเมก้า ไซคอมมู)"
+  },
+  {
+    "name_tw": "GQuuuuuuX（Ω腦波傳導開放時）",
+    "name_hk": "GQuuuuuuX（Ω腦波傳導開放時）",
+    "name_cn": "GQuuuuuuX（Ω精神感应开放时）",
+    "name_jp": "GQuuuuuuX（オメガ・サイコミュ開放時）",
+    "name_en": "GQuuuuuuX (Omega Psycommu Released)",
+    "name_th": "GQuuuuuuX (เมื่อปลดล็อกระบบโอเมก้า ไซคอมมู)"
+  },
+  {
+    "name_tw": "GUND節點機",
+    "name_hk": "GUND節點機",
+    "name_cn": "钢特诺德",
+    "name_jp": "ガンドノード",
+    "name_en": "Gundnode",
+    "name_th": "กันด์โนด"
+  },
+  {
+    "name_tw": "GX-Bit",
+    "name_hk": "GX-Bit",
+    "name_cn": "GX-Bit",
+    "name_jp": "GXビット",
+    "name_en": "GX-Bit",
+    "name_th": "GX บิท"
+  },
+  {
+    "name_tw": "G包瑟",
+    "name_hk": "G包瑟",
+    "name_cn": "G-巨人",
+    "name_jp": "Gバウンサー",
+    "name_en": "G-Bouncer",
+    "name_th": "G-บาวเซอร์"
+  },
+  {
+    "name_tw": "G艾格傑斯",
+    "name_hk": "G艾格傑斯",
+    "name_cn": "G-EXES",
+    "name_jp": "Gエグゼス",
+    "name_en": "G-Exes",
+    "name_th": "G-เอ็กซ์เซส"
+  },
+  {
+    "name_tw": "G防禦機",
+    "name_hk": "G防衛者",
+    "name_cn": "G防卫者",
+    "name_jp": "Gディフェンサー",
+    "name_en": "G-Defenser",
+    "name_th": "G-ดีเฟนเซอร์"
+  },
+  {
+    "name_tw": "G-叛徒",
+    "name_hk": "G-Self",
+    "name_cn": "G-SELF",
+    "name_jp": "G-セルフ",
+    "name_en": "G-Self",
+    "name_th": "G-เซลฟ์"
+  },
+  {
+    "name_tw": "G飛行器簡易型",
+    "name_hk": "G飛行器簡易型",
+    "name_cn": "G飞行器简易型",
+    "name_jp": "Gスカイ・イージー",
+    "name_en": "G-Sky Easy",
+    "name_th": "G-สกายอีซี่"
+  },
+  {
+    "name_tw": "G戰隼",
+    "name_hk": "G獵鷹",
+    "name_cn": "G飞鹰",
+    "name_jp": "Gファルコン",
+    "name_en": "G-Falcon",
+    "name_th": "G-ฟอลคอน"
+  },
+  {
+    "name_tw": "G戰隼DX",
+    "name_hk": "G獵鷹DX",
+    "name_cn": "G飞鹰DX",
+    "name_jp": "GファルコンDX",
+    "name_en": "G-Falcon DX",
+    "name_th": "G-ฟอลคอน DX"
+  },
+  {
+    "name_tw": "G戰機",
+    "name_hk": "G戰機",
+    "name_cn": "Ｇ战机",
+    "name_jp": "Gファイター",
+    "name_en": "G-Fighter",
+    "name_th": "G-ไฟท์เตอร์"
+  },
+  {
+    "name_tw": "Hip Heavy",
+    "name_hk": "Hip Heavy",
+    "name_cn": "希菲维",
+    "name_jp": "ヒップヘビー",
+    "name_en": "Hipheavy",
+    "name_th": "ฮิปเฮฟวี่"
+  },
+  {
+    "name_tw": "Hi-ν高達（EX）",
+    "name_hk": "Hi-ν高達（EX）",
+    "name_cn": "Hi-ν高达（EX）",
+    "name_jp": "Hi-νガンダム（EX）",
+    "name_en": "Hi-Nu Gundam (EX)",
+    "name_th": "ไฮนิวกันดั้ม (EX)"
+  },
+  {
+    "name_tw": "M・A・V・戰術",
+    "name_hk": "M・A・V・戰術",
+    "name_cn": "M・A・V・战术",
+    "name_jp": "M.A.V.戦術",
+    "name_en": "M.A.V. Tactics",
+    "name_th": "ยุทธวิธี M.A.V."
+  },
+  {
+    "name_tw": "M1迷惘",
+    "name_hk": "M1迷惘",
+    "name_cn": "M1异端",
+    "name_jp": "M1アストレイ",
+    "name_en": "M1 Astray",
+    "name_th": "M1แอสเทรย์"
+  },
+  {
+    "name_tw": "M1迷惘 （伯勞鳥裝備）",
+    "name_hk": "M1迷惘 （伯勞鳥裝備）",
+    "name_cn": "M1异端（伯劳鸟装备）",
+    "name_jp": "M1アストレイ（シュライク装備）",
+    "name_en": "M1 Astray Shrike",
+    "name_th": "M1แอสเทรย์ (ติดตั้งไชรค์)"
+  },
+  {
+    "name_tw": "MAP兵器",
+    "name_hk": "MAP兵器",
+    "name_cn": "MAP兵器",
+    "name_jp": "MAP兵器",
+    "name_en": "MAP Weapon",
+    "name_th": "อาวุธ MAP"
+  },
+  {
+    "name_tw": "NEO・核心・戰機",
+    "name_hk": "NEO・核心・戰機",
+    "name_cn": "新核心战机",
+    "name_jp": "ネオ・コア・ファイター",
+    "name_en": "Neo Core Fighter",
+    "name_th": "นีโอคอร์ไฟเตอร์"
+  },
+  {
+    "name_tw": "NT研究所所長",
+    "name_hk": "NT研究所所長",
+    "name_cn": "NT研究所所长",
+    "name_jp": "NT研究所所長",
+    "name_en": "Newtype Labs Director",
+    "name_th": "ผู้อำนวยการสถาบันวิจัยนิวไทป์"
+  },
+  {
+    "name_tw": "R・查加",
+    "name_hk": "R・查加",
+    "name_cn": "R·查查",
+    "name_jp": "R・ジャジャ",
+    "name_en": "R-Jarja",
+    "name_th": "R-จาจา"
+  },
+  {
+    "name_tw": "Re-GZ",
+    "name_hk": "靈格斯",
+    "name_cn": "灵・格斯",
+    "name_jp": "リ・ガズィ",
+    "name_en": "Re-GZ",
+    "name_th": "รีกัซซี"
+  },
+  {
+    "name_tw": "Re-GZ（BWS）",
+    "name_hk": "靈格斯（BWS）",
+    "name_cn": "灵・格斯（BWS）",
+    "name_jp": "リ・ガズィ （BWS）",
+    "name_en": "Re-GZ BWS",
+    "name_th": "รีกัซซี (BWS)"
+  },
+  {
+    "name_tw": "Re-GZ（凱拉機）",
+    "name_hk": "靈格斯（姬拉機）",
+    "name_cn": "灵・格斯（凯拉机）",
+    "name_jp": "リ・ガズィ（ケーラ機）",
+    "name_en": "Kayra's Re-GZ",
+    "name_th": "รีกัซซี (หุ่นของเคย์ร่า)"
+  },
+  {
+    "name_tw": "SIDE 7",
+    "name_hk": "SIDE 7",
+    "name_cn": "Side 7",
+    "name_jp": "サイド7",
+    "name_en": "Side 7",
+    "name_th": "ไซด์ 7"
+  },
+  {
+    "name_tw": "SP化晶片",
+    "name_hk": "SP化晶片",
+    "name_cn": "SP化芯片",
+    "name_jp": "SP化チップ",
+    "name_en": "SP Conversion Chips",
+    "name_th": "ชิปแปลง SP"
+  },
+  {
+    "name_tw": "S高達",
+    "name_hk": "S高達",
+    "name_cn": "S高达",
+    "name_jp": "Sガンダム",
+    "name_en": "S Gundam",
+    "name_th": "S กันดั้ม"
+  },
+  {
+    "name_tw": "The・O",
+    "name_hk": "The・O",
+    "name_cn": "铁奥",
+    "name_jp": "ジ・O",
+    "name_en": "The-O",
+    "name_th": "The-O"
+  },
+  {
+    "name_tw": "V Dash高達",
+    "name_hk": "V Dash 高達",
+    "name_cn": "V高达冲刺型",
+    "name_jp": "Vダッシュガンダム",
+    "name_en": "V-Dash Gundam",
+    "name_th": "V แดชกันดั้ม"
+  },
+  {
+    "name_tw": "V Dash高達HEXA",
+    "name_hk": "V 高達 Hexa",
+    "name_cn": "V高达HEXA",
+    "name_jp": "Vガンダムヘキサ",
+    "name_en": "Victory Gundam Hexa",
+    "name_th": "V กันดั้มเฮคซา"
+  },
+  {
+    "name_tw": "V2高達",
+    "name_hk": "V2高達",
+    "name_cn": "V2高达",
+    "name_jp": "V2ガンダム",
+    "name_en": "V2 Gundam",
+    "name_th": "V2 กันดั้ม"
+  },
+  {
+    "name_tw": "V高達",
+    "name_hk": "V高達",
+    "name_cn": "V高达",
+    "name_jp": "Vガンダム",
+    "name_en": "Victory Gundam",
+    "name_th": "V กันดั้ม"
+  },
+  {
+    "name_tw": "ZZ高達",
+    "name_hk": "ZZ高達",
+    "name_cn": "ZZ高达",
+    "name_jp": "ΖΖガンダム",
+    "name_en": "ZZ Gundam",
+    "name_th": "ดับเบิ้ลเซตากันดั้ม"
+  },
+  {
+    "name_tw": "Z高達",
+    "name_hk": "Z高達",
+    "name_cn": "Ζ高达",
+    "name_jp": "Ζガンダム",
+    "name_en": "Zeta Gundam",
+    "name_th": "เซตากันดั้ม"
+  },
+  {
+    "name_tw": "Z高達（EX）",
+    "name_hk": "Z高達（EX）",
+    "name_cn": "Ζ高达（EX）",
+    "name_jp": "Ζガンダム（EX）",
+    "name_en": "Zeta Gundam (EX)",
+    "name_th": "เซตากันดั้ม (EX)"
+  },
+  {
+    "name_tw": "Z高達（生化感應器啟動時）",
+    "name_hk": "Z高達（生物感應器起動時）",
+    "name_cn": "Ζ高达（生物传感器启动时）",
+    "name_jp": "Ζガンダム（バイオセンサー起動時）",
+    "name_en": "Z Gundam (Biosensor)",
+    "name_th": "เซตากันดั้ม (เมื่อเดินระบบไบโอเซนเซอร์)"
+  },
+  {
+    "name_tw": "Z高達3號機P2型",
+    "name_hk": "Z高達3號機P2型",
+    "name_cn": "Z高达3号机P2型",
+    "name_jp": "Zガンダム3号機P2型",
+    "name_en": "Zeta Gundam Ⅲ P2 Type",
+    "name_th": "เซตากันดั้ม หมายเลข 3 รุ่น P2"
+  },
+  {
+    "name_tw": "α・阿基爾",
+    "name_hk": "α・亞索龍",
+    "name_cn": "α・阿吉尔",
+    "name_jp": "α・アジール",
+    "name_en": "Alpha Azieru",
+    "name_th": "อัลฟ่าอซีล"
+  },
+  {
+    "name_tw": "α消滅者們",
+    "name_hk": "α消滅者們",
+    "name_cn": "阿尔法杀手们",
+    "name_jp": "アルファ殺したち",
+    "name_en": "Alphaciders",
+    "name_th": "ผู้สังหารอัลฟ่า"
+  },
+  {
+    "name_tw": "δ高達改",
+    "name_hk": "δ高達改",
+    "name_cn": "德尔塔高达改",
+    "name_jp": "ガンダムデルタカイ",
+    "name_en": "Gundam Delta Kai",
+    "name_th": "กันดั้มเดลต้าไค"
+  },
+  {
+    "name_tw": "ν高達",
+    "name_hk": "ν高達",
+    "name_cn": "ν高达",
+    "name_jp": "νガンダム",
+    "name_en": "Nu Gundam",
+    "name_th": "นิวกันดั้ม"
+  },
+  {
+    "name_tw": "Ξ高達",
+    "name_hk": "Ξ高達",
+    "name_cn": "Ξ高达",
+    "name_jp": "Ξガンダム",
+    "name_en": "Ξ Gundam",
+    "name_th": "คซีกันดั้ม"
+  },
+  {
+    "name_tw": "Ξ高達（飛行形態）",
+    "name_hk": "Ξ高達（飛行形態）",
+    "name_cn": "Ξ高达（飞翔形态）",
+    "name_jp": "Ξガンダム（フライト・フォーム）",
+    "name_en": "Ξ Gundam (Flight Form)",
+    "name_th": "คซีกันดั้ม (ไฟลท์ฟอร์ม)"
+  },
+  {
+    "name_tw": "九號戰術試驗區域",
+    "name_hk": "第9戰術試驗區域",
+    "name_cn": "九号战术试验区域",
+    "name_jp": "第9戦術試験区域",
+    "name_en": "9th Tactical Testing Sector",
+    "name_th": "เขตทดสอบยุทธวิธี 9"
+  },
+  {
+    "name_tw": "九龍高達",
+    "name_hk": "九龍高達",
+    "name_cn": "九龙高达",
+    "name_jp": "クーロンガンダム",
+    "name_en": "Haow Gundam",
+    "name_th": "เกาลูนกันดั้ม"
+  },
+  {
+    "name_tw": "人類的業果",
+    "name_hk": "人類的業果",
+    "name_cn": "人类的业果",
+    "name_jp": "人の業",
+    "name_en": "Human Karma",
+    "name_th": "บาปกรรมของมนุษย์"
+  },
+  {
+    "name_tw": "八腳神馬號",
+    "name_hk": "斯雷普尼爾號",
+    "name_cn": "神马号",
+    "name_jp": "スレイプニル",
+    "name_en": "Sleipnir",
+    "name_th": "สเลปนีร์"
+  },
+  {
+    "name_tw": "力天使高達",
+    "name_hk": "高達戴勒米",
+    "name_cn": "力天使高达",
+    "name_jp": "ガンダムデュナメス",
+    "name_en": "Gundam Dynames",
+    "name_th": "กันดั้มดิวนาเมส"
+  },
+  {
+    "name_tw": "力天使高達（GN全身盾）",
+    "name_hk": "高達戴勒米（GN全覆護盾）",
+    "name_cn": "力天使高达（GN全装护盾）",
+    "name_jp": "ガンダムデュナメス（GNフルシールド）",
+    "name_en": "Gundam Dynames (GN Full Shield)",
+    "name_th": "กันดั้มดิวนาเมส (GN ฟูลชีลด์)"
+  },
+  {
+    "name_tw": "十三號戰術試驗區域",
+    "name_hk": "第13戰術試驗區域",
+    "name_cn": "十三号战术试验区域",
+    "name_jp": "第13戦術試験区域",
+    "name_en": "13th Tactical Testing Sector",
+    "name_th": "เขตทดสอบยุทธวิธี 13"
+  },
+  {
+    "name_tw": "三日月・奧古斯",
+    "name_hk": "三日月・奧古斯",
+    "name_cn": "三日月・奥古斯",
+    "name_jp": "三日月・オーガス",
+    "name_en": "Mikazuki Augus",
+    "name_th": "มิคาซึกิ ออร์กัส"
+  },
+  {
+    "name_tw": "久別重逢",
+    "name_hk": "久別重逢",
+    "name_cn": "久别重逢",
+    "name_jp": "遠き再会",
+    "name_en": "Distant Reunion",
+    "name_th": "การพบกันอีกครั้งหลังห่างหายไปนาน"
+  },
+  {
+    "name_tw": "千變萬化",
+    "name_hk": "千變萬化",
+    "name_cn": "千变万化",
+    "name_jp": "千変万化",
+    "name_en": "Infinite Variations",
+    "name_th": "การเปลี่ยนแปลงนานัปการ"
+  },
+  {
+    "name_tw": "大天使號",
+    "name_hk": "大天使號",
+    "name_cn": "大天使号",
+    "name_jp": "アークエンジェル",
+    "name_en": "Archangel",
+    "name_th": "อาร์คแองเจิล"
+  },
+  {
+    "name_tw": "大地高達",
+    "name_hk": "大地高達",
+    "name_cn": "盖亚高达",
+    "name_jp": "ガイアガンダム",
+    "name_en": "Gaia Gundam",
+    "name_th": "ไกอากันดั้ม"
+  },
+  {
+    "name_tw": "大地高達（MA形態）",
+    "name_hk": "大地高達（MA形態）",
+    "name_cn": "盖亚高达（MA形态）",
+    "name_jp": "ガイアガンダム（MA形態）",
+    "name_en": "Gaia Gundam (MA Mode)",
+    "name_th": "ไกอากันดั้ม (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "大地高達（渥特菲德機）",
+    "name_hk": "大地高達（渥特菲德機）",
+    "name_cn": "盖亚高达（巴尔特菲尔德机）",
+    "name_jp": "ガイアガンダム（バルトフェルド機）",
+    "name_en": "Waldfeld's Gaia Gundam",
+    "name_th": "ไกอากันดั้ม (หุ่นของวอลท์เฟลด์)"
+  },
+  {
+    "name_tw": "大姊頭",
+    "name_hk": "大姊頭",
+    "name_cn": "女中豪杰",
+    "name_jp": "姉御肌",
+    "name_en": "Sisterly Care",
+    "name_th": "บุคลิกพี่สาว"
+  },
+  {
+    "name_tw": "大師聯盟開戰",
+    "name_hk": "Master League開幕",
+    "name_cn": "大师联赛开幕",
+    "name_jp": "マスターリーグ開幕",
+    "name_en": "Master League Begins",
+    "name_th": "เปิดฉากมาสเตอร์ลีก"
+  },
+  {
+    "name_tw": "大堡",
+    "name_hk": "達沃",
+    "name_cn": "达沃",
+    "name_jp": "ダバオ",
+    "name_en": "Davao",
+    "name_th": "ดาเวา"
+  },
+  {
+    "name_tw": "女高中生與走私人",
+    "name_hk": "女高中生與走私者",
+    "name_cn": "女高中生和搬运工",
+    "name_jp": "女子高生と運び屋",
+    "name_en": "Schoolgirl and Smuggler",
+    "name_th": "เด็กสาวมัธยมปลายกับผู้รับจ้างขนของ"
+  },
+  {
+    "name_tw": "工業7號",
+    "name_hk": "工業7號",
+    "name_cn": "工业七号",
+    "name_jp": "インダストリアル7",
+    "name_en": "Industrial 7",
+    "name_th": "อินดัสเทรียล 7"
+  },
+  {
+    "name_tw": "不死身的克拉桑瓦",
+    "name_hk": "不死身的歌拉沙禾",
+    "name_cn": "不死的克拉萨瓦",
+    "name_jp": "不死身のコーラサワー",
+    "name_en": "Immortal Colasour",
+    "name_th": "คอร์ลาซาวร์ผู้เป็นอมตะ"
+  },
+  {
+    "name_tw": "不退讓的溫柔",
+    "name_hk": "不退讓的溫柔",
+    "name_cn": "无法退让的温柔",
+    "name_jp": "譲れない優しさ",
+    "name_en": "Grace Under Pressure",
+    "name_th": "ความอ่อนโยนที่ไม่อาจยอมให้"
+  },
+  {
+    "name_tw": "中性高達",
+    "name_hk": "高達納多尼",
+    "name_cn": "中性高达",
+    "name_jp": "ガンダムナドレ",
+    "name_en": "Gundam Nadleeh",
+    "name_th": "กันดั้มนาดเลห์"
+  },
+  {
+    "name_tw": "五號審判者",
+    "name_hk": "五號審判者",
+    "name_cn": "五号审判者",
+    "name_jp": "ベギルペンデ",
+    "name_en": "Beguir-Pente",
+    "name_th": "เบกีร์-เพนเต"
+  },
+  {
+    "name_tw": "天手讓葉（瑪秋）",
+    "name_hk": "天手讓葉（瑪秋）",
+    "name_cn": "天手让叶（玛秋）",
+    "name_jp": "アマテ・ユズリハ（マチュ）",
+    "name_en": "Amate Yuzuriha (Machu)",
+    "name_th": "อามาเทะ ยูซุริฮะ (มาชู)"
+  },
+  {
+    "name_tw": "天秤座號",
+    "name_hk": "力布拉",
+    "name_cn": "天秤座号",
+    "name_jp": "リーブラ",
+    "name_en": "Libra",
+    "name_th": "ไลบรา"
+  },
+  {
+    "name_tw": "天意高達",
+    "name_hk": "天意高達",
+    "name_cn": "天帝高达",
+    "name_jp": "プロヴィデンスガンダム",
+    "name_en": "Providence Gundam",
+    "name_th": "โปรวิเดนซ์กันดั้ม"
+  },
+  {
+    "name_tw": "天賦之才",
+    "name_hk": "天賦之才",
+    "name_cn": "天赋之才",
+    "name_jp": "天賦の才",
+    "name_en": "Natural Talent",
+    "name_th": "พรสวรรค์โดยกำเนิด"
+  },
+  {
+    "name_tw": "天鵝（EX）",
+    "name_hk": "天鵝（EX）",
+    "name_cn": "天鹅（EX）",
+    "name_jp": "ル・シーニュ（EX）",
+    "name_en": "Le Cygne (EX)",
+    "name_th": "ลูซินิว (EX)"
+  },
+  {
+    "name_tw": "太陽號",
+    "name_hk": "太陽號",
+    "name_cn": "太阳号",
+    "name_jp": "ソレイユ",
+    "name_en": "Soleil",
+    "name_th": "โซเลล"
+  },
+  {
+    "name_tw": "巴克托",
+    "name_hk": "巴古托",
+    "name_cn": "巴克特",
+    "name_jp": "バクト",
+    "name_en": "Baqto",
+    "name_th": "บัคโต"
+  },
+  {
+    "name_tw": "巴林",
+    "name_hk": "巴利艾度",
+    "name_cn": "瓦里恩特",
+    "name_jp": "バリエント",
+    "name_en": "Balient",
+    "name_th": "บาเลียนท์"
+  },
+  {
+    "name_tw": "巴庫",
+    "name_hk": "巴古",
+    "name_cn": "巴库",
+    "name_jp": "バクゥ",
+    "name_en": "BuCUE",
+    "name_th": "บูคิว"
+  },
+  {
+    "name_tw": "巴納吉・林克斯",
+    "name_hk": "巴納吉・林克斯",
+    "name_cn": "巴纳吉・林克斯",
+    "name_jp": "バナージ・リンクス",
+    "name_en": "Banagher Links",
+    "name_th": "บานาจ ลิงซ์"
+  },
+  {
+    "name_tw": "巴納德・懷茲曼",
+    "name_hk": "巴納德・懷茲曼",
+    "name_cn": "巴纳德・维兹曼",
+    "name_jp": "バーナード・ワイズマン",
+    "name_en": "Bernard Wiseman",
+    "name_th": "เบอร์นาร์ด ไวส์แมน"
+  },
+  {
+    "name_tw": "巴爾・巴洛",
+    "name_hk": "巴爾・巴洛",
+    "name_cn": "瓦尔·瓦罗",
+    "name_jp": "ヴァル・ヴァロ",
+    "name_en": "Val Walo",
+    "name_th": "วาลวาโล"
+  },
+  {
+    "name_tw": "巴薩姆",
+    "name_hk": "巴薩姆",
+    "name_cn": "巴扎姆",
+    "name_jp": "バーザム",
+    "name_en": "Barzam",
+    "name_th": "บาซัม"
+  },
+  {
+    "name_tw": "支援",
+    "name_hk": "後援",
+    "name_cn": "后援",
+    "name_jp": "バックアップ",
+    "name_en": "Backup",
+    "name_th": "แบ็กอัป"
+  },
+  {
+    "name_tw": "水瓶座高達",
+    "name_hk": "水瓶座高達",
+    "name_cn": "水瓶座高达",
+    "name_jp": "ガンダムアクエリアス",
+    "name_en": "Gundam Aquarius",
+    "name_th": "กันดั้มอควาเรียส"
+  },
+  {
+    "name_tw": "火種",
+    "name_hk": "火種",
+    "name_cn": "火种",
+    "name_jp": "火種",
+    "name_en": "Incendiary Spark",
+    "name_th": "ชนวนเพลิง"
+  },
+  {
+    "name_tw": "片刻的休息",
+    "name_hk": "短暫的休憩",
+    "name_cn": "短暂的休息",
+    "name_jp": "束の間の休息",
+    "name_en": "Moment of Rest",
+    "name_th": "ห้วงพักชั่วครู่"
+  },
+  {
+    "name_tw": "片刻的休憩時光",
+    "name_hk": "休憩的愜意時光",
+    "name_cn": "小憩片刻",
+    "name_jp": "憩いのひととき",
+    "name_en": "Momentary Respite",
+    "name_th": "ชั่วขณะผ่อนคลาย"
+  },
+  {
+    "name_tw": "王牌的戰鬥",
+    "name_hk": "王牌的戰鬥",
+    "name_cn": "王牌的战斗",
+    "name_jp": "エースの戦い",
+    "name_en": "Battle of Aces",
+    "name_th": "การต่อสู้ของเหล่าเอซ"
+  },
+  {
+    "name_tw": "世界的扭曲",
+    "name_hk": "世界的扭曲",
+    "name_cn": "世界的扭曲",
+    "name_jp": "世界の歪み",
+    "name_en": "World Distortion",
+    "name_th": "ความบิดเบี้ยวของโลก"
+  },
+  {
+    "name_tw": "丘比特里斯號",
+    "name_hk": "朱比多利斯",
+    "name_cn": "朱庇特利斯",
+    "name_jp": "ジュピトリス",
+    "name_en": "Jupitris",
+    "name_th": "จูปิทริส"
+  },
+  {
+    "name_tw": "丘貝雷",
+    "name_hk": "卡碧尼",
+    "name_cn": "卡碧尼",
+    "name_jp": "キュベレイ",
+    "name_en": "Qubeley",
+    "name_th": "คิวเบเลย์"
+  },
+  {
+    "name_tw": "丘貝雷Mk-Ⅱ（愛羅比・普露專用）",
+    "name_hk": "丘貝雷Mk-Ⅱ（愛羅比・普露專用）",
+    "name_cn": "卡碧尼Mk-Ⅱ（艾露比·普露专用）",
+    "name_jp": "キュベレイMk-Ⅱ（エルピー・プル専用）",
+    "name_en": "Elpeo Ple's Qubeley Mk-Ⅱ",
+    "name_th": "คิวเบเลย์มาร์คทูว์ (หุ่นของ Elpeo Ple)"
+  },
+  {
+    "name_tw": "主天使高達",
+    "name_hk": "高達基里昂斯",
+    "name_cn": "主天使高达",
+    "name_jp": "ガンダムキュリオス",
+    "name_en": "Gundam Kyrios",
+    "name_th": "กันดั้มคิวริออส"
+  },
+  {
+    "name_tw": "主天使高達（TRANS-AM）",
+    "name_hk": "高達基里昂斯（TRANS-AM）",
+    "name_cn": "主天使高达（Trans-Am）",
+    "name_jp": "ガンダムキュリオス（トランザム）",
+    "name_en": "Gundam Kyrios (Trans-Am)",
+    "name_th": "กันดั้มคิวริออส (แทรนซั่ม)"
+  },
+  {
+    "name_tw": "主天使高達（尾部推進器裝備）",
+    "name_hk": "高達基里昂斯（尾部推進器裝備）",
+    "name_cn": "主天使高达 (尾部推进器装备)",
+    "name_jp": "ガンダムキュリオス（テールブースター装備）",
+    "name_en": "Gundam Kyrios (Tail Booster)",
+    "name_th": "กันดั้มคิวริออส (ติดตั้งเทลบูสเตอร์)"
+  },
+  {
+    "name_tw": "主天使高達（尾部組件裝備）（飛行形態）",
+    "name_hk": "高達基里昂斯（尾部組件裝備）（飛行形態）",
+    "name_cn": "主天使高达（尾部套件）（飞行形态）",
+    "name_jp": "ガンダムキュリオス（テールユニット装備）（飛行形態）",
+    "name_en": "Gundam Kyrios (Tail Unit Flight Mode)",
+    "name_th": "กันดั้มคิวริออส (ติดตั้งเทลยูนิต)(ไฟลท์ฟอร์ม)"
+  },
+  {
+    "name_tw": "主天使高達（飛行形態）",
+    "name_hk": "高達基里昂斯（飛行形態）",
+    "name_cn": "主天使高达（飞行形态）",
+    "name_jp": "ガンダムキュリオス（飛行形態）",
+    "name_en": "Gundam Kyrios (Flight Mode)",
+    "name_th": "กันดั้มคิวริออส (ไฟลท์ฟอร์ม)"
+  },
+  {
+    "name_tw": "主天使號",
+    "name_hk": "主天使號",
+    "name_cn": "主天使号",
+    "name_jp": "ドミニオン",
+    "name_en": "Dominion",
+    "name_th": "โดมิเนียน"
+  },
+  {
+    "name_tw": "以身相賭",
+    "name_hk": "以身相賭",
+    "name_cn": "以身相赌",
+    "name_jp": "その身を賭して",
+    "name_en": "At the Risk of One's Life",
+    "name_th": "เอาชีวิตเป็นเดิมพัน"
+  },
+  {
+    "name_tw": "出資者",
+    "name_hk": "出資者",
+    "name_cn": "出资者",
+    "name_jp": "出資者",
+    "name_en": "Financier",
+    "name_th": "ผู้สนับสนุนเงินทุน"
+  },
+  {
+    "name_tw": "加夫蘭",
+    "name_hk": "格夫蘭",
+    "name_cn": "伽夫兰",
+    "name_jp": "ガフラン",
+    "name_en": "Gafran",
+    "name_th": "กาฟราน"
+  },
+  {
+    "name_tw": "加布斯雷",
+    "name_hk": "加布斯雷",
+    "name_cn": "卡普斯利",
+    "name_jp": "ガブスレイ",
+    "name_en": "Gabthley",
+    "name_th": "แกบเธลย์"
+  },
+  {
+    "name_tw": "加涅邦有限公司",
+    "name_hk": "加尼邦有限公司",
+    "name_cn": "加涅邦有限公司",
+    "name_jp": "カネバン有限公司",
+    "name_en": "Kaneban Co., Ltd.",
+    "name_th": "บริษัทคาเนบัน"
+  },
+  {
+    "name_tw": "加索姆（袖章軍團規格）",
+    "name_hk": "加索姆（帶袖規格）",
+    "name_cn": "加佐姆（带袖的式样）",
+    "name_jp": "ガ・ゾウム（袖付き仕様）",
+    "name_en": "Ga-Zowmn (Sleeves)",
+    "name_th": "กาโซวม (รุ่นกลุ่มปลอกแขนเสื้อ)"
+  },
+  {
+    "name_tw": "加農・伊爾弗特",
+    "name_hk": "加農・伊爾弗特",
+    "name_cn": "加农·伊尔弗特",
+    "name_jp": "キャノン・イルフート",
+    "name_en": "Cannon Illfuto",
+    "name_th": "แคนนอนอิลฟูต"
+  },
+  {
+    "name_tw": "包圍戰術",
+    "name_hk": "包圍戰術",
+    "name_cn": "包围战术",
+    "name_jp": "包囲戦術",
+    "name_en": "Siege Ploy",
+    "name_th": "กลยุทธ์ปิดล้อม"
+  },
+  {
+    "name_tw": "卡利斯・羅迪拉斯",
+    "name_hk": "卡利斯・羅迪拉斯",
+    "name_cn": "卡利斯・罗迪拉斯",
+    "name_jp": "カリス・ノーティラス",
+    "name_en": "Carris Nautilus",
+    "name_th": "คาริส นอติลุส"
+  },
+  {
+    "name_tw": "卡佳里・由拉・阿斯哈",
+    "name_hk": "卡嘉蓮・尤拉・阿斯哈",
+    "name_cn": "卡嘉莉・尤拉・阿斯哈",
+    "name_jp": "カガリ・ユラ・アスハ",
+    "name_en": "Cagalli Yula Athha",
+    "name_th": "คางาริ ยูระ อัธฮา"
+  },
+  {
+    "name_tw": "卡特爾・拉巴伯・溫拿",
+    "name_hk": "卡特爾・拉巴伯・溫拿",
+    "name_cn": "卡特尔・拉巴伯・温拿",
+    "name_jp": "カトル・ラバーバ・ウィナー",
+    "name_en": "Quatre Raberba Winner",
+    "name_th": "ควอเตอร์ ราบาร์บา วินเนอร์"
+  },
+  {
+    "name_tw": "卡斯巴爾專用高達",
+    "name_hk": "卡斯巴爾專用高達",
+    "name_cn": "卡斯巴尔专用高达",
+    "name_jp": "キャスバル専用ガンダム",
+    "name_en": "Casval's Gundam",
+    "name_th": "กันดั้มของแคสวัล"
+  },
+  {
+    "name_tw": "卡普爾",
+    "name_hk": "卡普爾",
+    "name_cn": "卡普尔",
+    "name_jp": "カプル",
+    "name_en": "Kapool",
+    "name_th": "คาพูล"
+  },
+  {
+    "name_tw": "卡爾巴迪β",
+    "name_hk": "哥邦迪β",
+    "name_cn": "加里波第β",
+    "name_jp": "ガルバルディβ",
+    "name_en": "Galbaldy Beta",
+    "name_th": "กัลบัลดีเบตา"
+  },
+  {
+    "name_tw": "卡爾馬・薩比",
+    "name_hk": "加曼・薩比",
+    "name_cn": "卡尔玛・扎比",
+    "name_jp": "ガルマ・ザビ",
+    "name_en": "Garma Zabi",
+    "name_th": "กัลม่า ซาบี้"
+  },
+  {
+    "name_tw": "卡爾斯J",
+    "name_hk": "卡爾斯J",
+    "name_cn": "卡尔斯J",
+    "name_jp": "ガルスJ",
+    "name_en": "Galluss J",
+    "name_th": "กาลุส J"
+  },
+  {
+    "name_tw": "卡爾斯K",
+    "name_hk": "扎斯K",
+    "name_cn": "卡尔斯K",
+    "name_jp": "ガルスK",
+    "name_en": "Galluss-K",
+    "name_th": "กาลุส K"
+  },
+  {
+    "name_tw": "卡薩C",
+    "name_hk": "加煞C",
+    "name_cn": "加萨C",
+    "name_jp": "ガザC",
+    "name_en": "Gaza C",
+    "name_th": "กาซา C"
+  },
+  {
+    "name_tw": "卡薩C（哈曼・坎恩專用機）",
+    "name_hk": "加煞C（哈曼・嘉專用機）",
+    "name_cn": "加萨C（哈曼・卡恩专用机）",
+    "name_jp": "ガザC（ハマーン・カーン専用機）",
+    "name_en": "Haman Karn's Gaza C",
+    "name_th": "กาซา C (หุ่นของฮามาน คาร์น)"
+  },
+  {
+    "name_tw": "卡薩D",
+    "name_hk": "卡薩D",
+    "name_cn": "加萨D",
+    "name_jp": "ガザD",
+    "name_en": "Gaza D",
+    "name_th": "กาซา D"
+  },
+  {
+    "name_tw": "卡薩D（帶袖的規格）",
+    "name_hk": "加煞D（帶袖規格）",
+    "name_cn": "加萨D（带袖的式样）",
+    "name_jp": "ガザD（袖付き仕様）",
+    "name_en": "Gaza D (Sleeves)",
+    "name_th": "กาซา D (รุ่นกลุ่มปลอกแขนเสื้อ)"
+  },
+  {
+    "name_tw": "古夫",
+    "name_hk": "老虎",
+    "name_cn": "老虎",
+    "name_jp": "グフ",
+    "name_en": "Gouf",
+    "name_th": "กูฟ"
+  },
+  {
+    "name_tw": "古夫烈焰型（海涅・威斯坦弗斯專用機）",
+    "name_hk": "烈焰老虎（海涅・威斯坦弗斯專用機）",
+    "name_cn": "烈焰老虎（海涅・威斯藤夫鲁斯专用机）",
+    "name_jp": "グフイグナイテッド（ハイネ・ヴェステンフルス専用機）",
+    "name_en": "Heine's Gouf Ignited",
+    "name_th": "กูฟอิกไนทด์ (หุ่นของไฮเน เวสเทนฟลัส)"
+  },
+  {
+    "name_tw": "古夫勝利型",
+    "name_hk": "老虎勝利型",
+    "name_cn": "老虎胜利型",
+    "name_jp": "グフ・ヴィジャンタ",
+    "name_en": "Gouf Vijayanta",
+    "name_th": "กูฟวิชันตะ"
+  },
+  {
+    "name_tw": "古恩",
+    "name_hk": "古連",
+    "name_cn": "古恩",
+    "name_jp": "グーン",
+    "name_en": "GOOhN",
+    "name_th": "กูน"
+  },
+  {
+    "name_tw": "古斯塔夫・卡爾00型",
+    "name_hk": "古斯塔夫・卡爾00型",
+    "name_cn": "古斯塔夫‧卡尔00型",
+    "name_jp": "グスタフ・カール00型",
+    "name_en": "Gustav Karl Type-00",
+    "name_th": "กุสตาฟคาร์ล ไทป์00"
+  },
+  {
+    "name_tw": "古爾・杰特克",
+    "name_hk": "古爾・傑特克",
+    "name_cn": "盖尔・杰特克",
+    "name_jp": "グエル・ジェターク",
+    "name_en": "Guel Jeturk",
+    "name_th": "กูเอล เจ็ตเทิร์ก"
+  },
+  {
+    "name_tw": "可靠的兄長",
+    "name_hk": "可靠的兄長",
+    "name_cn": "可靠的兄长",
+    "name_jp": "頼れる兄貴分",
+    "name_en": "Reliable Big Brother",
+    "name_th": "ลูกพี่ผู้พึ่งพาได้"
+  },
+  {
+    "name_tw": "史汀格・歐格雷",
+    "name_hk": "史汀・奧古利",
+    "name_cn": "史汀格・欧格雷",
+    "name_jp": "スティング・オークレー",
+    "name_en": "Sting Oakley",
+    "name_th": "สติง โอคเลย์"
+  },
+  {
+    "name_tw": "史列加・羅",
+    "name_hk": "史列加・羅",
+    "name_cn": "史雷格・罗",
+    "name_jp": "スレッガー・ロウ",
+    "name_en": "Sleggar Law",
+    "name_th": "สเลกการ์ ลอว์"
+  },
+  {
+    "name_tw": "史黛拉・路歇",
+    "name_hk": "史汀娜・露茜",
+    "name_cn": "史黛拉・鲁西耶",
+    "name_jp": "ステラ・ルーシェ",
+    "name_en": "Stellar Loussier",
+    "name_th": "สเตลลา ลูเซียร์"
+  },
+  {
+    "name_tw": "尼摩",
+    "name_hk": "雷姆",
+    "name_cn": "雷姆",
+    "name_jp": "ネモ",
+    "name_en": "Nemo",
+    "name_th": "นีโม"
+  },
+  {
+    "name_tw": "尼歐・羅安那克",
+    "name_hk": "尼歐・羅安那克",
+    "name_cn": "尼奥·罗阿诺克",
+    "name_jp": "ネオ・ロアノーク",
+    "name_en": "Neo Lorrnoke",
+    "name_th": "นีโอ ลอร์นอร์ค"
+  },
+  {
+    "name_tw": "尼羅高達",
+    "name_hk": "尼羅高達",
+    "name_cn": "尼洛斯高达",
+    "name_jp": "ネロスガンダム",
+    "name_en": "Neros Gundam",
+    "name_th": "เนรอสกันดั้ม"
+  },
+  {
+    "name_tw": "巨人殺手",
+    "name_hk": "巨人殺手",
+    "name_cn": "巨人杀手",
+    "name_jp": "ジャイアントキリング",
+    "name_en": "Giant Killing",
+    "name_th": "ไจแอนท์คิลลิ่ง"
+  },
+  {
+    "name_tw": "布魯曼",
+    "name_hk": "布魯曼",
+    "name_cn": "布鲁曼",
+    "name_jp": "プルーマ",
+    "name_en": "Pluma",
+    "name_th": "พลูม่า"
+  },
+  {
+    "name_tw": "弗拉特",
+    "name_hk": "弗拉特",
+    "name_cn": "弗拉特",
+    "name_jp": "フラット",
+    "name_en": "Flat",
+    "name_th": "แฟลต"
+  },
+  {
+    "name_tw": "弗拉特（民兵團規格）",
+    "name_hk": "弗拉特（民兵團規格）",
+    "name_cn": "弗拉特（民兵团式样）",
+    "name_jp": "フラット（ミリシャ仕様）",
+    "name_en": "Flat (Militia)",
+    "name_th": "แฟลต (รุ่นมิลิชา)"
+  },
+  {
+    "name_tw": "弗爾・伏朗托",
+    "name_hk": "弗爾・伏朗托",
+    "name_cn": "弗尔・伏朗特",
+    "name_jp": "フル・フロンタル",
+    "name_en": "Full Frontal",
+    "name_th": "ฟูล ฟรอนทัล"
+  },
+  {
+    "name_tw": "札梅爾",
+    "name_hk": "札梅爾",
+    "name_cn": "扎梅尔",
+    "name_jp": "ザメル",
+    "name_en": "Xamel",
+    "name_th": "ซาเมล"
+  },
+  {
+    "name_tw": "正義高達",
+    "name_hk": "正義高達",
+    "name_cn": "正义高达",
+    "name_jp": "ジャスティスガンダム",
+    "name_en": "Justice Gundam",
+    "name_th": "จัสติสกันดั้ม"
+  },
+  {
+    "name_tw": "正義高達（EX）",
+    "name_hk": "正義高達（EX）",
+    "name_cn": "正义高达（EX）",
+    "name_jp": "ジャスティスガンダム（EX）",
+    "name_en": "Justice Gundam (EX)",
+    "name_th": "จัสติสกันดั้ม (EX)"
+  },
+  {
+    "name_tw": "正義高達（流星裝備）",
+    "name_hk": "正義高達（流星裝備）",
+    "name_cn": "正义高达（流星装备）",
+    "name_jp": "ジャスティスガンダム（ミーティア）",
+    "name_en": "Justice Gundam (METEOR)",
+    "name_th": "จัสติสกันดั้ม (มีเทีย)"
+  },
+  {
+    "name_tw": "永恆之路",
+    "name_hk": "永恆之路",
+    "name_cn": "永恒之路",
+    "name_jp": "エターナルロード",
+    "name_en": "Eternal Road",
+    "name_th": "เอเทอร์นัลโรด"
+  },
+  {
+    "name_tw": "永恆號",
+    "name_hk": "永恆號",
+    "name_cn": "永恒号",
+    "name_jp": "エターナル",
+    "name_en": "Eternal",
+    "name_th": "เอเทอร์นัล"
+  },
+  {
+    "name_tw": "瓦特",
+    "name_hk": "瓦特",
+    "name_cn": "瓦德",
+    "name_jp": "ウァッド",
+    "name_en": "WaD",
+    "name_th": "ว็อด"
+  },
+  {
+    "name_tw": "白色方舟",
+    "name_hk": "白色方舟",
+    "name_cn": "白色方舟",
+    "name_jp": "ホワイトアーク",
+    "name_en": "White Ark",
+    "name_th": "ไวท์อาร์ค"
+  },
+  {
+    "name_tw": "白色高達",
+    "name_hk": "白色高達",
+    "name_cn": "白色高达",
+    "name_jp": "白いガンダム",
+    "name_en": "White Gundam",
+    "name_th": "กันดั้มขาว"
+  },
+  {
+    "name_tw": "白色基地",
+    "name_hk": "木馬號",
+    "name_cn": "白色基地",
+    "name_jp": "ホワイトベース",
+    "name_en": "White Base",
+    "name_th": "ไวท์เบส"
+  },
+  {
+    "name_tw": "白狼",
+    "name_hk": "白狼",
+    "name_cn": "白狼",
+    "name_jp": "白い狼",
+    "name_en": "White Wolf",
+    "name_th": "หมาป่าสีขาว"
+  },
+  {
+    "name_tw": "目標排除",
+    "name_hk": "目標排除",
+    "name_cn": "目标排除",
+    "name_jp": "標的の排除",
+    "name_en": "Eliminate Target",
+    "name_th": "กำจัดเป้าหมาย"
+  },
+  {
+    "name_tw": "交織的祝福",
+    "name_hk": "交織的祝福",
+    "name_cn": "编织的祝福",
+    "name_jp": "紡がれる祝福",
+    "name_en": "Interwoven Blessings",
+    "name_th": "พรที่ถักทอขึ้น"
+  },
+  {
+    "name_tw": "伊弗利特勇士型",
+    "name_hk": "伊夫利特勇士型",
+    "name_cn": "伊夫里特勇士型",
+    "name_jp": "イフリート・シュナイド",
+    "name_en": "Efreet Schneid",
+    "name_th": "อีฟรีท ชไนด์"
+  },
+  {
+    "name_tw": "伊格爾",
+    "name_hk": "伊格爾",
+    "name_cn": "伊盖尔",
+    "name_jp": "イーゲル",
+    "name_en": "Eagail",
+    "name_th": "อีเกล"
+  },
+  {
+    "name_tw": "伊茲瑪・殖民地",
+    "name_hk": "伊茲瑪・殖民衛星",
+    "name_cn": "伊兹玛殖民卫星",
+    "name_jp": "イズマ･コロニー",
+    "name_en": "Izuma Colony",
+    "name_th": "อิซูม่าโคโลนี่"
+  },
+  {
+    "name_tw": "伊歐・弗萊明",
+    "name_hk": "以奧・富林明古",
+    "name_cn": "伊欧・弗莱明",
+    "name_jp": "イオ・フレミング",
+    "name_en": "Io Fleming",
+    "name_th": "อิโอ เฟลมมิ่ง"
+  },
+  {
+    "name_tw": "伊歐瑪格奴索",
+    "name_hk": "伊歐瑪格奴索",
+    "name_cn": "尤玛恩托",
+    "name_jp": "イオマグヌッソ",
+    "name_en": "Yomagn'tho",
+    "name_th": "อิโอมักนุสโซ"
+  },
+  {
+    "name_tw": "伊薩克・焦耳",
+    "name_hk": "伊撒古・尊路",
+    "name_cn": "伊扎克・玖尔",
+    "name_jp": "イザーク・ジュール",
+    "name_en": "Yzak Jule",
+    "name_th": "อิซาค จูล"
+  },
+  {
+    "name_tw": "伊藤・劍",
+    "name_hk": "伊藤・劍",
+    "name_cn": "伊藤・剑",
+    "name_jp": "イットウ・ツルギ",
+    "name_en": "Ittou Tsurugi",
+    "name_th": "อิตโต สึรูงิ"
+  },
+  {
+    "name_tw": "伊蘭・凱萊斯（強化人士4號）",
+    "name_hk": "伊蘭・凱萊斯（強化人士4號）",
+    "name_cn": "伊兰・凯莱斯（强化人4号）",
+    "name_jp": "エラン・ケレス（強化人士4号）",
+    "name_en": "Elan Ceres (Enhanced Person Number 4)",
+    "name_th": "เอลัน เคเรส (มนุษย์แปลงหมายเลข 4)"
+  },
+  {
+    "name_tw": "伊蘭・凱萊斯（強化人士5號）",
+    "name_hk": "伊蘭・凱萊斯（強化人士5號）",
+    "name_cn": "伊兰・凯莱斯（强化人5号）",
+    "name_jp": "エラン・ケレス（強化人士5号）",
+    "name_en": "Elan Ceres (Enhanced Person Number 5)",
+    "name_th": "เอลัน เคเรส (มนุษย์แปลงหมายเลข 5)"
+  },
+  {
+    "name_tw": "光之翼",
+    "name_hk": "光之翼",
+    "name_cn": "光之翼",
+    "name_jp": "光の翼",
+    "name_en": "Wings of Light",
+    "name_th": "ปีกแห่งแสง"
+  },
+  {
+    "name_tw": "全裝甲型・高達（雷霆宙域版）（EX）",
+    "name_hk": "全裝甲型・高達（雷霆戰線版）（EX）",
+    "name_cn": "全装甲・高达（雷霆宙域版）（EX）",
+    "name_jp": "フルアーマー・ガンダム（サンダーボルト版）（EX）",
+    "name_en": "Gundam Full Armor (Thunderbolt) (EX)",
+    "name_th": "ฟูลอาร์เมอร์กันดั้ม (ธันเดอร์โบลท์เวอร์ชัน)(EX)"
+  },
+  {
+    "name_tw": "全裝甲型高達NT-1",
+    "name_hk": "全裝甲型高達NT-1",
+    "name_cn": "全装甲高达NT-1",
+    "name_jp": "ガンダムNT-1フルアーマー",
+    "name_en": "Gundam NT-1 Full Armor",
+    "name_th": "กันดั้ม NT-1 ฟูลอาร์เมอร์"
+  },
+  {
+    "name_tw": "全裝甲獨角獸高達（破壞模式）",
+    "name_hk": "全武裝獨角獸高達（破壞模式）",
+    "name_cn": "全装甲独角兽高达（毁灭模式）",
+    "name_jp": "フルアーマー・ユニコーンガンダム（デストロイモード）",
+    "name_en": "Full Armor Unicorn Gundam (Destroy Mode)",
+    "name_th": "ฟูลอาร์เมอร์ยูนิคอร์นกันดั้ม (เดสทรอยโหมด)"
+  },
+  {
+    "name_tw": "全裝甲獨角獸高達（獨角獸模式）",
+    "name_hk": "全武裝獨角獸高達（獨角獸模式）",
+    "name_cn": "全装甲独角兽高达（独角兽模式）",
+    "name_jp": "フルアーマー・ユニコーンガンダム（ユニコーンモード）",
+    "name_en": "Full Armor Unicorn Gundam (Unicorn Mode)",
+    "name_th": "ฟูลอาร์เมอร์ยูนิคอร์นกันดั้ม (ยูนิคอร์นโหมด)"
+  },
+  {
+    "name_tw": "全領域攻擊",
+    "name_hk": "全方位攻擊",
+    "name_cn": "全方位攻击",
+    "name_jp": "オールレンジ攻撃",
+    "name_en": "All-Range Attack",
+    "name_th": "โจมตีทุกระยะทาง"
+  },
+  {
+    "name_tw": "全彈發射",
+    "name_hk": "全彈發射",
+    "name_cn": "全弹发射",
+    "name_jp": "一斉発射",
+    "name_en": "Simultaneous Fire",
+    "name_th": "ระดมยิง"
+  },
+  {
+    "name_tw": "吉姆",
+    "name_hk": "吉姆",
+    "name_cn": "吉姆",
+    "name_jp": "ジム",
+    "name_en": "GM",
+    "name_th": "จิม"
+  },
+  {
+    "name_tw": "吉姆・狙擊型Ⅱ",
+    "name_hk": "吉姆・狙擊型Ⅱ",
+    "name_cn": "狙击型吉姆Ⅱ",
+    "name_jp": "ジム・スナイパーⅡ",
+    "name_en": "GM Sniper Ⅱ",
+    "name_th": "จิมสไนเปอร์ทู"
+  },
+  {
+    "name_tw": "吉姆Ⅲ",
+    "name_hk": "吉姆Ⅲ",
+    "name_cn": "吉姆Ⅲ",
+    "name_jp": "ジムⅢ",
+    "name_en": "GM Ⅲ",
+    "name_th": "จิมทรี"
+  },
+  {
+    "name_tw": "吉姆加農Ⅱ",
+    "name_hk": "吉姆加農Ⅱ",
+    "name_cn": "吉姆加农Ⅱ",
+    "name_jp": "ジム・キャノンⅡ",
+    "name_en": "GM Cannon Ⅱ",
+    "name_th": "จิมแคนน่อน Ⅱ"
+  },
+  {
+    "name_tw": "吉姆改",
+    "name_hk": "吉姆改",
+    "name_cn": "吉姆改",
+    "name_jp": "ジム改",
+    "name_en": "GM Type C",
+    "name_th": "จิมรุ่นปรับปรุง"
+  },
+  {
+    "name_tw": "吉姆特裝型",
+    "name_hk": "吉姆特裝型",
+    "name_cn": "吉姆改装型",
+    "name_jp": "ジム・カスタム",
+    "name_en": "GM Custom",
+    "name_th": "จิมคัสตอม"
+  },
+  {
+    "name_tw": "吉拉・祖魯",
+    "name_hk": "基拉・祖魯",
+    "name_cn": "基拉・祖鲁",
+    "name_jp": "ギラ・ズール",
+    "name_en": "Geara Zulu",
+    "name_th": "กีร่า ซูลู"
+  },
+  {
+    "name_tw": "吉拉・祖魯（安傑羅・梭斐專用機）",
+    "name_hk": "基拉・祖魯（安傑洛・梭裴專用機）",
+    "name_cn": "基拉・祖鲁（安杰洛・梭裴专用机）",
+    "name_jp": "ギラ・ズール（アンジェロ・ザウパー専用機）",
+    "name_en": "Angelo's Geara Zulu",
+    "name_th": "กีร่า ซูลู (ของแองเจโล ซาวเปอร์)"
+  },
+  {
+    "name_tw": "吉拉・祖魯（親衛隊機）",
+    "name_hk": "基拉・祖魯（親衛隊機）",
+    "name_cn": "基拉・祖鲁（亲卫队机）",
+    "name_jp": "ギラ・ズール（親衛隊機）",
+    "name_en": "Geara Zulu (Guards Type)",
+    "name_th": "กีร่า ซูลู (รุ่นหน่วยองครักษ์)"
+  },
+  {
+    "name_tw": "吉拉・德卡",
+    "name_hk": "基拉・德卡",
+    "name_cn": "基拉・德卡",
+    "name_jp": "ギラ・ドーガ",
+    "name_en": "Geara Doga",
+    "name_th": "เกียร่า โดก้า"
+  },
+  {
+    "name_tw": "吉拉・德卡（重武裝規格）",
+    "name_hk": "基拉・德卡（重武裝規格）",
+    "name_cn": "基拉・德卡（重武装式样）",
+    "name_jp": "ギラ・ドーガ（重武装仕様）",
+    "name_en": "Geara Doga (Heavy Armed Type)",
+    "name_th": "เกียร่า โดก้า (รุ่นติดอาวุธหนัก)"
+  },
+  {
+    "name_tw": "吉拉・德卡（帶袖的規格）",
+    "name_hk": "基拉・德卡（帶袖規格）",
+    "name_cn": "基拉・德卡（带袖的式样）",
+    "name_jp": "ギラ・ドーガ（袖付き仕様）",
+    "name_en": "Geara Doga (Sleeves)",
+    "name_th": "กีร่า โดก้า (รุ่นกลุ่มปลอกแขนเสื้อ)"
+  },
+  {
+    "name_tw": "吉拉・德卡（蕾森・史奈德機）",
+    "name_hk": "基拉・德卡（莉珍・舒奈德機）",
+    "name_cn": "基拉・德卡（列珍・修奈特机）",
+    "name_jp": "ギラ・ドーガ （レズン・シュナイダー機）",
+    "name_en": "Rezin's Geara Doga",
+    "name_th": "เกียร่า โดก้า (หุ่นของเรซิ่น ชไนเดอร์)"
+  },
+  {
+    "name_tw": "吉昂",
+    "name_hk": "強人",
+    "name_cn": "强人",
+    "name_jp": "ギャン",
+    "name_en": "Gyan",
+    "name_th": "แก๊ง"
+  },
+  {
+    "name_tw": "吉昂（白瓷矛裝備）（GQ）",
+    "name_hk": "吉昂（白瓷矛裝備）（GQ）",
+    "name_cn": "强人（白瓷装备）（GQ）",
+    "name_jp": "ギャン（ハクジ装備）（GQ）",
+    "name_en": "Gyan Hakuji-Packs (GQ)",
+    "name_th": "แก๊ง (ติดตั้งฮาคุจิ)(GQ)"
+  },
+  {
+    "name_tw": "吉翁克",
+    "name_hk": "自護號",
+    "name_cn": "吉翁号",
+    "name_jp": "ジオング",
+    "name_en": "Zeong",
+    "name_th": "ซีอองก์"
+  },
+  {
+    "name_tw": "吉翁克（頭部）",
+    "name_hk": "自護號（頭部）",
+    "name_cn": "吉翁号（头部）",
+    "name_jp": "ジオング（ヘッド）",
+    "name_en": "Zeong (Head)",
+    "name_th": "ซีอองก์ (เฮด)"
+  },
+  {
+    "name_tw": "吉翁的殘光",
+    "name_hk": "吉翁的殘光",
+    "name_cn": "吉翁的残光",
+    "name_jp": "ジオンの残光",
+    "name_en": "Afterglow of Zeon",
+    "name_th": "แสงตกค้างของซีอ้อน"
+  },
+  {
+    "name_tw": "吉翁殘黨軍",
+    "name_hk": "自護殘黨軍",
+    "name_cn": "吉翁残党军",
+    "name_jp": "ジオン残党軍",
+    "name_en": "Zeon Remnant Forces",
+    "name_th": "เหล่าซากเดนสงครามซีอ้อน"
+  },
+  {
+    "name_tw": "地球的魔女",
+    "name_hk": "地球的魔女",
+    "name_cn": "地球的魔女",
+    "name_jp": "地球の魔女",
+    "name_en": "Witches from Earth",
+    "name_th": "แม่มดจากโลก"
+  },
+  {
+    "name_tw": "地獄死神高達",
+    "name_hk": "地獄死神高達",
+    "name_cn": "地狱死神高达",
+    "name_jp": "ガンダムデスサイズヘル",
+    "name_en": "Gundam Deathscythe Hell",
+    "name_th": "กันดั้มเดธไซธ์เฮล"
+  },
+  {
+    "name_tw": "地獄死神高達（EW版）",
+    "name_hk": "地獄死神高達（EX版）",
+    "name_cn": "地狱死神高达（EW版）",
+    "name_jp": "ガンダムデスサイズヘル（EW版）",
+    "name_en": "Gundam Deathscythe Hell (EW)",
+    "name_th": "กันดั้มเดธไซธ์เฮล (เวอร์ชัน EW)"
+  },
+  {
+    "name_tw": "多利德亞",
+    "name_hk": "多利德亞",
+    "name_cn": "多利德亚",
+    "name_jp": "ドリテア",
+    "name_en": "Doritea",
+    "name_th": "โดริเทีย"
+  },
+  {
+    "name_tw": "多門・火州",
+    "name_hk": "杜門・卡遜",
+    "name_cn": "多蒙・卡修",
+    "name_jp": "ドモン・カッシュ",
+    "name_en": "Domon Kasshu",
+    "name_th": "โดม่อน คัช"
+  },
+  {
+    "name_tw": "多普戰機",
+    "name_hk": "多普戰機",
+    "name_cn": "多普战斗机",
+    "name_jp": "ドップ",
+    "name_en": "Dopp",
+    "name_th": "ด็อป"
+  },
+  {
+    "name_tw": "多普戰機（卡爾馬・薩比専用）",
+    "name_hk": "多普戰機（加曼・薩比專用）",
+    "name_cn": "多普战斗机（卡尔玛・扎比专用）",
+    "name_jp": "ドップ（ガルマ・ザビ専用）",
+    "name_en": "Garma's Dopp",
+    "name_th": "ด็อป (หุ่นของกัลม่า ซาบี้)"
+  },
+  {
+    "name_tw": "安多拉",
+    "name_hk": "安多拉",
+    "name_cn": "恩多拉",
+    "name_jp": "エンドラ",
+    "name_en": "Endra",
+    "name_th": "เอนดรา"
+  },
+  {
+    "name_tw": "安克夏",
+    "name_hk": "安克夏",
+    "name_cn": "安克夏",
+    "name_jp": "アンクシャ",
+    "name_en": "Anksha",
+    "name_th": "อันคชา"
+  },
+  {
+    "name_tw": "安迪米翁之鷹",
+    "name_hk": "安迪蒙之鷹",
+    "name_cn": "恩迪米恩之鹰",
+    "name_jp": "エンデュミオンの鷹",
+    "name_en": "Hawk of Endymion",
+    "name_th": "เหยี่ยวแห่งเอนดิเมียน"
+  },
+  {
+    "name_tw": "安德列・渥特菲德",
+    "name_hk": "安德魯・包樸菲杜",
+    "name_cn": "安德鲁・巴尔特菲尔德",
+    "name_jp": "アンドリュー・バルトフェルド",
+    "name_en": "Andrew Waldfeld",
+    "name_th": "แอนดรูว์ วอลท์เฟลด์"
+  },
+  {
+    "name_tw": "托席特",
+    "name_hk": "托席特",
+    "name_cn": "多斯特",
+    "name_jp": "ドーシート",
+    "name_en": "Daughseat",
+    "name_th": "โดซีท"
+  },
+  {
+    "name_tw": "托勒密號",
+    "name_hk": "托勒密號",
+    "name_cn": "托勒密号",
+    "name_jp": "プトレマイオス",
+    "name_en": "Ptolemaios",
+    "name_th": "ปโตเลไมออส"
+  },
+  {
+    "name_tw": "托爾吉斯",
+    "name_hk": "多魯基斯",
+    "name_cn": "多鲁基斯",
+    "name_jp": "トールギス",
+    "name_en": "Tallgeese",
+    "name_th": "ทอลกีส"
+  },
+  {
+    "name_tw": "托爾吉斯Ⅱ",
+    "name_hk": "多魯基斯Ⅱ",
+    "name_cn": "多鲁基斯Ⅱ",
+    "name_jp": "トールギスⅡ",
+    "name_en": "Tallgeese Ⅱ",
+    "name_th": "ทอลกีส Ⅱ"
+  },
+  {
+    "name_tw": "托爾吉斯Ⅲ",
+    "name_hk": "多魯基斯Ⅲ",
+    "name_cn": "多鲁基斯Ⅲ",
+    "name_jp": "トールギスⅢ",
+    "name_en": "Tallgeese Ⅲ",
+    "name_th": "ทอลกีส Ⅲ"
+  },
+  {
+    "name_tw": "收藏型・高性能薩克",
+    "name_hk": "收藏型・高渣古",
+    "name_cn": "民用型高扎古",
+    "name_jp": "ホビー・ハイザック",
+    "name_en": "Hobby Hizack",
+    "name_th": "ฮอบบี้ ไฮแซ็ค"
+  },
+  {
+    "name_tw": "有線式手臂",
+    "name_hk": "有線式手臂",
+    "name_cn": "有线式手臂",
+    "name_jp": "有線式アーム",
+    "name_en": "Wire-Guided Arm",
+    "name_th": "แขนกลแบบมีสาย"
+  },
+  {
+    "name_tw": "死神高達",
+    "name_hk": "死神高達",
+    "name_cn": "死神高达",
+    "name_jp": "ガンダムデスサイズ",
+    "name_en": "Gundam Deathscythe",
+    "name_th": "กันดั้มเดธไซธ์"
+  },
+  {
+    "name_tw": "百式",
+    "name_hk": "百式",
+    "name_cn": "百式",
+    "name_jp": "百式",
+    "name_en": "Hyaku-Shiki",
+    "name_th": "เฮียกุชิกิ"
+  },
+  {
+    "name_tw": "百里",
+    "name_hk": "百里",
+    "name_cn": "百里",
+    "name_jp": "百里",
+    "name_en": "Hyakuri",
+    "name_th": "เฮียกุริ"
+  },
+  {
+    "name_tw": "百鍊",
+    "name_hk": "百鍊",
+    "name_cn": "百炼",
+    "name_jp": "百錬",
+    "name_en": "Hyakuren",
+    "name_th": "เฮียกุเรน"
+  },
+  {
+    "name_tw": "百鍊（阿蜜達機）",
+    "name_hk": "百鍊（亞米達機）",
+    "name_cn": "百炼（阿米达机）",
+    "name_jp": "百錬（アミダ機）",
+    "name_en": "Amida's Hyakuren",
+    "name_th": "เฮียกุเรน (หุ่นของอามิด้า)"
+  },
+  {
+    "name_tw": "米利亞爾特・匹斯克拉福特",
+    "name_hk": "米利亞爾特・卑斯賴多",
+    "name_cn": "米利亚尔特・匹斯克拉福特",
+    "name_jp": "ミリアルド・ピースクラフト",
+    "name_en": "Milliardo Peacecraft",
+    "name_th": "มิลเลียร์โด พีซคราฟต์"
+  },
+  {
+    "name_tw": "米海爾・卡明斯基",
+    "name_hk": "米哈路・卡明斯基",
+    "name_cn": "米海尔・卡明斯基",
+    "name_jp": "ミハイル・カミンスキー",
+    "name_en": "Mikhail Kaminsky",
+    "name_th": "มิฮาอิล คามินสกี้"
+  },
+  {
+    "name_tw": "米奧琳涅・連布蘭＆學園艦",
+    "name_hk": "米奧莉奈・連布蘭＆學園艦",
+    "name_cn": "米奥莉奈・伦布兰＆学园舰",
+    "name_jp": "ミオリネ・レンブラン＆学園艦",
+    "name_en": "Miorine Rembran & Academy Ship",
+    "name_th": "มิโอรีน เรมแบรน & ยานโรงเรียน"
+  },
+  {
+    "name_tw": "米歇爾・崔尼提",
+    "name_hk": "米凱魯・東尼迪",
+    "name_cn": "米海尔・特里尼迪",
+    "name_jp": "ミハエル・トリニティ",
+    "name_en": "Michael Trinity",
+    "name_th": "มิฮาเอล ทรินิตี้"
+  },
+  {
+    "name_tw": "老兵會合",
+    "name_hk": "老兵會合",
+    "name_cn": "老兵会合",
+    "name_jp": "古参の合流",
+    "name_en": "Veterans Joining Forces",
+    "name_th": "การสมทบของรุ่นเก๋า"
+  },
+  {
+    "name_tw": "老練的戰法",
+    "name_hk": "老練的戰法",
+    "name_cn": "老练的战法",
+    "name_jp": "老練な戦法",
+    "name_en": "Veteran Tactics",
+    "name_th": "กลยุทธ์ช่ำชอง"
+  },
+  {
+    "name_tw": "自由高達",
+    "name_hk": "自由高達",
+    "name_cn": "自由高达",
+    "name_jp": "フリーダムガンダム",
+    "name_en": "Freedom Gundam",
+    "name_th": "ฟรีดอมกันดั้ม"
+  },
+  {
+    "name_tw": "自由高達（流星裝備）",
+    "name_hk": "自由高達（流星裝備）",
+    "name_cn": "自由高达（流星装备）",
+    "name_jp": "フリーダムガンダム（ミーティア）",
+    "name_en": "Freedom Gundam (METEOR)",
+    "name_th": "ฟรีดอมกันดั้ม (มีเทีย)"
+  },
+  {
+    "name_tw": "艾亞利茲",
+    "name_hk": "航空力士",
+    "name_cn": "艾亚里斯",
+    "name_jp": "エアリーズ",
+    "name_en": "Aries",
+    "name_th": "แอรีส"
+  },
+  {
+    "name_tw": "艾亞利茲（諾茵機）",
+    "name_hk": "航空力士（奈茵機）",
+    "name_cn": "艾亚里斯（诺茵机）",
+    "name_jp": "エアリーズ（ノイン機）",
+    "name_en": "Noin's Aries",
+    "name_th": "แอรีส (ของนอยน์)"
+  },
+  {
+    "name_tw": "艾妮爾・愛爾",
+    "name_hk": "艾妮露・愛爾",
+    "name_cn": "艾尼尔・艾尔",
+    "name_jp": "エニル・エル",
+    "name_en": "Ennil El",
+    "name_th": "เอนนิล เอล"
+  },
+  {
+    "name_tw": "艾格沙貝・奧立弗",
+    "name_hk": "艾格沙貝・奧立弗",
+    "name_cn": "泽维尔·奥利维特",
+    "name_jp": "エグザベ・オリべ",
+    "name_en": "Xavier Olivette",
+    "name_th": "เอ็กซาเวียร์ โอลิเว็ตต์"
+  },
+  {
+    "name_tw": "艾格沙貝専用吉昂（白瓷矛裝備）（GQ）",
+    "name_hk": "艾古沙貝專用強人（白瓷矛裝備）（GQ）",
+    "name_cn": "泽维尔专用强人（白瓷装备）（GQ）",
+    "name_jp": "エグザベ専用ギャン（ハクジ装備）（GQ）",
+    "name_en": "Xavier's Gyan Hakuji-Packs (GQ)",
+    "name_th": "แก๊งของเอ็กซาเวียร์ (ติดตั้งฮาคุจิ)(GQ)"
+  },
+  {
+    "name_tw": "艾格薩斯",
+    "name_hk": "艾格薩斯",
+    "name_cn": "艾格萨斯",
+    "name_jp": "エグザス",
+    "name_en": "Exass",
+    "name_th": "เอ็กซัส"
+  },
+  {
+    "name_tw": "艾爾美斯",
+    "name_hk": "愛美號",
+    "name_cn": "艾尔美斯",
+    "name_jp": "エルメス",
+    "name_en": "Elmeth",
+    "name_th": "เอลเมธ"
+  },
+  {
+    "name_tw": "艾瑪・辛",
+    "name_hk": "愛瑪・辛",
+    "name_cn": "艾玛・辛",
+    "name_jp": "エマ・シーン",
+    "name_en": "Emma Sheen",
+    "name_th": "เอม่า ชีน"
+  },
+  {
+    "name_tw": "伯勞隊的壁壘",
+    "name_hk": "修羅隊的壁壘",
+    "name_cn": "修拉克队的壁垒",
+    "name_jp": "シュラク隊の防壁",
+    "name_en": "Shrike Team's Bulwark",
+    "name_th": "กำแพงป้องกันแห่งหน่วยไชรค์"
+  },
+  {
+    "name_tw": "伯爾加納",
+    "name_hk": "博加農",
+    "name_cn": "博加农",
+    "name_jp": "ボルジャーノン",
+    "name_en": "Borjarnon",
+    "name_th": "บอร์จานอน"
+  },
+  {
+    "name_tw": "伽莫夫號",
+    "name_hk": "伽莫夫號",
+    "name_cn": "伽莫夫号",
+    "name_jp": "ガモフ",
+    "name_en": "Gamow",
+    "name_th": "กามอฟ"
+  },
+  {
+    "name_tw": "佐渥特",
+    "name_hk": "突騎兵",
+    "name_cn": "传令骑兵",
+    "name_jp": "ザウォート",
+    "name_en": "Zowort",
+    "name_th": "ซอวอร์ต"
+  },
+  {
+    "name_tw": "佐諾",
+    "name_hk": "桑羅",
+    "name_cn": "佐诺",
+    "name_jp": "ゾノ",
+    "name_en": "ZnO",
+    "name_th": "โซโน่"
+  },
+  {
+    "name_tw": "克瓦特羅・巴吉納",
+    "name_hk": "古華多羅・巴茲拿",
+    "name_cn": "库瓦特罗・巴吉纳",
+    "name_jp": "クワトロ・バジーナ",
+    "name_en": "Quattro Bajeena",
+    "name_th": "ควาโทร บาจีน่า"
+  },
+  {
+    "name_tw": "克莉絲汀・邁肯錫",
+    "name_hk": "克莉絲汀娜・瑪肯吉",
+    "name_cn": "克莉丝汀娜・玛肯吉",
+    "name_jp": "クリスチーナ・マッケンジー",
+    "name_en": "Christina Mackenzie",
+    "name_th": "คริสติน่า แมคเคนซี่"
+  },
+  {
+    "name_tw": "利迪・馬瑟納斯",
+    "name_hk": "利迪・馬瑟納斯",
+    "name_cn": "利迪・马瑟纳斯",
+    "name_jp": "リディ・マーセナス",
+    "name_en": "Riddhe Marcenas",
+    "name_th": "ริดดี มาเซนัส"
+  },
+  {
+    "name_tw": "坎沙",
+    "name_hk": "坎沙",
+    "name_cn": "基沙",
+    "name_jp": "キャンサー",
+    "name_en": "Cancer",
+    "name_th": "แคนเซอร์"
+  },
+  {
+    "name_tw": "妖精高達",
+    "name_hk": "妖精高達",
+    "name_cn": "精灵高达",
+    "name_jp": "ガンダム・ピクシー",
+    "name_en": "Gundam Pixy",
+    "name_th": "กันดั้มพิกซี"
+  },
+  {
+    "name_tw": "完美型突擊高達",
+    "name_hk": "完美突擊高達",
+    "name_cn": "完美型强袭高达",
+    "name_jp": "パーフェクトストライクガンダム",
+    "name_en": "Perfect Strike Gundam",
+    "name_th": "เพอร์เฟ็คท์สไตรค์กันดั้ม"
+  },
+  {
+    "name_tw": "宏・浦木",
+    "name_hk": "宏・浦木",
+    "name_cn": "浦木宏",
+    "name_jp": "コウ・ウラキ",
+    "name_en": "Kou Uraki",
+    "name_th": "โค อุรากิ"
+  },
+  {
+    "name_tw": "希洛・唯",
+    "name_hk": "希羅・尤",
+    "name_cn": "希罗・尤尔",
+    "name_jp": "ヒイロ・ユイ",
+    "name_en": "Heero Yuy",
+    "name_th": "ฮีโร่ ยุย"
+  },
+  {
+    "name_tw": "希望高達",
+    "name_hk": "希望高達",
+    "name_cn": "日升高达",
+    "name_jp": "ライジングガンダム",
+    "name_en": "Rising Gundam",
+    "name_th": "ไรซิ่งกันดั้ม"
+  },
+  {
+    "name_tw": "我就是新人類",
+    "name_hk": "我是新人類",
+    "name_cn": "我是新人类",
+    "name_jp": "僕がニュータイプだ",
+    "name_en": "I'm a Newtype",
+    "name_th": "ฉันคือนิวไทป์"
+  },
+  {
+    "name_tw": "扭曲之念",
+    "name_hk": "扭曲之念",
+    "name_cn": "扭曲之念",
+    "name_jp": "歪んだ想い",
+    "name_en": "Warped Intent",
+    "name_th": "ความรู้สึกบิดเบี้ยว"
+  },
+  {
+    "name_tw": "技術提供",
+    "name_hk": "技術提供",
+    "name_cn": "技术提供",
+    "name_jp": "技術供与",
+    "name_en": "Teaching New Techniques",
+    "name_th": "การถ่ายทอดเทคโนโลยี"
+  },
+  {
+    "name_tw": "村雨",
+    "name_hk": "村雨",
+    "name_cn": "村雨",
+    "name_jp": "ムラサメ",
+    "name_en": "Murasame",
+    "name_th": "มุราซาเมะ"
+  },
+  {
+    "name_tw": "村雨（安德列・渥特菲德專用機）",
+    "name_hk": "姆拉沙美（安德魯・包樸菲杜專用機）",
+    "name_cn": "村雨（安德鲁・巴尔特菲尔德专用机）",
+    "name_jp": "ムラサメ（アンドリュー・バルトフェルド専用機）",
+    "name_en": "Waldfeld's Murasame",
+    "name_th": "มุราซาเมะ (หุ่นของแอนดรูว์ วอลท์เฟลด์)"
+  },
+  {
+    "name_tw": "決鬥高達",
+    "name_hk": "決鬥高達",
+    "name_cn": "决斗高达",
+    "name_jp": "デュエルガンダム",
+    "name_en": "Duel Gundam",
+    "name_th": "ดูเอลกันดั้ม"
+  },
+  {
+    "name_tw": "決鬥高達 強襲護甲裝備",
+    "name_hk": "決鬥高達 強襲護甲裝備",
+    "name_cn": "决斗高达 强袭尸装",
+    "name_jp": "デュエルガンダム アサルトシュラウド",
+    "name_en": "Duel Gundam (Assault Shroud)",
+    "name_th": "ดูเอลกันดั้ม แอสซอลท์ชราวด์"
+  },
+  {
+    "name_tw": "決意的眼神",
+    "name_hk": "決意的眼神",
+    "name_cn": "决意的眼神",
+    "name_jp": "決意の眼差し",
+    "name_en": "Look of Determination",
+    "name_th": "แววตาแห่งความมุ่งมั่น"
+  },
+  {
+    "name_tw": "決戰王牌",
+    "name_hk": "決戰的王牌",
+    "name_cn": "决战的王牌",
+    "name_jp": "決戦の切り札",
+    "name_en": "Decisive Last Resort",
+    "name_th": "ไพ่ตายของศึกตัดสิน"
+  },
+  {
+    "name_tw": "沃多姆",
+    "name_hk": "沃多姆",
+    "name_cn": "沃多姆",
+    "name_jp": "ウォドム",
+    "name_en": "WaDom",
+    "name_th": "โวดอม"
+  },
+  {
+    "name_tw": "沙貝特",
+    "name_hk": "沙貝特",
+    "name_cn": "巨蛇",
+    "name_jp": "サーペント",
+    "name_en": "Serpent",
+    "name_th": "เซอร์เพนท์"
+  },
+  {
+    "name_tw": "沙瑟斯專用AEU制定式特裝型（摩拉利亞開發實驗型）",
+    "name_hk": "撒祖斯專用AEU依拉古頓特裝型（摩拉利亞開發實驗型）",
+    "name_cn": "萨谢斯专用AEU制定式改装型（莫拉利亚开发实验型）",
+    "name_jp": "サーシェス専用AEUイナクトカスタム（モラリア開発実験型）",
+    "name_en": "Al-Saachez's AEU Enact Custom Moralia Development Experiment Type",
+    "name_th": "AEU อีแน็คคัสตอมของซาซีส์ (รุ่นโมราเลียทดสอบการพัฒนา)"
+  },
+  {
+    "name_tw": "沙漠之虎",
+    "name_hk": "沙漠之虎",
+    "name_cn": "沙漠之虎",
+    "name_jp": "砂漠の虎",
+    "name_en": "The Desert Tiger",
+    "name_th": "พยัคฆ์ทะเลทราย"
+  },
+  {
+    "name_tw": "沙漠地下基地",
+    "name_hk": "沙漠地下基地",
+    "name_cn": "沙漠地下基地",
+    "name_jp": "砂漠地下基地",
+    "name_en": "Underground Desert Base",
+    "name_th": "ฐานทัพใต้ทะเลทราย"
+  },
+  {
+    "name_tw": "沙漠高達",
+    "name_hk": "沙漠高達",
+    "name_cn": "沙漠高达",
+    "name_jp": "ガンダムサンドロック",
+    "name_en": "Gundam Sandrock",
+    "name_th": "กันดั้มแซนด์ร็อค"
+  },
+  {
+    "name_tw": "沙漠高達改",
+    "name_hk": "沙漠高達改",
+    "name_cn": "沙漠高达改",
+    "name_jp": "ガンダムサンドロック改",
+    "name_en": "Gundam Sandrock Custom",
+    "name_th": "กันดั้มแซนด์ร็อครุ่นปรับปรุง"
+  },
+  {
+    "name_tw": "沙漠高達改（EW版）",
+    "name_hk": "沙漠高達改（EW版）",
+    "name_cn": "沙漠高达改（EW版）",
+    "name_jp": "ガンダムサンドロック改（EW版）",
+    "name_en": "Gundam Sandrock Custom (EW)",
+    "name_th": "กันดั้มแซนด์ร็อครุ่นปรับปรุง (เวอร์ชัน EW)"
+  },
+  {
+    "name_tw": "沙薩比",
+    "name_hk": "沙煞比",
+    "name_cn": "沙扎比",
+    "name_jp": "サザビー",
+    "name_en": "Sazabi",
+    "name_th": "ซาซาบี"
+  },
+  {
+    "name_tw": "狂飆迴旋擊",
+    "name_hk": "狂飆迴旋擊",
+    "name_cn": "疾风怒涛",
+    "name_jp": "シュトゥルム・ウント・ドランク",
+    "name_en": "Sturm und Drang",
+    "name_th": "พายุและแรงผลักดัน"
+  },
+  {
+    "name_tw": "角色請求",
+    "name_hk": "角色招募",
+    "name_cn": "角色请求",
+    "name_jp": "キャラリクエスト",
+    "name_en": "Character Requests",
+    "name_th": "แกลลอรีเควสต์"
+  },
+  {
+    "name_tw": "貝爾汀格",
+    "name_hk": "貝迪哥",
+    "name_cn": "贝迪哥",
+    "name_jp": "ベルティゴ",
+    "name_en": "Bertigo",
+    "name_th": "เบอร์ติโก"
+  },
+  {
+    "name_tw": "貝羅納",
+    "name_hk": "貝羅納",
+    "name_cn": "维罗纳",
+    "name_jp": "ベロナ",
+    "name_en": "Bellona",
+    "name_th": "เบลโลน่า"
+  },
+  {
+    "name_tw": "車懸之陣",
+    "name_hk": "車懸之陣",
+    "name_cn": "车悬之阵",
+    "name_jp": "車懸りの陣",
+    "name_en": "Wheel Spoke Formation",
+    "name_th": "กระบวนทัพพยุหะกงล้อ"
+  },
+  {
+    "name_tw": "那架看起來比較強耶？",
+    "name_hk": "那一方不是看來更強嗎？",
+    "name_cn": "对方似乎更强？",
+    "name_jp": "あっちの方が強そうじゃない？",
+    "name_en": "That One Looks A Lot Stronger?",
+    "name_th": "ทางโน้นดูแข็งแกร่งกว่าไม่ใช่เหรอ"
+  },
+  {
+    "name_tw": "里伯殖民地",
+    "name_hk": "里伯殖民地",
+    "name_cn": "利博殖民地",
+    "name_jp": "リボーコロニー",
+    "name_en": "Ribo Colony",
+    "name_th": "ริโบโคโลนี"
+  },
+  {
+    "name_tw": "里克・迪亞斯",
+    "name_hk": "力奇・戴亞斯",
+    "name_cn": "里克・迪亚斯",
+    "name_jp": "リック・ディアス",
+    "name_en": "Rick Dias",
+    "name_th": "ริคดิแอส"
+  },
+  {
+    "name_tw": "里克・迪亞斯（紅）",
+    "name_hk": "力奇・戴亞斯（紅）",
+    "name_cn": "里克・迪亚斯（红）",
+    "name_jp": "リック・ディアス（赤）",
+    "name_en": "Rick Dias (Red)",
+    "name_th": "ริคดิแอส (สีแดง)"
+  },
+  {
+    "name_tw": "里克・德姆",
+    "name_hk": "力奇・大魔",
+    "name_cn": "里克・大魔",
+    "name_jp": "リック・ドム",
+    "name_en": "Rick Dom",
+    "name_th": "ริคโดม"
+  },
+  {
+    "name_tw": "里克・德姆 奧爾迪加機（GQ）",
+    "name_hk": "力奇・大魔 奧迪加機（GQ）",
+    "name_cn": "里克・大魔 奥尔迪加机（GQ）",
+    "name_jp": "リック・ドム オルテガ機（GQ）",
+    "name_en": "Ortega's Rick Dom (GQ)",
+    "name_th": "ริคโดม หุ่นของออร์เทก้า (GQ)"
+  },
+  {
+    "name_tw": "里克・德姆 蓋亞機（GQ）",
+    "name_hk": "力奇・大魔 蓋亞機（GQ）",
+    "name_cn": "里克・大魔 盖亚机（GQ）",
+    "name_jp": "リック・ドム ガイア機（GQ）",
+    "name_en": "Gaia's Rick Dom (GQ)",
+    "name_th": "ริคโดม หุ่นของไกอา (GQ)"
+  },
+  {
+    "name_tw": "里克・德姆Ⅱ（卡利烏斯機）",
+    "name_hk": "里克・德姆Ⅱ（卡利烏斯機）",
+    "name_cn": "里克·大魔Ⅱ（卡利乌斯机）",
+    "name_jp": "リック・ドムⅡ（カリウス機）",
+    "name_en": "Karius' Rick Dom Ⅱ",
+    "name_th": "ริคดอม II (หุ่นของคาริอุส)"
+  },
+  {
+    "name_tw": "里歇爾",
+    "name_hk": "里歇爾",
+    "name_cn": "里歇尔",
+    "name_jp": "リゼル",
+    "name_en": "ReZEL",
+    "name_th": "รีเซล"
+  },
+  {
+    "name_tw": "里歐",
+    "name_hk": "力傲",
+    "name_cn": "里奥",
+    "name_jp": "リーオー",
+    "name_en": "Leo",
+    "name_th": "ลีโอ"
+  },
+  {
+    "name_tw": "里歐（迪歐機）",
+    "name_hk": "力傲（狄奧機）",
+    "name_cn": "里奥（迪奥机）",
+    "name_jp": "リーオー（デュオ機）",
+    "name_en": "Duo's Leo",
+    "name_th": "ลีโอ (ของดูโอ)"
+  },
+  {
+    "name_tw": "里歐（傑克斯機）",
+    "name_hk": "力傲（積古斯機）",
+    "name_cn": "里奥（杰克斯机）",
+    "name_jp": "リーオー（ゼクス機）",
+    "name_en": "Zechs' Leo",
+    "name_th": "ลีโอ (ของเซคส์)"
+  },
+  {
+    "name_tw": "亞力山卓",
+    "name_hk": "亞歷山大號",
+    "name_cn": "亚历山大号",
+    "name_jp": "アレキサンドリア",
+    "name_en": "Alexandria",
+    "name_th": "อเล็กซานเดรีย"
+  },
+  {
+    "name_tw": "亞克托・德卡（葵絲專用機）",
+    "name_hk": "積德・德卡（姬絲專用機）",
+    "name_cn": "乍德・德卡（葵丝专用机）",
+    "name_jp": "ヤクト・ドーガ（クェス専用機）",
+    "name_en": "Quess's Jagd Doga",
+    "name_th": "แยกด์โดกา (หุ่นของเควส)"
+  },
+  {
+    "name_tw": "亞克托・德卡（裘尼專用機）",
+    "name_hk": "乍多・德卡（基尼專用機）",
+    "name_cn": "乍德・德卡（邱尼专用机）",
+    "name_jp": "ヤクト・ドーガ（ギュネイ専用機）",
+    "name_en": "Gyunei's Jagd Doga",
+    "name_th": "แยกด์โดกา (หุ่นของกิ วเนย์)"
+  },
+  {
+    "name_tw": "亞洲宗師",
+    "name_hk": "亞洲盟主",
+    "name_cn": "亚洲尊者",
+    "name_jp": "マスター・アジア",
+    "name_en": "Master Asia",
+    "name_th": "มาสเตอร์เอเชีย"
+  },
+  {
+    "name_tw": "亞修",
+    "name_hk": "亞修",
+    "name_cn": "亚修",
+    "name_jp": "アッシュ",
+    "name_en": "Ash",
+    "name_th": "แอช"
+  },
+  {
+    "name_tw": "亞席瑪",
+    "name_hk": "亞斯曼",
+    "name_cn": "亚希玛",
+    "name_jp": "アッシマー",
+    "name_en": "Asshimar",
+    "name_th": "อัชชิม่า"
+  },
+  {
+    "name_tw": "亞格利沙",
+    "name_hk": "亞古力沙",
+    "name_cn": "阿格莉沙",
+    "name_jp": "アグリッサ",
+    "name_en": "Agrissa",
+    "name_th": "อากิสซ่า"
+  },
+  {
+    "name_tw": "亞凱",
+    "name_hk": "龜霸",
+    "name_cn": "龟霸",
+    "name_jp": "アッガイ",
+    "name_en": "Acguy",
+    "name_th": "แอคกาย"
+  },
+  {
+    "name_tw": "亞爾比翁",
+    "name_hk": "亞爾比翁",
+    "name_cn": "阿尔比恩",
+    "name_jp": "アルビオン",
+    "name_en": "Albion",
+    "name_th": "อัลเบียน"
+  },
+  {
+    "name_tw": "亞贊・蓋伯",
+    "name_hk": "日札・基保",
+    "name_cn": "亚赞・盖布尔",
+    "name_jp": "ヤザン・ゲーブル",
+    "name_en": "Yazan Gable",
+    "name_th": "ยาซัน เกเบิ้ล"
+  },
+  {
+    "name_tw": "來自深淵的一閃",
+    "name_hk": "來自深淵的一閃",
+    "name_cn": "来自深渊的一闪",
+    "name_jp": "深淵からの一閃",
+    "name_en": "A Twinkle from the Abyss",
+    "name_th": "แสงวาบจากห้วงลึก"
+  },
+  {
+    "name_tw": "兩架獨角獸",
+    "name_hk": "兩台獨角獸",
+    "name_cn": "两架独角兽",
+    "name_jp": "二機のユニコーン",
+    "name_en": "Two Unicorns",
+    "name_th": "ยูนิคอร์นสองลำ"
+  },
+  {
+    "name_tw": "其名為流星號",
+    "name_hk": "其名為流星號",
+    "name_cn": "其名为流星号",
+    "name_jp": "その名は流星号",
+    "name_en": "It's Name is Ryusei-Go",
+    "name_th": "ชื่อนั้นคือริวเซย์โก"
+  },
+  {
+    "name_tw": "初次相遇",
+    "name_hk": "初次相遇",
+    "name_cn": "初次相遇",
+    "name_jp": "ファーストコンタクト",
+    "name_en": "First Contact",
+    "name_th": "เฟิสต์คอนแทก"
+  },
+  {
+    "name_tw": "初始高達",
+    "name_hk": "初始高達",
+    "name_cn": "起始高达",
+    "name_jp": "ビギニングガンダム",
+    "name_en": "Beginning Gundam",
+    "name_th": "บิกินนิ่งกันดั้ม"
+  },
+  {
+    "name_tw": "命運-00",
+    "name_hk": "命運-00",
+    "name_cn": "命运-00",
+    "name_jp": "ファトゥム-00",
+    "name_en": "Fatum-00",
+    "name_th": "ฟาทุม-00"
+  },
+  {
+    "name_tw": "命運高達",
+    "name_hk": "命運高達",
+    "name_cn": "命运高达",
+    "name_jp": "デスティニーガンダム",
+    "name_en": "Destiny Gundam",
+    "name_th": "เดสตินี่กันดั้ม"
+  },
+  {
+    "name_tw": "和平號",
+    "name_hk": "自由號",
+    "name_cn": "自由号",
+    "name_jp": "フリーデン",
+    "name_en": "Freeden",
+    "name_th": "ฟรีเดน"
+  },
+  {
+    "name_tw": "和平號Ⅱ",
+    "name_hk": "自由號Ⅱ",
+    "name_cn": "自由号Ⅱ",
+    "name_jp": "フリーデンⅡ",
+    "name_en": "Freeden Ⅱ",
+    "name_th": "ฟรีเดน Ⅱ"
+  },
+  {
+    "name_tw": "奇蹟",
+    "name_hk": "奇蹟",
+    "name_cn": "奇迹",
+    "name_jp": "奇跡",
+    "name_en": "A Miracle",
+    "name_th": "ปาฏิหาริย์"
+  },
+  {
+    "name_tw": "妮娜・崔尼提",
+    "name_hk": "妮娜・東尼迪",
+    "name_cn": "妮娜・特里尼迪",
+    "name_jp": "ネーナ・トリニティ",
+    "name_en": "Nena Trinity",
+    "name_th": "เนน่า ทรินิตี้"
+  },
+  {
+    "name_tw": "孤軍奮戰",
+    "name_hk": "孤軍奮戰",
+    "name_cn": "孤军奋战",
+    "name_jp": "孤軍奮闘",
+    "name_en": "Fighting Alone",
+    "name_th": "ต่อสู้เพียงลำพัง"
+  },
+  {
+    "name_tw": "宗師高達",
+    "name_hk": "盟主高達",
+    "name_cn": "尊者高达",
+    "name_jp": "マスターガンダム",
+    "name_en": "Master Gundam",
+    "name_th": "มาสเตอร์กันดั้ม"
+  },
+  {
+    "name_tw": "尚布羅",
+    "name_hk": "尚布羅",
+    "name_cn": "尚布罗",
+    "name_jp": "シャンブロ",
+    "name_en": "Shamblo",
+    "name_th": "แชมโบล"
+  },
+  {
+    "name_tw": "帕拉・希斯",
+    "name_hk": "帕拉・希斯",
+    "name_cn": "帕拉・希斯",
+    "name_jp": "パーラ・シス",
+    "name_en": "Pala Sys",
+    "name_th": "พาลา ซิส"
+  },
+  {
+    "name_tw": "帕拉斯・雅典娜",
+    "name_hk": "帕拉斯・雅典娜",
+    "name_cn": "帕拉斯・雅典娜",
+    "name_jp": "パラス・アテネ",
+    "name_en": "Palace Athene",
+    "name_th": "พาลาสอเธเน"
+  },
+  {
+    "name_tw": "帕度里亞",
+    "name_hk": "帕度利亞",
+    "name_cn": "帕特利亚",
+    "name_jp": "パトゥーリア",
+    "name_en": "Patulia",
+    "name_th": "พาทูเลีย"
+  },
+  {
+    "name_tw": "帕普提瑪斯・西羅克",
+    "name_hk": "帕普迪馬斯・斯洛哥",
+    "name_cn": "帕普提马斯・希洛克",
+    "name_jp": "パプテマス・シロッコ",
+    "name_en": "Paptimus Scirocco",
+    "name_th": "พัพติมัส  ซีร็อคโก้"
+  },
+  {
+    "name_tw": "幸運女神",
+    "name_hk": "幸運女神",
+    "name_cn": "幸运女神",
+    "name_jp": "幸運の女神",
+    "name_en": "Lady Luck",
+    "name_th": "เทพธิดาแห่งโชค"
+  },
+  {
+    "name_tw": "彼此牽引的心",
+    "name_hk": "彼此牽引的心",
+    "name_cn": "相互吸引的心",
+    "name_jp": "惹かれ合う心",
+    "name_en": "Mutual Attraction",
+    "name_th": "หัวใจที่ดึงดูดเข้าหากัน"
+  },
+  {
+    "name_tw": "所羅門迎擊作戰",
+    "name_hk": "所羅門迎擊作戰",
+    "name_cn": "所罗门迎击作战",
+    "name_jp": "ソロモン迎撃作戦",
+    "name_en": "Operation to Intercept Solomon",
+    "name_th": "ยุทธการสกัดกั้นโซโลมอน"
+  },
+  {
+    "name_tw": "拉・凱拉姆",
+    "name_hk": "拉・凱拉姆",
+    "name_cn": "拉・凯拉姆",
+    "name_jp": "ラー・カイラム",
+    "name_en": "Ra Cailum",
+    "name_th": "ลา ไครัม"
+  },
+  {
+    "name_tw": "拉克絲・克萊因＆永恆號",
+    "name_hk": "莉古絲・古蘭爾＆永恆號",
+    "name_cn": "拉克丝・克莱茵＆永恒号",
+    "name_jp": "ラクス・クライン＆エターナル",
+    "name_en": "Lacus Clyne & Eternal",
+    "name_th": "ลัคส์ ไคลน์ & เอเทอร์นัล"
+  },
+  {
+    "name_tw": "拉拉・遜",
+    "name_hk": "娜娜・辛",
+    "name_cn": "拉拉・辛",
+    "name_jp": "ララァ・スン",
+    "name_en": "Lalah Sune",
+    "name_th": "ลาล่า ซูน"
+  },
+  {
+    "name_tw": "拉芙特・法蘭克蘭登",
+    "name_hk": "拉芙達・法蘭克蘭度",
+    "name_cn": "拉芙达・弗兰克兰多",
+    "name_jp": "ラフタ・フランクランド",
+    "name_en": "Lafter Frankland",
+    "name_th": "ลาฟตา แฟรงค์แลนด์"
+  },
+  {
+    "name_tw": "拉迪修",
+    "name_hk": "拉迪殊",
+    "name_cn": "拉迪修",
+    "name_jp": "ラーディッシュ",
+    "name_en": "Radish",
+    "name_th": "ลาดิช"
+  },
+  {
+    "name_tw": "拉席德的指示",
+    "name_hk": "拉西德的指示",
+    "name_cn": "拉席德的指示",
+    "name_jp": "ラシードの指示",
+    "name_en": "Rasid's Orders",
+    "name_th": "คำสั่งการของราซิด"
+  },
+  {
+    "name_tw": "拉烏・魯・克魯澤",
+    "name_hk": "拉・魯・古魯謝",
+    "name_cn": "劳・鲁・克鲁泽",
+    "name_jp": "ラウ・ル・クルーゼ",
+    "name_en": "Rau Le Creuset",
+    "name_th": "ราอูล เลอ ครูเซ่"
+  },
+  {
+    "name_tw": "拉寇",
+    "name_hk": "拉哥",
+    "name_cn": "拉寇",
+    "name_jp": "ラゴゥ",
+    "name_en": "LaGOWE",
+    "name_th": "ลาโกว"
+  },
+  {
+    "name_tw": "旺盛的好奇心",
+    "name_hk": "旺盛的好奇心",
+    "name_cn": "旺盛的好奇心",
+    "name_jp": "旺盛な好奇心",
+    "name_en": "A Healthy Curiosity",
+    "name_th": "ใคร่รู้เต็มเปี่ยม"
+  },
+  {
+    "name_tw": "林霍斯Jr・",
+    "name_hk": "林霍斯Jr・",
+    "name_cn": "连贺斯Jr・",
+    "name_jp": "リーンホースJr.",
+    "name_en": "Reineforce Jr.",
+    "name_th": "รีนฟอร์ซจูเนียร์"
+  },
+  {
+    "name_tw": "武力介入",
+    "name_hk": "武力介入",
+    "name_cn": "武力介入",
+    "name_jp": "武力介入",
+    "name_en": "Armed Intervention",
+    "name_th": "เข้าแทรกแซงด้วยกำลังอาวุธ"
+  },
+  {
+    "name_tw": "武裝強化型傑鋼",
+    "name_hk": "武裝強化積根",
+    "name_cn": "强袭杰刚",
+    "name_jp": "スタークジェガン",
+    "name_en": "Stark Jegan",
+    "name_th": "สตาร์ค เจกัน"
+  },
+  {
+    "name_tw": "法爾西亞",
+    "name_hk": "法爾西亞",
+    "name_cn": "法尔西娅",
+    "name_jp": "ファルシア",
+    "name_en": "Farsia",
+    "name_th": "ฟาร์เซีย"
+  },
+  {
+    "name_tw": "法爾梅爾",
+    "name_hk": "法爾梅爾",
+    "name_cn": "法梅尔",
+    "name_jp": "ファルメル",
+    "name_en": "Falmel",
+    "name_th": "ฟาลเมล"
+  },
+  {
+    "name_tw": "波利諾克・沙曼",
+    "name_hk": "波連洛克・沙曼",
+    "name_cn": "波利诺克・沙曼",
+    "name_jp": "ボリノーク・サマーン",
+    "name_en": "Bolinoak Sammahn",
+    "name_th": "โบลินอคซามาน"
+  },
+  {
+    "name_tw": "炎之MS機師",
+    "name_hk": "炎之機動戰士駕駛員",
+    "name_cn": "烈火般的机动战士驾驶员",
+    "name_jp": "炎のモビルスーツ乗り",
+    "name_en": "Blazing Mobile Suit Rider",
+    "name_th": "นักขับโมบิลสูทแห่งเปลวเพลิง"
+  },
+  {
+    "name_tw": "物資運送",
+    "name_hk": "物資運送",
+    "name_cn": "物资运送",
+    "name_jp": "物資の輸送",
+    "name_en": "Securing the Supply Line",
+    "name_th": "ขนส่งเสบียง"
+  },
+  {
+    "name_tw": "玫瑰高達",
+    "name_hk": "玫瑰高達",
+    "name_cn": "玫瑰高达",
+    "name_jp": "ガンダムローズ",
+    "name_en": "Gundam Rose",
+    "name_th": "กันดั้มโรส"
+  },
+  {
+    "name_tw": "空中換裝",
+    "name_hk": "空中換裝",
+    "name_cn": "空中换装",
+    "name_jp": "空中換装",
+    "name_en": "Midair Modifications",
+    "name_th": "แปลงร่างกลางอากาศ"
+  },
+  {
+    "name_tw": "空中霸者",
+    "name_hk": "空中霸王",
+    "name_cn": "空中霸者",
+    "name_jp": "スカイグラスパー",
+    "name_en": "Skygrasper",
+    "name_th": "สกายแกรสเปอร์"
+  },
+  {
+    "name_tw": "空中霸者（卡佳里機）",
+    "name_hk": "空中霸王（卡嘉蓮機）",
+    "name_cn": "空中霸者（卡嘉莉机）",
+    "name_jp": "スカイグラスパー（カガリ機）",
+    "name_en": "Cagalli's Skygrasper",
+    "name_th": "สกายแกรสเปอร์ (ของคางาริ)"
+  },
+  {
+    "name_tw": "空王高達",
+    "name_hk": "空王高達",
+    "name_cn": "空中霸王高达",
+    "name_jp": "ガンダムエアマスター",
+    "name_en": "Gundam Airmaster",
+    "name_th": "กันดั้มแอร์มาสเตอร์"
+  },
+  {
+    "name_tw": "空王高達（戰機模式）",
+    "name_hk": "空王高達（戰機模式）",
+    "name_cn": "空中霸王高达（斗士模式）",
+    "name_jp": "ガンダムエアマスター（ファイターモード）",
+    "name_en": "Gundam Airmaster (Fighter Mode)",
+    "name_th": "กันดั้มแอร์มาสเตอร์ (ไฟเตอร์โหมด)"
+  },
+  {
+    "name_tw": "肯普法",
+    "name_hk": "京寶梵",
+    "name_cn": "京宝梵",
+    "name_jp": "ケンプファー",
+    "name_en": "Kämpfer",
+    "name_th": "แคมพ์เฟอร์"
+  },
+  {
+    "name_tw": "迎擊命令",
+    "name_hk": "迎擊命令",
+    "name_cn": "迎击命令",
+    "name_jp": "迎撃命令",
+    "name_en": "Intercept Orders",
+    "name_th": "คำสั่งยิงสกัดกั้น"
+  },
+  {
+    "name_tw": "金色斯摩",
+    "name_hk": "金色斯摩",
+    "name_cn": "金色苏摩",
+    "name_jp": "ゴールドスモー",
+    "name_en": "SUMO Gold Type",
+    "name_th": "โกลด์ซูโม่"
+  },
+  {
+    "name_tw": "金剛石高達",
+    "name_hk": "金剛石高達",
+    "name_cn": "雷霆高达",
+    "name_jp": "ボルトガンダム",
+    "name_en": "Bolt Gundam",
+    "name_th": "โบลต์กันดั้ม"
+  },
+  {
+    "name_tw": "長程強行偵察複座型基恩",
+    "name_hk": "長程強行偵察複座型捷武",
+    "name_cn": "长程强行侦察复座型基恩",
+    "name_jp": "長距離強行偵察複座型ジン",
+    "name_en": "GINN Long-Range Reconnaissance Type",
+    "name_th": "จินน์ รุ่นลาดตระเวนระยะไกลแบบหลายที่นั่ง"
+  },
+  {
+    "name_tw": "阿・巴瓦・庫",
+    "name_hk": "阿・巴瓦・古",
+    "name_cn": "阿・巴瓦・库",
+    "name_jp": "ア・バオア・クー",
+    "name_en": "A Baoa Qu",
+    "name_th": "อาบาวคู"
+  },
+  {
+    "name_tw": "阿卡馬",
+    "name_hk": "亞加瑪",
+    "name_cn": "阿卡马",
+    "name_jp": "アーガマ",
+    "name_en": "Argama",
+    "name_th": "อากามา"
+  },
+  {
+    "name_tw": "阿克西斯",
+    "name_hk": "阿古捷斯",
+    "name_cn": "阿克西斯",
+    "name_jp": "アクシズ",
+    "name_en": "Axis",
+    "name_th": "แอ็กซิส"
+  },
+  {
+    "name_tw": "阿里・亞爾・沙瑟斯",
+    "name_hk": "亞里・艾露・撒祖斯",
+    "name_cn": "阿里・阿尔・萨谢斯",
+    "name_jp": "アリー・アル・サーシェス",
+    "name_en": "Ali al-Saachez",
+    "name_th": "อาลี อัล ซาซีส์"
+  },
+  {
+    "name_tw": "阿姆羅・雷",
+    "name_hk": "阿寶・尼爾",
+    "name_cn": "阿姆罗・雷",
+    "name_jp": "アムロ・レイ",
+    "name_en": "Amuro Ray",
+    "name_th": "อามุโร่ เรย์"
+  },
+  {
+    "name_tw": "阿納貝爾・卡多",
+    "name_hk": "阿納貝爾・卡多",
+    "name_cn": "阿纳贝尔·卡多",
+    "name_jp": "アナベル・ガトー",
+    "name_en": "Anavel Gato",
+    "name_th": "อนาเวล กาโต้"
+  },
+  {
+    "name_tw": "阿斯特龍高達",
+    "name_hk": "阿斯特龍高達",
+    "name_cn": "阿斯塔隆高达",
+    "name_jp": "ガンダムアシュタロン",
+    "name_en": "Gundam Ashtaron",
+    "name_th": "กันดั้มแอชทารอน"
+  },
+  {
+    "name_tw": "阿斯特龍高達（MA形態）",
+    "name_hk": "阿斯特龍高達（MA形態）",
+    "name_cn": "阿斯塔隆高达（MA形态）",
+    "name_jp": "ガンダムアシュタロン（MA形態）",
+    "name_en": "Gundam Ashtaron (MA Mode)",
+    "name_th": "กันดั้มแอชทารอน (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "阿斯提卡西亞高等專門學園 地球宿舍",
+    "name_hk": "阿斯提卡西亞高等專門學園 地球宿舍",
+    "name_cn": "阿斯提卡西亚高等专门学园 地球宿舍",
+    "name_jp": "アスティカシア高等専門学園 地球寮",
+    "name_en": "Asticassia School of Technology, Earth House",
+    "name_th": "วิทยาลัยเทคโนโลยีแอสติคาเซีย"
+  },
+  {
+    "name_tw": "阿斯蘭・薩拉",
+    "name_hk": "阿斯蘭・察拉",
+    "name_cn": "阿斯兰・萨拉",
+    "name_jp": "アスラン・ザラ",
+    "name_en": "Athrun Zala",
+    "name_th": "อัสรัน ซาล่า"
+  },
+  {
+    "name_tw": "阿瑟姆・明日野",
+    "name_hk": "阿瑟姆・明日野",
+    "name_cn": "亚瑟姆・明日野",
+    "name_jp": "アセム・アスノ",
+    "name_en": "Asemu Asuno",
+    "name_th": "อาเซมุ อาซุโนะ"
+  },
+  {
+    "name_tw": "阿雷路亞・帕普提茲姆",
+    "name_hk": "阿路耶・哈帝姆",
+    "name_cn": "阿雷路亚・帕普蒂兹姆",
+    "name_jp": "アレルヤ・ハプティズム",
+    "name_en": "Allelujah Haptism",
+    "name_th": "อาเลลูย่า ฮาปทิซึม"
+  },
+  {
+    "name_tw": "阿爾瓦亞隆",
+    "name_hk": "阿爾瓦亞隆",
+    "name_cn": "阿瓦隆",
+    "name_jp": "アルヴァアロン",
+    "name_en": "Alvaaron",
+    "name_th": "อัลวารอน"
+  },
+  {
+    "name_tw": "阿爾瓦特雷",
+    "name_hk": "艾法佗",
+    "name_cn": "阿瓦特雷",
+    "name_jp": "アルヴァトーレ",
+    "name_en": "Alvatore",
+    "name_th": "อัลวาโทเร่"
+  },
+  {
+    "name_tw": "阿薩姆",
+    "name_hk": "亞札姆",
+    "name_cn": "阿萨姆",
+    "name_jp": "アッザム",
+    "name_en": "Adzam",
+    "name_th": "อัดซัม"
+  },
+  {
+    "name_tw": "青色巨星",
+    "name_hk": "藍色巨星",
+    "name_cn": "蓝色巨星",
+    "name_jp": "青い巨星",
+    "name_en": "The Blue Giant",
+    "name_th": "ดาวยักษ์สีน้ำเงิน"
+  },
+  {
+    "name_tw": "剎那・F・塞耶",
+    "name_hk": "剎那・F・清榮",
+    "name_cn": "刹那・F・清英",
+    "name_jp": "刹那・F・セイエイ",
+    "name_en": "Setsuna F. Seiei",
+    "name_th": "เซ็ตสึนะ เอฟ เซย์เอย์"
+  },
+  {
+    "name_tw": "剎帝利",
+    "name_hk": "剎帝利",
+    "name_cn": "刹帝利",
+    "name_jp": "クシャトリヤ",
+    "name_en": "Kshatriya",
+    "name_th": "คชาทรียา"
+  },
+  {
+    "name_tw": "剎帝利・修復版",
+    "name_hk": "剎帝利・修復版",
+    "name_cn": "刹帝利・破损",
+    "name_jp": "クシャトリヤ・ベッセルング",
+    "name_en": "Kshatriya Besserung",
+    "name_th": "คชาทรียา เบสเซอรุง"
+  },
+  {
+    "name_tw": "勇・鹿島",
+    "name_hk": "勇・鹿島",
+    "name_cn": "加岛勇",
+    "name_jp": "ユウ・カジマ",
+    "name_en": "Yuu Kajima",
+    "name_th": "ยู คาจิมะ"
+  },
+  {
+    "name_tw": "哈利・歐德",
+    "name_hk": "哈利・歐德",
+    "name_cn": "哈利·奥德",
+    "name_jp": "ハリー・オード",
+    "name_en": "Harry Ord",
+    "name_th": "แฮร์รี่ ออร์ด"
+  },
+  {
+    "name_tw": "哈曼・坎恩",
+    "name_hk": "哈曼・嘉",
+    "name_cn": "哈曼・卡恩",
+    "name_jp": "ハマーン・カーン",
+    "name_en": "Haman Karn",
+    "name_th": "ฮามาน คาร์น"
+  },
+  {
+    "name_tw": "哈斯蒙",
+    "name_hk": "哈斯武",
+    "name_cn": "哈斯蒙",
+    "name_jp": "ハシュマル",
+    "name_en": "Hashmal",
+    "name_th": "ฮัชมาล"
+  },
+  {
+    "name_tw": "哈雷路亞・帕普提茲姆",
+    "name_hk": "哈路耶・哈帝姆",
+    "name_cn": "哈雷路亚・帕普蒂兹姆",
+    "name_jp": "ハレルヤ・ハプティズム",
+    "name_en": "Hallelujah Haptism",
+    "name_th": "ฮาเลลูย่า ฮาปทิซึม"
+  },
+  {
+    "name_tw": "哈薩威・諾亞",
+    "name_hk": "凱薩衛・諾亞",
+    "name_cn": "哈萨维・诺亚",
+    "name_jp": "ハサウェイ・ノア",
+    "name_en": "Hathaway Noa",
+    "name_th": "ฮาธาเวย์ โนอา"
+  },
+  {
+    "name_tw": "哈囉",
+    "name_hk": "哈囉",
+    "name_cn": "哈罗",
+    "name_jp": "ハロ",
+    "name_en": "Haro",
+    "name_th": "ฮาโล่"
+  },
+  {
+    "name_tw": "威斯塔利歐・阿法姆",
+    "name_hk": "維達利奧・阿凡",
+    "name_cn": "维斯塔里奥・阿法姆",
+    "name_jp": "ウィスタリオ・アファム",
+    "name_en": "Wistario Afam",
+    "name_th": "วิสตาริโอ อาฟาม"
+  },
+  {
+    "name_tw": "威達",
+    "name_hk": "威達",
+    "name_cn": "温达姆",
+    "name_jp": "ウィンダム",
+    "name_en": "Windam",
+    "name_th": "วินดัม"
+  },
+  {
+    "name_tw": "威達/噴射型攻擊裝備（尼歐・羅安那克專用）",
+    "name_hk": "威達/噴射型攻擊裝備（尼歐・羅安那克專用）",
+    "name_cn": "温达姆/喷射强袭者装备（尼奥·罗阿诺克专用）",
+    "name_jp": "ウィンダム／ジェットストライカー装備（ネオ・ロアノーク専用）",
+    "name_en": "Neo Lorrnoke's Windam (Jet Striker)",
+    "name_th": "วินดัม / ติดตั้งเจ็ตสไตรค์เกอร์ (หุ่นของนีโอ ลอร์นอร์ค)"
+  },
+  {
+    "name_tw": "威爾傑姆",
+    "name_hk": "偉爾基姆",
+    "name_cn": "威尔盖姆",
+    "name_jp": "ウィルゲム",
+    "name_en": "Willgem",
+    "name_th": "วิลเก็ม"
+  },
+  {
+    "name_tw": "怨仇的盡頭",
+    "name_hk": "宿怨的盡頭",
+    "name_cn": "怨仇的尽头",
+    "name_jp": "怨讐の果て",
+    "name_en": "Extreme Hatred",
+    "name_th": "ความเคียดแค้นสุดขีด"
+  },
+  {
+    "name_tw": "拜亞蘭",
+    "name_hk": "拜亞蘭",
+    "name_cn": "拜亚兰",
+    "name_jp": "バイアラン",
+    "name_en": "Byarlant",
+    "name_th": "ไบอาลัน"
+  },
+  {
+    "name_tw": "拜亞蘭・特裝型",
+    "name_hk": "拜亞蘭・特裝型",
+    "name_cn": "拜亚兰・改装型",
+    "name_jp": "バイアラン・カスタム",
+    "name_en": "Byarlant Custom",
+    "name_th": "ไบอาลันคัสตอม"
+  },
+  {
+    "name_tw": "拼搏而來的驕傲",
+    "name_hk": "拼搏而來的驕傲",
+    "name_cn": "拼搏而来的骄傲",
+    "name_jp": "叩き上げのプライド",
+    "name_en": "Veteran's Pride",
+    "name_th": "ศักดิ์ศรีของผู้สร้างตัว"
+  },
+  {
+    "name_tw": "昭弘・亞特蘭大",
+    "name_hk": "昭弘・阿爾特蘭",
+    "name_cn": "昭弘・阿尔特兰",
+    "name_jp": "昭弘・アルトランド",
+    "name_en": "Akihiro Altland",
+    "name_th": "อากิฮิโระ อัลท์แลนด์"
+  },
+  {
+    "name_tw": "查德・查丹",
+    "name_hk": "查德・查丹",
+    "name_cn": "查德・查丹",
+    "name_jp": "チャド・チャダーン",
+    "name_en": "Chad Chadan",
+    "name_th": "แชด ชาดาน"
+  },
+  {
+    "name_tw": "洋溢的慈愛",
+    "name_hk": "洋溢的慈愛",
+    "name_cn": "洋溢的慈爱",
+    "name_jp": "溢れる慈愛",
+    "name_en": "Overflowing Affection",
+    "name_th": "ความเมตตาที่เปี่ยมล้น"
+  },
+  {
+    "name_tw": "洛克昂・史特拉托斯（尼爾）",
+    "name_hk": "洛奧・史當斯（尼爾）",
+    "name_cn": "洛克昂・史特拉托斯（尼尔）",
+    "name_jp": "ロックオン・ストラトス（ニール）",
+    "name_en": "Lockon Stratos (Neil)",
+    "name_th": "ล็อกออน สตราทอส (นีล)"
+  },
+  {
+    "name_tw": "洛特",
+    "name_hk": "洛特",
+    "name_cn": "洛特",
+    "name_jp": "ロト",
+    "name_en": "Loto",
+    "name_th": "โลโต้"
+  },
+  {
+    "name_tw": "派西斯",
+    "name_hk": "派西斯",
+    "name_cn": "派斯素",
+    "name_jp": "パイシーズ",
+    "name_en": "Pisces",
+    "name_th": "ไพส์ซีส"
+  },
+  {
+    "name_tw": "流星號（格雷茲改貳）",
+    "name_hk": "流星號（古尼捷改貳）",
+    "name_cn": "流星号（格雷兹改二）",
+    "name_jp": "流星号（グレイズ改弐）",
+    "name_en": "Ryusei-Go (Graze Custom Ⅱ)",
+    "name_th": "ริวเซย์โก (เกรซรุ่นปรับปรุง)"
+  },
+  {
+    "name_tw": "為哈薩威振奮士氣",
+    "name_hk": "給凱薩衛的鼓舞",
+    "name_cn": "致哈萨维的鼓舞",
+    "name_jp": "ハサウェイへの鼓舞",
+    "name_en": "Words for Hathaway",
+    "name_th": "ปลุกใจให้ฮาธาเวย์"
+  },
+  {
+    "name_tw": "科西嘉基地",
+    "name_hk": "科西嘉基地",
+    "name_cn": "科西嘉基地",
+    "name_jp": "コルシカ基地",
+    "name_en": "Corsica Base",
+    "name_th": "ฐานทัพคอร์ซิกา"
+  },
+  {
+    "name_tw": "突擊自由高達",
+    "name_hk": "突擊自由高達",
+    "name_cn": "强袭自由高达",
+    "name_jp": "ストライクフリーダムガンダム",
+    "name_en": "Strike Freedom Gundam",
+    "name_th": "สไตรค์ฟรีดอมกันดั้ม"
+  },
+  {
+    "name_tw": "突擊自由高達（EX）",
+    "name_hk": "突擊自由高達（EX）",
+    "name_cn": "强袭自由高达（EX）",
+    "name_jp": "ストライクフリーダムガンダム（EX）",
+    "name_en": "Strike Freedom Gundam (EX)",
+    "name_th": "สไตรค์ฟรีดอมกันดั้ม (EX)"
+  },
+  {
+    "name_tw": "突擊背包",
+    "name_hk": "突擊背包",
+    "name_cn": "强袭背包",
+    "name_jp": "ストライカーパック",
+    "name_en": "Striker Pack",
+    "name_th": "สไตรเกอร์แพ็ค"
+  },
+  {
+    "name_tw": "突擊高達",
+    "name_hk": "突擊高達",
+    "name_cn": "强袭高达",
+    "name_jp": "ストライクガンダム",
+    "name_en": "Strike Gundam",
+    "name_th": "สไตรค์กันดั้ม"
+  },
+  {
+    "name_tw": "突擊高達・紅",
+    "name_hk": "嫣紅突擊高達",
+    "name_cn": "嫣红强袭",
+    "name_jp": "ストライクルージュ",
+    "name_en": "Strike Rouge",
+    "name_th": "สไตรค์รูจ"
+  },
+  {
+    "name_tw": "突擊高達‧紅（基拉機）",
+    "name_hk": "嫣紅突擊高達（基拉機）",
+    "name_cn": "嫣红强袭（基拉机）",
+    "name_jp": "ストライクルージュ（キラ機）",
+    "name_en": "Kira's Strike Rouge",
+    "name_th": "สไตรค์รูจ (หุ่นของคิระ)"
+  },
+  {
+    "name_tw": "突擊高達‧紅（鳳型裝備）",
+    "name_hk": "嫣紅突擊高達（鳳凰裝備）",
+    "name_cn": "嫣红强袭（凤型背包装备）",
+    "name_jp": "ストライクルージュ（オオトリ装備）",
+    "name_en": "Strike Rouge (Ootori)",
+    "name_th": "สไตรค์รูจ (ติดตั้งโอโตริ)"
+  },
+  {
+    "name_tw": "突擊達加",
+    "name_hk": "突擊達加",
+    "name_cn": "强袭短剑",
+    "name_jp": "ストライクダガー",
+    "name_en": "Strike Dagger",
+    "name_th": "สไตรค์แดกเกอร์"
+  },
+  {
+    "name_tw": "約拿・巴斯特",
+    "name_hk": "約拿・巴斯塔",
+    "name_cn": "乔纳・巴修塔",
+    "name_jp": "ヨナ・バシュタ",
+    "name_en": "Jona Basta",
+    "name_th": "โจน่า บาสต้า"
+  },
+  {
+    "name_tw": "約翰牛高達",
+    "name_hk": "約翰牛高達",
+    "name_cn": "约翰牛高达",
+    "name_jp": "ジョンブルガンダム",
+    "name_en": "Royal Gundam",
+    "name_th": "จอห์นบุลกันดั้ม"
+  },
+  {
+    "name_tw": "紅色高達",
+    "name_hk": "紅色高達",
+    "name_cn": "红色高达",
+    "name_jp": "赤いガンダム",
+    "name_en": "Red Gundam",
+    "name_th": "กันดั้มแดง"
+  },
+  {
+    "name_tw": "紅色高達（0079）",
+    "name_hk": "紅色高達（0079）",
+    "name_cn": "红色高达（0079）",
+    "name_jp": "赤いガンダム（0079）",
+    "name_en": "Red Gundam (0079)",
+    "name_th": "กันดั้มแดง (0079)"
+  },
+  {
+    "name_tw": "紅海的虎鯨",
+    "name_hk": "紅海之鯱",
+    "name_cn": "红海的虎鲸",
+    "name_jp": "紅海の鯱",
+    "name_en": "The Orca of Red Sea",
+    "name_th": "วาฬเพชฌฆาตแห่งทะเลแดง"
+  },
+  {
+    "name_tw": "美國之星高達",
+    "name_hk": "美國之星高達",
+    "name_cn": "美国巨星高达",
+    "name_jp": "ガンダムマックスター",
+    "name_en": "Gundam Maxter",
+    "name_th": "กันดั้มแม็กซ์เตอร์"
+  },
+  {
+    "name_tw": "胡索・艾溫",
+    "name_hk": "胡索・艾文",
+    "name_cn": "胡索・艾文",
+    "name_jp": "ウッソ・エヴィン",
+    "name_en": "Üso Ewin",
+    "name_th": "อุซโซ เอวิน"
+  },
+  {
+    "name_tw": "致命一擊",
+    "name_hk": "致命一擊",
+    "name_cn": "致命一击",
+    "name_jp": "致命の一撃",
+    "name_en": "Fatal Strike",
+    "name_th": "โจมตีถึงชีวิต"
+  },
+  {
+    "name_tw": "英勇號",
+    "name_hk": "英勇號",
+    "name_cn": "英勇号",
+    "name_jp": "ヴァリアント",
+    "name_en": "Valiant",
+    "name_th": "วาเลียนท์"
+  },
+  {
+    "name_tw": "要塞防衛戰",
+    "name_hk": "要塞防衛戰",
+    "name_cn": "要塞防卫战",
+    "name_jp": "要塞防衛戦",
+    "name_en": "Fortress Defense",
+    "name_th": "ศึกป้องกันป้อมปราการ"
+  },
+  {
+    "name_tw": "軍械庫一號",
+    "name_hk": "軍械庫一號",
+    "name_cn": "军械库一号",
+    "name_jp": "アーモリーワン",
+    "name_en": "Armory One",
+    "name_th": "อาร์เมอรีวัน"
+  },
+  {
+    "name_tw": "軍警薩克 特種部隊規格",
+    "name_hk": "軍警渣古 特殊部隊規格",
+    "name_cn": "军警扎古 特殊部队规格",
+    "name_jp": "軍警ザク 特殊部隊仕様",
+    "name_en": "Police Zaku (Armored RRU Type)",
+    "name_th": "สารวัตรทหารซาคุ รุ่นกองกำลังพิเศษ"
+  },
+  {
+    "name_tw": "迪凡斯",
+    "name_hk": "迪凡斯",
+    "name_cn": "迪法斯",
+    "name_jp": "デファース",
+    "name_en": "Defurse",
+    "name_th": "เดเฟิร์ส"
+  },
+  {
+    "name_tw": "迪因",
+    "name_hk": "迪武",
+    "name_cn": "迪因",
+    "name_jp": "ディン",
+    "name_en": "DINN",
+    "name_th": "ดินน์"
+  },
+  {
+    "name_tw": "迪因（指揮官用）",
+    "name_hk": "迪武（指揮官用）",
+    "name_cn": "迪因（指挥官用）",
+    "name_jp": "ディン（指揮官用）",
+    "name_en": "DINN (Commander Type)",
+    "name_th": "ดินน์ (สำหรับ ผบ.)"
+  },
+  {
+    "name_tw": "迪安卡・艾斯曼",
+    "name_hk": "迪亞加・艾士文",
+    "name_cn": "迪亚哥・艾尔斯曼",
+    "name_jp": "ディアッカ・エルスマン",
+    "name_en": "Dearka Elthman",
+    "name_th": "ดิอัคก้า เอลส์แมน"
+  },
+  {
+    "name_tw": "迪米馬鎧機",
+    "name_hk": "迪米巴迪古",
+    "name_cn": "学院重骑机",
+    "name_jp": "デミバーディング",
+    "name_en": "Demi Barding",
+    "name_th": "เดมี่บาร์ดดิ้ง"
+  },
+  {
+    "name_tw": "迪米教練機",
+    "name_hk": "學園訓練機",
+    "name_cn": "学院训练机",
+    "name_jp": "デミトレーナー",
+    "name_en": "Demi Trainer",
+    "name_th": "เดมิเทรนเนอร์"
+  },
+  {
+    "name_tw": "迪米教練機 雀丘專用機",
+    "name_hk": "學園訓練機 賽賽專用機",
+    "name_cn": "学院训练机 雀雀专用机",
+    "name_jp": "デミトレーナー チュチュ専用機",
+    "name_en": "Chuchu's Demi Trainer",
+    "name_th": "เดมิเทรนเนอร์ของชูชู"
+  },
+  {
+    "name_tw": "迪米警衛機",
+    "name_hk": "學園警衛機",
+    "name_cn": "学院警卫机",
+    "name_jp": "デミギャリソン",
+    "name_en": "Demi Garrison",
+    "name_th": "เดมิ แกริสัน"
+  },
+  {
+    "name_tw": "迪傑",
+    "name_hk": "迪哲",
+    "name_cn": "迪杰",
+    "name_jp": "ディジェ",
+    "name_en": "Dijeh",
+    "name_th": "ดิเจห์"
+  },
+  {
+    "name_tw": "迪歐・麥斯威爾",
+    "name_hk": "狄奧・麥斯威爾",
+    "name_cn": "迪奥・麦克斯韦尔",
+    "name_jp": "デュオ・マックスウェル",
+    "name_en": "Duo Maxwell",
+    "name_th": "ดูโอ แม็กซ์เวลล์"
+  },
+  {
+    "name_tw": "迪蘭薩 古爾專用機",
+    "name_hk": "迪蘭扎 古爾專用機",
+    "name_cn": "迪兰扎 盖尔专用机",
+    "name_jp": "ディランザ グエル専用機",
+    "name_en": "Guel's Dilanza",
+    "name_th": "ดีลันซาของกูเอล"
+  },
+  {
+    "name_tw": "迪蘭薩 勞達專用機",
+    "name_hk": "迪蘭扎 勞達專用機",
+    "name_cn": "迪兰扎 劳达专用机",
+    "name_jp": "ディランザ ラウダ専用機",
+    "name_en": "Lauda's Dilanza",
+    "name_th": "ดีลันซาของเลาด้า"
+  },
+  {
+    "name_tw": "重力流星鎚",
+    "name_hk": "重力流星鎚",
+    "name_cn": "引力流星锤",
+    "name_jp": "グラビトン・ハンマー",
+    "name_en": "Graviton Hammer",
+    "name_th": "กราวิตอนแฮมเมอร์"
+  },
+  {
+    "name_tw": "重武裝高達",
+    "name_hk": "重炮手高達",
+    "name_cn": "重装高达",
+    "name_jp": "ガンダムヘビーアームズ",
+    "name_en": "Gundam Heavyarms",
+    "name_th": "กันดั้มเฮฟวีอาร์มส์"
+  },
+  {
+    "name_tw": "重武裝高達改",
+    "name_hk": "重炮手高達改",
+    "name_cn": "重装高达改",
+    "name_jp": "ガンダムヘビーアームズ改",
+    "name_en": "Gundam Heavyarms Custom",
+    "name_th": "กันดั้มเฮฟวีอาร์มส์รุ่นปรับปรุง"
+  },
+  {
+    "name_tw": "重武裝高達改（EW版）",
+    "name_hk": "重炮手高達改（EW版）",
+    "name_cn": "重装高达改（EW版）",
+    "name_jp": "ガンダムヘビーアームズ改（EW版）",
+    "name_en": "Gundam Heavyarms Custom (EW)",
+    "name_th": "กันดั้มเฮฟวีอาร์มส์รุ่นปรับปรุง (เวอร์ชัน EW)"
+  },
+  {
+    "name_tw": "重返前線",
+    "name_hk": "重返前線",
+    "name_cn": "重返前线",
+    "name_jp": "前線復帰",
+    "name_en": "Restore the Front Line",
+    "name_th": "กลับคืนสู่แนวหน้า"
+  },
+  {
+    "name_tw": "重高達",
+    "name_hk": "重高達",
+    "name_cn": "精神感应高达",
+    "name_jp": "サイコ・ガンダム",
+    "name_en": "Psycho Gundam",
+    "name_th": "ไซโคกันดั้ม"
+  },
+  {
+    "name_tw": "重高達（GQ）",
+    "name_hk": "重高達（GQ）",
+    "name_cn": "精神感应高达（GQ）",
+    "name_jp": "サイコ・ガンダム（GQ）",
+    "name_en": "Psycho Gundam (GQ)",
+    "name_th": "ไซโคกันดั้ม (GQ)"
+  },
+  {
+    "name_tw": "重高達（MA形態）",
+    "name_hk": "重高達（MA形態）",
+    "name_cn": "精神感应高达（MA形态）",
+    "name_jp": "サイコ・ガンダム（MA形態）",
+    "name_en": "Psycho Gundam (MA Mode)",
+    "name_th": "ไซโคกันดั้ม (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "重高達Mk-Ⅱ",
+    "name_hk": "重高達Mk-Ⅱ",
+    "name_cn": "精神感应高达Mk-Ⅱ",
+    "name_jp": "サイコ・ガンダムMk-Ⅱ",
+    "name_en": "Psycho Gundam Mk-Ⅱ",
+    "name_th": "ไซโคกันดั้มมาร์คทูว์"
+  },
+  {
+    "name_tw": "重劍型突擊高達",
+    "name_hk": "重劍型突擊高達",
+    "name_cn": "巨剑型强袭高达",
+    "name_jp": "ソードストライクガンダム",
+    "name_en": "Sword Strike Gundam",
+    "name_th": "ซอร์ดสไตรค์กันดั้ม"
+  },
+  {
+    "name_tw": "面具之下",
+    "name_hk": "面具之下",
+    "name_cn": "面具之下",
+    "name_jp": "仮面の下",
+    "name_en": "Beneath the Mask",
+    "name_th": "ภายใต้หน้ากาก"
+  },
+  {
+    "name_tw": "面壁九年・堅牢堅固",
+    "name_hk": "面壁九年・堅牢堅固",
+    "name_cn": "面壁九年・坚牢坚固",
+    "name_jp": "面壁九年・堅牢堅固",
+    "name_en": "Persistent and Fortudinous",
+    "name_th": "เก้าปีหันหน้าเข้าหากำแพง แข็งแกร่งและมั่นคง"
+  },
+  {
+    "name_tw": "革命的氣氛",
+    "name_hk": "革命的氣氛",
+    "name_cn": "革命的气氛",
+    "name_jp": "革命の気配",
+    "name_en": "Signs of a Revolution",
+    "name_th": "สัญญาณแห่งการปฏิวัติ"
+  },
+  {
+    "name_tw": "風靈高達",
+    "name_hk": "風靈高達",
+    "name_cn": "风灵高达",
+    "name_jp": "ガンダム・エアリアル",
+    "name_en": "Gundam Aerial",
+    "name_th": "กันดั้มแอเรียล"
+  },
+  {
+    "name_tw": "風靈高達（Bit on Form）",
+    "name_hk": "風靈高達（Bit on Form）",
+    "name_cn": "风灵高达（Bit on Form）",
+    "name_jp": "ガンダム・エアリアル（ビットオンフォーム）",
+    "name_en": "Gundam Aerial (Bit on Form)",
+    "name_th": "กันดั้มแอเรียล (บิตออนฟอร์ม)"
+  },
+  {
+    "name_tw": "風靈高達（米拉蘇爾社製飛行組件裝備）",
+    "name_hk": "風靈高達（米拉蘇爾公司製飛行組件裝備）",
+    "name_cn": "风灵高达（米拉苏尔社制 飞行组件）",
+    "name_jp": "ガンダム・エアリアル（ミラソウル社製フライトユニット装備）",
+    "name_en": "Gundam Aerial (Mirasoul Flight Unit)",
+    "name_th": "กันดั้มแอเรียล (มิราโซลไฟลต์ยูนิต)"
+  },
+  {
+    "name_tw": "風靈高達（帕梅特刻痕六）",
+    "name_hk": "風靈高達（帕梅特刻痕六）",
+    "name_cn": "风灵高达（帕梅特刻痕6）",
+    "name_jp": "ガンダム・エアリアル（パーメットスコア・シックス）",
+    "name_en": "Gundam Aerial (Permet Score Six)",
+    "name_th": "กันดั้มแอเรียล (เพอร์เม็ตสกอร์ 6)"
+  },
+  {
+    "name_tw": "風靈高達（修改型）",
+    "name_hk": "風靈高達（改修型）",
+    "name_cn": "风灵高达（改修型）",
+    "name_jp": "ガンダム・エアリアル（改修型）",
+    "name_en": "Gundam Aerial Rebuild",
+    "name_th": "กันดั้มแอเรียล (รุ่นปรับปรุง)"
+  },
+  {
+    "name_tw": "飛昇自由高達",
+    "name_hk": "飛昇自由高達",
+    "name_cn": "飞升自由高达",
+    "name_jp": "ライジングフリーダムガンダム",
+    "name_en": "Rising Freedom Gundam",
+    "name_th": "ไรซิ่งฟรีดอมกันดั้ม"
+  },
+  {
+    "name_tw": "飛龍高達",
+    "name_hk": "飛龍高達",
+    "name_cn": "飞龙高达",
+    "name_jp": "ドラゴンガンダム",
+    "name_en": "Dragon Gundam",
+    "name_th": "ดราก้อนกันดั้ม"
+  },
+  {
+    "name_tw": "飛翼高達",
+    "name_hk": "飛翼高達",
+    "name_cn": "飞翼高达",
+    "name_jp": "ウイングガンダム",
+    "name_en": "Wing Gundam",
+    "name_th": "วิงกันดั้ม"
+  },
+  {
+    "name_tw": "飛翼高達（鳥型形態）",
+    "name_hk": "飛翼高達（鳥形態）",
+    "name_cn": "飞翼高达（巡航形态）",
+    "name_jp": "ウイングガンダム（バード形態）",
+    "name_en": "Wing Gundam (Bird Mode)",
+    "name_th": "วิงกันดั้ม (เบิร์ดฟอร์ม)"
+  },
+  {
+    "name_tw": "飛翼高達零式",
+    "name_hk": "飛翼高達零式",
+    "name_cn": "飞翼高达零式",
+    "name_jp": "ウイングガンダムゼロ",
+    "name_en": "Wing Gundam Zero",
+    "name_th": "วิงกันดั้มซีโร่"
+  },
+  {
+    "name_tw": "飛翼高達零式（EW版）",
+    "name_hk": "飛翼高達零式（EW版）",
+    "name_cn": "飞翼高达零式（EW版）",
+    "name_jp": "ウイングガンダムゼロ（EW版）",
+    "name_en": "Wing Gundam Zero (EW)",
+    "name_th": "วิงกันดั้มซีโร่ (เวอร์ชัน EW)"
+  },
+  {
+    "name_tw": "首席畢業生",
+    "name_hk": "首席畢業生",
+    "name_cn": "首席毕业生",
+    "name_jp": "首席卒業生",
+    "name_en": "Valedictorian",
+    "name_th": "ผู้จบการศึกษาอันดับหนึ่ง"
+  },
+  {
+    "name_tw": "修司伊藤",
+    "name_hk": "修治・伊藤",
+    "name_cn": "修司伊藤",
+    "name_jp": "シュウジ・イトウ",
+    "name_en": "Shuji Itō",
+    "name_th": "อิโต้ ชูจิ"
+  },
+  {
+    "name_tw": "修司的祕密基地",
+    "name_hk": "修治的隱密據點",
+    "name_cn": "修司的藏身处",
+    "name_jp": "シュウジの隠れ家",
+    "name_en": "Shuji's Hideout",
+    "name_th": "รังลับของชูจิ"
+  },
+  {
+    "name_tw": "哥連・那達",
+    "name_hk": "哥連・那達",
+    "name_cn": "哥连·那达",
+    "name_jp": "コレン・ナンダー",
+    "name_en": "Corin Nander",
+    "name_th": "โคริน นันเดอร์"
+  },
+  {
+    "name_tw": "哲哈特・加列特",
+    "name_hk": "哲哈特・加列特",
+    "name_cn": "杰哈特・葛雷德",
+    "name_jp": "ゼハート・ガレット",
+    "name_en": "Zeheart Galette",
+    "name_th": "เซฮาร์ท กาเล็ต"
+  },
+  {
+    "name_tw": "夏里亞・布爾（GQ）",
+    "name_hk": "沙利亞・布魯（GQ）",
+    "name_cn": "夏里亚・布尔（GQ）",
+    "name_jp": "シャリア・ブル（GQ）",
+    "name_en": "Challia Bull (GQ)",
+    "name_th": "ชาเลีย บูล (GQ)"
+  },
+  {
+    "name_tw": "夏亞・阿茲那布爾",
+    "name_hk": "馬沙・亞斯洛布",
+    "name_cn": "夏亚・阿兹纳布尔",
+    "name_jp": "シャア・アズナブル",
+    "name_en": "Char Aznable",
+    "name_th": "ชาร์ อัสนาเบิล"
+  },
+  {
+    "name_tw": "夏亞專用茲卡克",
+    "name_hk": "馬沙專用魔蟹",
+    "name_cn": "夏亚专用魔蟹",
+    "name_jp": "シャア専用ズゴック",
+    "name_en": "Char's Z'Gok",
+    "name_th": "สก๊อกสำหรับชาร์"
+  },
+  {
+    "name_tw": "夏亞專用傑爾古格",
+    "name_hk": "馬沙專用格魯古古",
+    "name_cn": "夏亚专用格鲁古古",
+    "name_jp": "シャア専用ゲルググ",
+    "name_en": "Char's Gelgoog",
+    "name_th": "เกลกุ๊ก (ของชาร์)"
+  },
+  {
+    "name_tw": "夏柯",
+    "name_hk": "察高",
+    "name_cn": "夏柯",
+    "name_jp": "シャッコー",
+    "name_en": "Shokew",
+    "name_th": "ชัคโก"
+  },
+  {
+    "name_tw": "夏基亞・佛羅斯特",
+    "name_hk": "沙亞・福洛斯特",
+    "name_cn": "夏基亚・弗罗斯特",
+    "name_jp": "シャギア・フロスト",
+    "name_en": "Shagia Frost",
+    "name_th": "ชาเกียร์ ฟรอสท์"
+  },
+  {
+    "name_tw": "家族愛",
+    "name_hk": "家族愛",
+    "name_cn": "家族爱",
+    "name_jp": "家族愛",
+    "name_en": "Familial Love",
+    "name_th": "สายใยครอบครัว"
+  },
+  {
+    "name_tw": "席古",
+    "name_hk": "捷高",
+    "name_cn": "席古",
+    "name_jp": "シグー",
+    "name_en": "CGUE",
+    "name_th": "ซิกู"
+  },
+  {
+    "name_tw": "座天使高達一型",
+    "name_hk": "高達斯洛尼一型",
+    "name_cn": "座天使高达一型",
+    "name_jp": "ガンダムスローネアイン",
+    "name_en": "Gundam Throne Eins",
+    "name_th": "กันดั้มโธรเน่ไอน์"
+  },
+  {
+    "name_tw": "座天使高達二型",
+    "name_hk": "高達斯洛尼二型",
+    "name_cn": "座天使高达二型",
+    "name_jp": "ガンダムスローネツヴァイ",
+    "name_en": "Gundam Throne Zwei",
+    "name_th": "กันดั้มโธรเน่ซไว"
+  },
+  {
+    "name_tw": "座天使高達三型",
+    "name_hk": "高達斯洛尼三型",
+    "name_cn": "座天使高达三型",
+    "name_jp": "ガンダムスローネドライ",
+    "name_en": "Gundam Throne Drei",
+    "name_th": "กันดั้มโธรเน่ไดร"
+  },
+  {
+    "name_tw": "庫德莉雅・藍那・伯恩斯坦＆漁火",
+    "name_hk": "古荻利亞・藍那・伯恩斯坦＆漁火",
+    "name_cn": "古荻莉亚・蓝那・伯恩斯坦＆渔火",
+    "name_jp": "クーデリア・藍那・バーンスタイン＆イサリビ",
+    "name_en": "Kudelia Aina Bernstein & Isaribi",
+    "name_th": "คูเดเลีย ไอน่า เบิร์นสไตน์ & อิซาริบิ"
+  },
+  {
+    "name_tw": "悍馬・悍馬",
+    "name_hk": "悍馬・悍馬",
+    "name_cn": "悍马·悍马",
+    "name_jp": "ハンマ・ハンマ",
+    "name_en": "Hamma-Hamma",
+    "name_th": "ฮัมมาฮัมมา"
+  },
+  {
+    "name_tw": "挺身為盾",
+    "name_hk": "挺身為盾",
+    "name_cn": "化作盾牌",
+    "name_jp": "盾となりて",
+    "name_en": "Become a Shield",
+    "name_th": "ขอเป็นโล่กำบัง"
+  },
+  {
+    "name_tw": "核心推進機",
+    "name_hk": "核心推進機",
+    "name_cn": "核心推进器",
+    "name_jp": "コア・ブースター",
+    "name_en": "Core Booster",
+    "name_th": "คอร์บูสเตอร์"
+  },
+  {
+    "name_tw": "核心推進機（005）&核心推進機（006）",
+    "name_hk": "核心推進機（005）＆核心推進機（006）",
+    "name_cn": "核心推进器（005）&核心推进器（006）",
+    "name_jp": "コア・ブースター（005）&コア・ブースター（006）",
+    "name_en": "Core Booster (005) & Core Booster (006)",
+    "name_th": "คอร์บูสเตอร์ (005) & คอร์บูสเตอร์ (006)"
+  },
+  {
+    "name_tw": "核心戰機",
+    "name_hk": "核心戰機",
+    "name_cn": "核心战机",
+    "name_jp": "コア・ファイター",
+    "name_en": "Core Fighter",
+    "name_th": "คอร์ไฟเตอร์"
+  },
+  {
+    "name_tw": "格瓦丹",
+    "name_hk": "古華達",
+    "name_cn": "格瓦丹",
+    "name_jp": "グワダン",
+    "name_en": "Gwadan",
+    "name_th": "กวาดัน"
+  },
+  {
+    "name_tw": "格瓦典",
+    "name_hk": "格瓦典",
+    "name_cn": "格瓦典",
+    "name_jp": "グワデン",
+    "name_en": "Gwaden",
+    "name_th": "กวาดัน"
+  },
+  {
+    "name_tw": "格里普斯2",
+    "name_hk": "格里普斯2",
+    "name_cn": "格利普斯2",
+    "name_jp": "グリプス2",
+    "name_en": "Gryphios 2",
+    "name_th": "กริปส์ 2"
+  },
+  {
+    "name_tw": "格鬥戰",
+    "name_hk": "格鬥戰",
+    "name_cn": "格斗战",
+    "name_jp": "格闘戦",
+    "name_en": "Close Combat",
+    "name_th": "ต่อสู้ระยะประชิด"
+  },
+  {
+    "name_tw": "格雷茲",
+    "name_hk": "古尼捷",
+    "name_cn": "格雷兹",
+    "name_jp": "グレイズ",
+    "name_en": "Graze",
+    "name_th": "เกรซ"
+  },
+  {
+    "name_tw": "格雷茲（決鬥規格）",
+    "name_hk": "古尼捷（決鬥規格）",
+    "name_cn": "格雷兹（决斗式样）",
+    "name_jp": "グレイズ（決闘仕様）",
+    "name_en": "Graze Duel Type",
+    "name_th": "เกรซ (รุ่นดวลต่อสู้)"
+  },
+  {
+    "name_tw": "格雷茲（指揮官機）",
+    "name_hk": "古尼捷（指揮官機）",
+    "name_cn": "格雷兹（指挥官机）",
+    "name_jp": "グレイズ （指揮官機）",
+    "name_en": "Graze Commander Type",
+    "name_th": "เกรซ (หุ่นของผู้บัญชาการ)"
+  },
+  {
+    "name_tw": "格雷茲・艾因",
+    "name_hk": "古尼捷・艾因",
+    "name_cn": "格雷兹・艾因",
+    "name_jp": "グレイズ・アイン",
+    "name_en": "Graze Ein",
+    "name_th": "เกรซไอน์"
+  },
+  {
+    "name_tw": "格雷茲改",
+    "name_hk": "古尼捷改",
+    "name_cn": "格雷兹改",
+    "name_jp": "グレイズ改",
+    "name_en": "Graze Custom",
+    "name_th": "เกรซรุ่นปรับปรุง"
+  },
+  {
+    "name_tw": "桑吉巴爾",
+    "name_hk": "桑吉巴爾",
+    "name_cn": "桑吉巴尔",
+    "name_jp": "ザンジバル",
+    "name_en": "Zanzibar",
+    "name_th": "ซันซิบาร์"
+  },
+  {
+    "name_tw": "氣息察覺",
+    "name_hk": "氣息察覺",
+    "name_cn": "气息察觉",
+    "name_jp": "気配察知",
+    "name_en": "Presence Detected",
+    "name_th": "สัมผัสถึงการมีอยู่"
+  },
+  {
+    "name_tw": "海因德里",
+    "name_hk": "海因德利",
+    "name_cn": "海因德里",
+    "name_jp": "ハインドリー",
+    "name_en": "Heindree",
+    "name_th": "เฮนดรี"
+  },
+  {
+    "name_tw": "涅安",
+    "name_hk": "娜安",
+    "name_cn": "尼娅安",
+    "name_jp": "ニャアン",
+    "name_en": "Nyaan",
+    "name_th": "เนี้ยง"
+  },
+  {
+    "name_tw": "烏爾魔靈高達",
+    "name_hk": "烏爾魔靈高達",
+    "name_cn": "乌尔魔灵高达",
+    "name_jp": "ガンダム・ルブリス・ウル",
+    "name_en": "Gundam Lfrith Ur",
+    "name_th": "กันดั้มลูฟริทอูร์"
+  },
+  {
+    "name_tw": "特克瓦恩",
+    "name_hk": "多古華",
+    "name_cn": "特克瓦恩",
+    "name_jp": "トクワン",
+    "name_en": "Tokwan",
+    "name_th": "โทควัน"
+  },
+  {
+    "name_tw": "特拉哥斯",
+    "name_hk": "特拉哥斯",
+    "name_cn": "特拉哥斯",
+    "name_jp": "トラゴス",
+    "name_en": "Tragos",
+    "name_th": "ทรากอส"
+  },
+  {
+    "name_tw": "特拉傑",
+    "name_hk": "特拉傑",
+    "name_cn": "特拉杰",
+    "name_jp": "ドラッツェ",
+    "name_en": "Dra-C",
+    "name_th": "ดรัซ"
+  },
+  {
+    "name_tw": "特拉傑（帶袖的規格）",
+    "name_hk": "多拉傑（帶袖規格）",
+    "name_cn": "特拉杰（带袖的式样）",
+    "name_jp": "ドラッツェ（袖付き仕様）",
+    "name_en": "Dra-C (Sleeves)",
+    "name_th": "ดรัซ C (รุ่นกลุ่มปลอกแขนเสื้อ)"
+  },
+  {
+    "name_tw": "特林頓基地襲擊",
+    "name_hk": "特林頓基地襲擊",
+    "name_cn": "特林顿基地袭击",
+    "name_jp": "トリントン基地襲撃",
+    "name_en": "Assault on Torrington Base",
+    "name_th": "จู่โจมฐานทัพทอร์ริงตัน"
+  },
+  {
+    "name_tw": "特洛瓦・巴頓",
+    "name_hk": "多諾華・巴頓",
+    "name_cn": "特罗瓦・巴顿",
+    "name_jp": "トロワ・バートン",
+    "name_en": "Trowa Barton",
+    "name_th": "โทรว่า บาร์ตั้น"
+  },
+  {
+    "name_tw": "特裝型打擊型吉姆（EX）",
+    "name_hk": "特裝型打擊型吉姆（EX）",
+    "name_cn": "强袭改装型（EX）",
+    "name_jp": "ストライカー・カスタム（EX）",
+    "name_en": "Striker Custom (EX)",
+    "name_th": "สไตรค์เกอร์คัสตอม (EX)"
+  },
+  {
+    "name_tw": "特權階級",
+    "name_hk": "特權階級",
+    "name_cn": "特权阶级",
+    "name_jp": "特権階級",
+    "name_en": "Privileged Position",
+    "name_th": "ชนชั้นผู้มีอภิสิทธิ์"
+  },
+  {
+    "name_tw": "班迪特（梅莉貝爾機）",
+    "name_hk": "班迪特（梅莉貝爾機）",
+    "name_cn": "班迪特（梅莉贝尔机）",
+    "name_jp": "バンデット（メリーベル機）",
+    "name_en": "Merrybell's Bandit",
+    "name_th": "แบนดิท (หุ่นของเมอรี่เบล)"
+  },
+  {
+    "name_tw": "疾風・卡爾斯",
+    "name_hk": "斯姆・札斯",
+    "name_cn": "狂飙卡尔斯",
+    "name_jp": "シュツルム・ガルス",
+    "name_en": "Schuzrum-Galluss",
+    "name_th": "ชทรูมกาลุส"
+  },
+  {
+    "name_tw": "真・飛鳥",
+    "name_hk": "真・飛鳥",
+    "name_cn": "真・飞鸟",
+    "name_jp": "シン・アスカ",
+    "name_en": "Shinn Asuka",
+    "name_th": "ชิน อาสึกะ"
+  },
+  {
+    "name_tw": "砲戰型突擊高達",
+    "name_hk": "重炮型突擊高達",
+    "name_cn": "重炮型强袭高达",
+    "name_jp": "ランチャーストライクガンダム",
+    "name_en": "Launcher Strike Gundam",
+    "name_th": "ลันเชอร์สไตรค์กันดั้ม"
+  },
+  {
+    "name_tw": "砲擊型薩克戰士（露娜瑪莉亞・霍克專用機）",
+    "name_hk": "槍擊渣古戰士（露娜瑪利亞・賀古專用機）",
+    "name_cn": "炮击型扎古勇士（露娜玛莉亚・霍克专用机）",
+    "name_jp": "ガナーザクウォーリア（ルナマリア・ホーク専用機）",
+    "name_en": "Lunamaria's Gunner Zaku Warrior",
+    "name_th": "กันเนอร์ซาคุวอริเออร์ (หุ่นของลูน่ามาเรีย ฮอว์ค)"
+  },
+  {
+    "name_tw": "神盾高達",
+    "name_hk": "神盾高達",
+    "name_cn": "神盾高达",
+    "name_jp": "イージスガンダム",
+    "name_en": "Aegis Gundam",
+    "name_th": "อีจิสกันดั้ม"
+  },
+  {
+    "name_tw": "神盾高達（MA形態）",
+    "name_hk": "神盾高達（MA形態）",
+    "name_cn": "神盾高达（MA形态）",
+    "name_jp": "イージスガンダム（MA形態）",
+    "name_en": "Aegis Gundam (MA Mode)",
+    "name_th": "อีจิสกันดั้ม (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "神龍高達",
+    "name_hk": "神龍高達",
+    "name_cn": "神龙高达",
+    "name_jp": "シェンロンガンダム",
+    "name_en": "Shenlong Gundam",
+    "name_th": "เฉินหลงกันดั้ม"
+  },
+  {
+    "name_tw": "索西葉・海姆",
+    "name_hk": "蘇茜亞・海姆",
+    "name_cn": "苏茜亚・海姆",
+    "name_jp": "ソシエ・ハイム",
+    "name_en": "Sochie Heim",
+    "name_th": "โซชี ไฮม์"
+  },
+  {
+    "name_tw": "索克",
+    "name_hk": "索克",
+    "name_cn": "索克",
+    "name_jp": "ゾック",
+    "name_en": "Zock",
+    "name_th": "ซ็อค"
+  },
+  {
+    "name_tw": "索恩魔靈高達",
+    "name_hk": "索恩魔靈高達",
+    "name_cn": "索恩魔灵高达",
+    "name_jp": "ガンダム・ルブリス・ソーン",
+    "name_en": "Gundam Lfrith Thorn",
+    "name_th": "กันดั้มลูฟริทธอร์น"
+  },
+  {
+    "name_tw": "索頓號",
+    "name_hk": "蘇頓號",
+    "name_cn": "佐冬",
+    "name_jp": "ソドン",
+    "name_en": "Sodon",
+    "name_th": "โซดอน"
+  },
+  {
+    "name_tw": "索瑪・皮利斯",
+    "name_hk": "索瑪・皮里斯",
+    "name_cn": "索玛・皮里斯",
+    "name_jp": "ソーマ・ピーリス",
+    "name_en": "Soma Peries",
+    "name_th": "โซม่า พีริส"
+  },
+  {
+    "name_tw": "索羅安特（神聖軍事同盟規格）",
+    "name_hk": "佐羅亞特（神聖軍事同盟規格）",
+    "name_cn": "佐罗亚特（神圣军事同盟式样）",
+    "name_jp": "ゾロアット（リガ・ミリティア仕様）",
+    "name_en": "Zoloat (League Militaire)",
+    "name_th": "โซโลแอท (รุ่นลีกมิลิเทียร์)"
+  },
+  {
+    "name_tw": "能力覺醒",
+    "name_hk": "能力覺醒",
+    "name_cn": "能力觉醒",
+    "name_jp": "能力の覚醒",
+    "name_en": "Awakened Potential",
+    "name_th": "การตื่นรู้ถึงศักยภาพ"
+  },
+  {
+    "name_tw": "能天使高達",
+    "name_hk": "高達艾斯亞",
+    "name_cn": "能天使高达",
+    "name_jp": "ガンダムエクシア",
+    "name_en": "Gundam Exia",
+    "name_th": "กันดั้มเอ็กเซีย"
+  },
+  {
+    "name_tw": "能天使高達（EX）",
+    "name_hk": "高達艾斯亞（EX）",
+    "name_cn": "能天使高达（EX）",
+    "name_jp": "ガンダムエクシア（EX）",
+    "name_en": "Gundam Exia (EX)",
+    "name_th": "กันดั้มเอ็กเซีย (EX)"
+  },
+  {
+    "name_tw": "能天使高達（TRANS-AM）",
+    "name_hk": "高達艾斯亞（Trans-Am）",
+    "name_cn": "能天使高达（Trans-Am）",
+    "name_jp": "ガンダムエクシア（トランザム）",
+    "name_en": "Gundam Exia (Trans-Am)",
+    "name_th": "กันดั้มเอ็กเซีย (แทรนซั่ม)"
+  },
+  {
+    "name_tw": "能天使高達修補版",
+    "name_hk": "高達艾斯亞修補版",
+    "name_cn": "能天使高达R",
+    "name_jp": "ガンダムエクシアリペア",
+    "name_en": "Gundam Exia Repair",
+    "name_th": "กันดั้มเอ็กเซียรีแพร์"
+  },
+  {
+    "name_tw": "能源",
+    "name_hk": "資源",
+    "name_cn": "能源",
+    "name_jp": "リソース",
+    "name_en": "Resource",
+    "name_th": "รีซอร์ส"
+  },
+  {
+    "name_tw": "茲卡克",
+    "name_hk": "茲卡克",
+    "name_cn": "魔蟹",
+    "name_jp": "ズゴック",
+    "name_en": "Z'Gok",
+    "name_th": "สก๊อก"
+  },
+  {
+    "name_tw": "茲卡克E",
+    "name_hk": "魔蟹E",
+    "name_cn": "魔蟹E",
+    "name_jp": "ズゴックE",
+    "name_en": "Z’Gok E",
+    "name_th": "สก๊อก E"
+  },
+  {
+    "name_tw": "茲沙",
+    "name_hk": "茲沙",
+    "name_cn": "兹散",
+    "name_jp": "ズサン",
+    "name_en": "Zssan",
+    "name_th": "ซุสซาน"
+  },
+  {
+    "name_tw": "茲沙（馬修曼機）",
+    "name_hk": "茲沙（馬修曼機）",
+    "name_cn": "兹萨（马修玛机）",
+    "name_jp": "ズサ（マシュマー機）",
+    "name_en": "Mashymre's Zssa",
+    "name_th": "ซุสซา (หุ่นของมาชิมา)"
+  },
+  {
+    "name_tw": "茲沙（帶袖的規格）",
+    "name_hk": "瑞莎（帶袖規格）",
+    "name_cn": "兹萨（带袖的式样）",
+    "name_jp": "ズサ（袖付き仕様）",
+    "name_en": "Zssa (Sleeves)",
+    "name_th": "ซุสซา (รุ่นกลุ่มปลอกแขนเสื้อ)"
+  },
+  {
+    "name_tw": "茲達（1號機）",
+    "name_hk": "積達（1號機）",
+    "name_cn": "兹达（1号机）",
+    "name_jp": "ヅダ（1番機）",
+    "name_en": "Zudah Unit 1",
+    "name_th": "ซูดาห์ (หมายเลข 1)"
+  },
+  {
+    "name_tw": "草率的攻擊",
+    "name_hk": "草率的攻擊",
+    "name_cn": "草率的攻击",
+    "name_jp": "迂闊な攻撃",
+    "name_en": "Poorly Planned Offensive",
+    "name_th": "การโจมตีโดยประมาท"
+  },
+  {
+    "name_tw": "草薙號",
+    "name_hk": "草薙號",
+    "name_cn": "草薙号",
+    "name_jp": "クサナギ",
+    "name_en": "Kusanagi",
+    "name_th": "คุซานางิ"
+  },
+  {
+    "name_tw": "迷惘高達金色機 天",
+    "name_hk": "迷惘高達金色機 天",
+    "name_cn": "异端高达金色机 天",
+    "name_jp": "ガンダムアストレイ ゴールドフレーム天",
+    "name_en": "Gundam Astray Gold Frame Amatsu",
+    "name_th": "กันดั้มแอสเทรย์โกลด์เฟรมอามัตสึ"
+  },
+  {
+    "name_tw": "迷惘高達藍色機 二型L",
+    "name_hk": "迷惘高達藍色機 二型L",
+    "name_cn": "异端高达蓝色机 二型L",
+    "name_jp": "ガンダムアストレイ ブルーフレーム セカンドL",
+    "name_en": "Gundam Astray Blue Frame Second L",
+    "name_th": "กันดั้มแอสเทรย์บลูเฟรมเซคันด์ L"
+  },
+  {
+    "name_tw": "逆X",
+    "name_hk": "逆X",
+    "name_cn": "逆X",
+    "name_jp": "ターンX",
+    "name_en": "Turn X",
+    "name_th": "เทิร์น X"
+  },
+  {
+    "name_tw": "逆X（手臂）",
+    "name_hk": "逆X（手臂）",
+    "name_cn": "逆X（手臂）",
+    "name_jp": "ターンX（アームズ）",
+    "name_en": "Turn X (Arms)",
+    "name_th": "เทิร์น X (อาร์มส์)"
+  },
+  {
+    "name_tw": "逆X（腿部）",
+    "name_hk": "逆X（腿部）",
+    "name_cn": "逆X（腿部）",
+    "name_jp": "ターンX（レッグス）",
+    "name_en": "Turn X (Legs)",
+    "name_th": "เทิร์น X (เลกส์)"
+  },
+  {
+    "name_tw": "逆X（頭部）",
+    "name_hk": "逆X（頭部）",
+    "name_cn": "逆X（头部）",
+    "name_jp": "ターンX（トップ）",
+    "name_en": "Turn X (Top)",
+    "name_th": "เทิร์น X (ท็อป)"
+  },
+  {
+    "name_tw": "逆轉之策",
+    "name_hk": "逆轉的一手",
+    "name_cn": "逆转的一手",
+    "name_jp": "逆転の一手",
+    "name_en": "Dramatic Turnabout",
+    "name_th": "เดินเกมพลิกสถานการณ์"
+  },
+  {
+    "name_tw": "閃光高達",
+    "name_hk": "閃光高達",
+    "name_cn": "闪光高达",
+    "name_jp": "シャイニングガンダム",
+    "name_en": "Shining Gundam",
+    "name_th": "ไชน์นิงกันดั้ม"
+  },
+  {
+    "name_tw": "閃光高達（明鏡止水）",
+    "name_hk": "閃光高達（明鏡止水）",
+    "name_cn": "闪光高达（明镜止水）",
+    "name_jp": "シャイニングガンダム（明鏡止水）",
+    "name_en": "Shining Gundam (Meikyo Shisui)",
+    "name_th": "ไชน์นิงกันดั้ม (เมเคียวชิซุย)"
+  },
+  {
+    "name_tw": "閃光高達（超級模式）",
+    "name_hk": "閃光高達（超級模式）",
+    "name_cn": "闪光高达（超级模式）",
+    "name_jp": "シャイニングガンダム（スーパーモード）",
+    "name_en": "Shining Gundam (Super Mode)",
+    "name_th": "ไชน์นิงกันดั้ม (ซูเปอร์โหมด)"
+  },
+  {
+    "name_tw": "閃光掌",
+    "name_hk": "閃光掌",
+    "name_cn": "闪光掌",
+    "name_jp": "シャイニングフィンガー",
+    "name_en": "Shining Finger",
+    "name_th": "ไชน์นิงฟิงเกอร์"
+  },
+  {
+    "name_tw": "閃電高達",
+    "name_hk": "閃電高達",
+    "name_cn": "雷击高达",
+    "name_jp": "ブリッツガンダム",
+    "name_en": "Blitz Gundam",
+    "name_th": "บลิทซ์กันดั้ม"
+  },
+  {
+    "name_tw": "馬・克貝",
+    "name_hk": "馬・古比",
+    "name_cn": "玛・库贝",
+    "name_jp": "マ・クベ",
+    "name_en": "M'Quve",
+    "name_th": "มาคุเบะ"
+  },
+  {
+    "name_tw": "馬克・吉爾達",
+    "name_hk": "馬克・吉爾達",
+    "name_cn": "马克・吉尔达",
+    "name_jp": "マーク・ギルダー",
+    "name_en": "Mark Guilder",
+    "name_th": "มาร์ก กิลเดอร์"
+  },
+  {
+    "name_tw": "馬拉賽",
+    "name_hk": "姆歷沙",
+    "name_cn": "玛拉塞",
+    "name_jp": "マラサイ",
+    "name_en": "Marasai",
+    "name_th": "มาราไซ"
+  },
+  {
+    "name_tw": "馬修曼・謝羅",
+    "name_hk": "馬修曼・謝羅",
+    "name_cn": "马修玛·塞罗",
+    "name_jp": "マシュマー・セロ",
+    "name_en": "Mashymre Cello",
+    "name_th": "มาชิมา เซลโล"
+  },
+  {
+    "name_tw": "馬格亞那克",
+    "name_hk": "馬格亞那克",
+    "name_cn": "马格亚那克",
+    "name_jp": "マグアナック",
+    "name_en": "Maganac",
+    "name_th": "แม็กกาแน็ค"
+  },
+  {
+    "name_tw": "馬格亞那克（拉席德機）",
+    "name_hk": "馬格亞那克（拉西德機）",
+    "name_cn": "马格亚那克（拉席德机）",
+    "name_jp": "マグアナック（ラシード機）",
+    "name_en": "Rasid's Maganac",
+    "name_th": "แม็กกาแน็ค (ของราซิด)"
+  },
+  {
+    "name_tw": "馬格亞那克（阿布多爾機）",
+    "name_hk": "馬格亞那克（阿布多爾機）",
+    "name_cn": "马格亚那克（亚布多尔机）",
+    "name_jp": "マグアナック（アブドル機）",
+    "name_en": "Abdul's Maganac",
+    "name_th": "แม็กกาแน็ค （หุ่นของอับดุล）"
+  },
+  {
+    "name_tw": "馬格亞那克（奧達機）",
+    "name_hk": "馬格亞那克（奧達機）",
+    "name_cn": "马格亚那克（奥达机）",
+    "name_jp": "マグアナック（アウダ機）",
+    "name_en": "Auda's Maganac",
+    "name_th": "แม็กกาแน็ค (หุ่นของอัวดา)"
+  },
+  {
+    "name_tw": "馬特・安哥拉",
+    "name_hk": "瘋狂漁人",
+    "name_cn": "魔鮟级",
+    "name_jp": "マッド・アングラー",
+    "name_en": "Mad Angler",
+    "name_th": "แมดแองเกลอร์"
+  },
+  {
+    "name_tw": "高出力型吉姆",
+    "name_hk": "高出力型吉姆",
+    "name_cn": "大功率吉姆",
+    "name_jp": "パワード・ジム",
+    "name_en": "Powered GM",
+    "name_th": "พาวเวิร์ดจิม"
+  },
+  {
+    "name_tw": "高佐",
+    "name_hk": "高佐",
+    "name_cn": "戈佐",
+    "name_jp": "ゴッゾー",
+    "name_en": "Gozzo",
+    "name_th": "กอซโซ"
+  },
+  {
+    "name_tw": "高性能葛克",
+    "name_hk": "高戰蟹",
+    "name_cn": "高战蟹",
+    "name_jp": "ハイゴッグ",
+    "name_en": "Hy-Gogg",
+    "name_th": "ไฮก็อก"
+  },
+  {
+    "name_tw": "高性能薩克",
+    "name_hk": "高渣古",
+    "name_cn": "高扎古",
+    "name_jp": "ハイザック",
+    "name_en": "Hizack",
+    "name_th": "ไฮแซ็ค"
+  },
+  {
+    "name_tw": "高性能薩克特裝型",
+    "name_hk": "高渣古改",
+    "name_cn": "高扎古改装型",
+    "name_jp": "ハイザック・カスタム",
+    "name_en": "Hizack Custom",
+    "name_th": "ไฮแซ็คคัสตอม"
+  },
+  {
+    "name_tw": "高級機體補給",
+    "name_hk": "高級機體補給",
+    "name_cn": "高级机体补给",
+    "name_jp": "プレミアムガシャ",
+    "name_en": "Premium Unit Assembly",
+    "name_th": "พรีเมียมกาชา"
+  },
+  {
+    "name_tw": "高達",
+    "name_hk": "高達",
+    "name_cn": "高达",
+    "name_jp": "ガンダム",
+    "name_en": "Gundam",
+    "name_th": "กันดั้ม"
+  },
+  {
+    "name_tw": "高達（MA形態）",
+    "name_hk": "高達（MA形態）",
+    "name_cn": "高达（MA形态）",
+    "name_jp": "ガンダム（MA形態）",
+    "name_en": "Gundam (MA Form)",
+    "name_th": "กันดั้ม (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "高達・巴巴托司 適應型",
+    "name_hk": "高達・巴巴托司適應型",
+    "name_cn": "高达・巴巴托斯 适应型",
+    "name_jp": "ガンダム・バルバトスアダプト",
+    "name_en": "Gundam Barbatos Adapt",
+    "name_th": "กันดั้มบาร์บาทอสอแดปท์"
+  },
+  {
+    "name_tw": "高達・巴巴托司（第1形態）",
+    "name_hk": "高達・巴巴托司（第1形態）",
+    "name_cn": "高达・巴巴托斯（第1形态）",
+    "name_jp": "ガンダム・バルバトス（第1形態）",
+    "name_en": "Gundam Barbatos 1st Form",
+    "name_th": "กันดั้มบาร์บาทอส (ฟอร์มที่ 1)"
+  },
+  {
+    "name_tw": "高達・巴巴托司（第2形態）",
+    "name_hk": "高達・巴巴托司（第2形態）",
+    "name_cn": "高达・巴巴托斯（第2形态）",
+    "name_jp": "ガンダム・バルバトス（第2形態）",
+    "name_en": "Gundam Barbatos 2nd Form",
+    "name_th": "กันดั้มบาร์บาทอส (ฟอร์มที่ 2)"
+  },
+  {
+    "name_tw": "高達・巴巴托司（第3形態）",
+    "name_hk": "高達・巴巴托司（第3形態）",
+    "name_cn": "高达・巴巴托斯（第3形态）",
+    "name_jp": "ガンダム・バルバトス（第3形態）",
+    "name_en": "Gundam Barbatos 3rd Form",
+    "name_th": "กันดั้มบาร์บาทอส (ฟอร์มที่ 3)"
+  },
+  {
+    "name_tw": "高達・巴巴托司（第4形態）",
+    "name_hk": "高達・巴巴托司（第4形態）",
+    "name_cn": "高达・巴巴托斯（第4形态）",
+    "name_jp": "ガンダム・バルバトス（第4形態）",
+    "name_en": "Gundam Barbatos 4th Form",
+    "name_th": "กันดั้มบาร์บาทอส (ฟอร์มที่ 4)"
+  },
+  {
+    "name_tw": "高達・巴巴托司（第5形態/地上戰規格）",
+    "name_hk": "高達・巴巴托司（第5形態/地上戰規格）",
+    "name_cn": "高达・巴巴托斯（第5形态/地上战式样）",
+    "name_jp": "ガンダム・バルバトス（第5形態／地上戦仕様）",
+    "name_en": "Gundam Barbatos 5th Form (Ground Type)",
+    "name_th": "กันดั้มบาร์บาทอส (ฟอร์มที่ 5 / รุ่นต่อสู้ภาคพื้นดิน)"
+  },
+  {
+    "name_tw": "高達・巴巴托司（第6形態）",
+    "name_hk": "高達・巴巴托司（第6形態）",
+    "name_cn": "高达・巴巴托斯（第6形态）",
+    "name_jp": "ガンダム・バルバトス（第6形態）",
+    "name_en": "Gundam Barbatos 6th Form",
+    "name_th": "กันดั้มบาร์บาทอส (ฟอร์มที่ 6)"
+  },
+  {
+    "name_tw": "高達・巴巴托司狼王式",
+    "name_hk": "高達・巴巴托司狼王式",
+    "name_cn": "高达・巴巴托斯 天狼型帝王形态",
+    "name_jp": "ガンダム・バルバトスルプスレクス",
+    "name_en": "Gundam Barbatos Lupus Rex",
+    "name_th": "กันดั้มบาร์บาทอสลูพัสเร็กซ์"
+  },
+  {
+    "name_tw": "高達・巴巴托司狼王式（EX）",
+    "name_hk": "高達・巴巴托司狼王式（EX）",
+    "name_cn": "高达・巴巴托斯 天狼型帝王形态（EX）",
+    "name_jp": "ガンダム・バルバトスルプスレクス（EX）",
+    "name_en": "Gundam Barbatos Lupus Rex (EX)",
+    "name_th": "กันดั้มบาร์บาทอสลูพัสเร็กซ์ (EX)"
+  },
+  {
+    "name_tw": "高達・巴巴托司狼式",
+    "name_hk": "高達・巴巴托司狼式",
+    "name_cn": "高达・巴巴托斯 天狼型",
+    "name_jp": "ガンダム・バルバトスルプス",
+    "name_en": "Gundam Barbatos Lupus",
+    "name_th": "กันดั้มบาร์บาทอสลูพัส"
+  },
+  {
+    "name_tw": "高達・阿斯塔罗特重生型（EX）",
+    "name_hk": "高達・亞斯塔錄重生型（EX）",
+    "name_cn": "高达・阿斯塔罗特重生型（EX）",
+    "name_jp": "ガンダム・アスタロトリナシメント（EX）",
+    "name_en": "Gundam Astaroth Rinascimento (EX)",
+    "name_th": "กันดั้มแอสทารอธรินาซิเมนโต (EX)"
+  },
+  {
+    "name_tw": "高達・阿斯塔罗特原型",
+    "name_hk": "高達・亞斯塔錄原型",
+    "name_cn": "高达・阿斯塔罗特原型",
+    "name_jp": "ガンダム・アスタロトオリジン",
+    "name_en": "Gundam Astaroth Origin",
+    "name_th": "กันดั้มแอสทารอธออริจิน"
+  },
+  {
+    "name_tw": "高達AGE-1 重擊型",
+    "name_hk": "高達AGE-1 重擊型",
+    "name_cn": "高达AGE-1 勇将型",
+    "name_jp": "ガンダムAGE-1 タイタス",
+    "name_en": "Gundam AGE-1 Titus",
+    "name_th": "กันดั้มเอจ 1 ไททัส"
+  },
+  {
+    "name_tw": "高達AGE-1 素體型",
+    "name_hk": "高達AGE-1 素體型",
+    "name_cn": "高达AGE-1 浅滩型",
+    "name_jp": "ガンダムAGE-1フラット",
+    "name_en": "Gundam AGE-1 Flat",
+    "name_th": "กันดั้มเอจ 1 แฟลท"
+  },
+  {
+    "name_tw": "高達AGE-1 速戰型",
+    "name_hk": "高達AGE-1 速戰型",
+    "name_cn": "高达AGE-1 飞燕型",
+    "name_jp": "ガンダムAGE-1 スパロー",
+    "name_en": "Gundam AGE-1 Spallow",
+    "name_th": "กันดั้มเอจ 1 สปัลโล"
+  },
+  {
+    "name_tw": "高達AGE-1 普通型",
+    "name_hk": "高達AGE-1 普通型",
+    "name_cn": "高达AGE-1 标准型",
+    "name_jp": "ガンダムAGE-1 ノーマル",
+    "name_en": "Gundam AGE-1 Normal",
+    "name_th": "กันดั้มเอจ 1 นอร์มอล"
+  },
+  {
+    "name_tw": "高達AGE-2 普通型",
+    "name_hk": "高達AGE-2 一般型",
+    "name_cn": "高达AGE-2 标准型",
+    "name_jp": "ガンダムAGE-2 ノーマル",
+    "name_en": "Gundam AGE-2 Normal",
+    "name_th": "กันดั้มเอจ 2 นอร์มอล"
+  },
+  {
+    "name_tw": "高達AGE-2 普通型（特別配色）",
+    "name_hk": "高達AGE-2 普通型（SP配色）",
+    "name_cn": "高达AGE-2 标准型（特殊版）",
+    "name_jp": "ガンダムAGE-2 ノーマル（SPカラー）",
+    "name_en": "Gundam AGE-2 Normal (SP Ver.)",
+    "name_th": "กันดั้มเอจ 2 นอร์มอล (SP คัลเลอร์)"
+  },
+  {
+    "name_tw": "高達AGE-2 雙砲",
+    "name_hk": "高達AGE-2 雙砲型",
+    "name_cn": "高达AGE-2 双炮型",
+    "name_jp": "ガンダムAGE-2 ダブルバレット",
+    "name_en": "Gundam AGE-2 Double Bullet",
+    "name_th": "กันดั้มเอจ 2 ดับเบิลบูลเล็ต"
+  },
+  {
+    "name_tw": "高達DX",
+    "name_hk": "高達DX",
+    "name_cn": "高达DX",
+    "name_jp": "ガンダムDX",
+    "name_en": "Gundam DX",
+    "name_th": "กันดั้ม DX"
+  },
+  {
+    "name_tw": "高達Ez8高機動型",
+    "name_hk": "高達Ez8高機動型",
+    "name_cn": "高达Ez8高机动型",
+    "name_jp": "ガンダムEz8 ハイモビリティカスタム",
+    "name_en": "Gundam Ez8 High Mobility Custom",
+    "name_th": "กันดั้ม Ez8 ไฮโมบิลิตี้คัสตอม"
+  },
+  {
+    "name_tw": "高達Mk-Ⅱ",
+    "name_hk": "高達Mk-Ⅱ",
+    "name_cn": "高达Mk-II",
+    "name_jp": "ガンダムMk-Ⅱ",
+    "name_en": "Gundam Mk-Ⅱ",
+    "name_th": "กันดั้มมาร์คทูว์"
+  },
+  {
+    "name_tw": "高達Mk-Ⅱ（幽谷規格）",
+    "name_hk": "高達Mk-Ⅱ（奧干規格）",
+    "name_cn": "高达Mk-Ⅱ（奥古式样）",
+    "name_jp": "ガンダムMk-Ⅱ（エゥーゴ仕様）",
+    "name_en": "Gundam Mk-Ⅱ (AEUG)",
+    "name_th": "กันดั้มมาร์คทูว์ (รุ่นเอวโก้)"
+  },
+  {
+    "name_tw": "高達Mk-Ⅱ（泰坦斯規格）",
+    "name_hk": "高達Mk-Ⅱ（泰坦斯規格）",
+    "name_cn": "高达Mk-Ⅱ（提坦斯式样）",
+    "name_jp": "ガンダムMk-Ⅱ（ティターンズ仕様）",
+    "name_en": "Gundam Mk-Ⅱ (Titans)",
+    "name_th": "กันดั้มมาร์คทูว์ (รุ่นทิทานส์)"
+  },
+  {
+    "name_tw": "高達Mk-Ⅲ",
+    "name_hk": "高達Mk-Ⅲ",
+    "name_cn": "高达Mk-Ⅲ",
+    "name_jp": "ガンダムMk-Ⅲ",
+    "name_en": "Gundam Mk-Ⅲ",
+    "name_th": "กันดั้มมาร์คทรี"
+  },
+  {
+    "name_tw": "高達NT-1",
+    "name_hk": "高達NT-1",
+    "name_cn": "高达NT-1",
+    "name_jp": "ガンダムNT-1",
+    "name_en": "Gundam NT-1",
+    "name_th": "กันดั้ม NT-1"
+  },
+  {
+    "name_tw": "高達TR-1[海茲勒]",
+    "name_hk": "高達TR-1[海茲勒]",
+    "name_cn": "高达TR-1[海兹勒]",
+    "name_jp": "ガンダムTR-1［ヘイズル・ラー］",
+    "name_en": "Gundam TR-1 \"Hazel-Rah\"",
+    "name_th": "กันดั้ม TR-1［เฮเซล ราห์］"
+  },
+  {
+    "name_tw": "高達X",
+    "name_hk": "高達X",
+    "name_cn": "高达X",
+    "name_jp": "ガンダムX",
+    "name_en": "Gundam X",
+    "name_th": "กันดั้มเอ็กซ์"
+  },
+  {
+    "name_tw": "高達X（賈米爾機）",
+    "name_hk": "高達X（舒文機）",
+    "name_cn": "高达X（贾米尔机）",
+    "name_jp": "ガンダムX（ジャミル機）",
+    "name_en": "Jamil's Gundam X",
+    "name_th": "กันดั้มเอ็กซ์ (หุ่นของจามิล)"
+  },
+  {
+    "name_tw": "高達X分裂者",
+    "name_hk": "高達X分裂者",
+    "name_cn": "高达X分裂者",
+    "name_jp": "ガンダムXディバイダー",
+    "name_en": "Gundam X Divider",
+    "name_th": "กันดั้มเอ็กซ์ดีไวเดอร์"
+  },
+  {
+    "name_tw": "高達巴耶力",
+    "name_hk": "高達巴耶力",
+    "name_cn": "高达·巴耶力",
+    "name_jp": "ガンダム・バエル",
+    "name_en": "Gundam Bael",
+    "name_th": "กันดั้มบาเอล"
+  },
+  {
+    "name_tw": "高達卡利班",
+    "name_hk": "高達卡利班",
+    "name_cn": "凯列班高达",
+    "name_jp": "ガンダム・キャリバーン",
+    "name_en": "Gundam Calibarn",
+    "name_th": "กันดั้มคาลิบาร์น"
+  },
+  {
+    "name_tw": "高達古辛重鍛型",
+    "name_hk": "高達古辛重鍛型",
+    "name_cn": "高达・古辛 重锻型",
+    "name_jp": "ガンダム・グシオンリベイク",
+    "name_en": "Gundam Gusion Rebake",
+    "name_th": "กันดั้มกุเซียนรีเบค"
+  },
+  {
+    "name_tw": "高達古辛重鍛型FC",
+    "name_hk": "高達古辛重鍛型FC",
+    "name_cn": "高达・古辛 深度重锻型",
+    "name_jp": "ガンダム・グシオンリベイクフルシティ",
+    "name_en": "Gundam Gusion Rebake Full City",
+    "name_th": "กันดั้มกุเซียนรีเบคฟูลซิตี้"
+  },
+  {
+    "name_tw": "高達艾比安",
+    "name_hk": "高達艾比安",
+    "name_cn": "艾比安高达",
+    "name_jp": "ガンダムエピオン",
+    "name_en": "Gundam Epyon",
+    "name_th": "กันดั้มเอเปียน"
+  },
+  {
+    "name_tw": "高達佛勞洛斯（流星號）",
+    "name_hk": "高達佛勞洛斯（流星號）",
+    "name_cn": "高达・佛劳洛斯（流星号）",
+    "name_jp": "ガンダム・フラウロス（流星号）",
+    "name_en": "Gundam Flauros (Ryusei-Go)",
+    "name_th": "กันดั้มฟลาวรอส (ริวเซย์โก)"
+  },
+  {
+    "name_tw": "高達武鬥會",
+    "name_hk": "高達武鬥會",
+    "name_cn": "高达武斗会",
+    "name_jp": "ガンダムファイト",
+    "name_en": "Gundam Fight",
+    "name_th": "กันดั้มไฟท์"
+  },
+  {
+    "name_tw": "高達是這麼說的",
+    "name_hk": "高達是這麼說的",
+    "name_cn": "高达是这样说的",
+    "name_jp": "ガンダムが言ってる",
+    "name_en": "The Gundam Says",
+    "name_th": "กันดั้มกำลังพูด"
+  },
+  {
+    "name_tw": "高達傑姆納斯01",
+    "name_hk": "高達傑姆納斯01",
+    "name_cn": "高达杰姆纳斯01",
+    "name_jp": "ガンダムジェミナス01",
+    "name_en": "Gundam Geminass 01",
+    "name_th": "กันดั้มเจมินัส 01"
+  },
+  {
+    "name_tw": "高達傑姆納斯02",
+    "name_hk": "高達傑姆納斯02",
+    "name_cn": "高达杰姆纳斯02",
+    "name_jp": "ガンダムジェミナス02",
+    "name_en": "Gundam Geminass 02",
+    "name_th": "กันดั้มเจมินัส 02"
+  },
+  {
+    "name_tw": "高達斯洛尼一型（GN高出力MEGA發射器）",
+    "name_hk": "高達斯洛尼一型（GN高出力米加發射器）",
+    "name_cn": "座天使高达一型（GN高出力米加发射器）",
+    "name_jp": "ガンダムスローネアイン（GNハイメガランチャー）",
+    "name_en": "Gundam Throne Eins (GN High Mega Launcher)",
+    "name_th": "กันดั้มโธรเน่ไอน์ (GN ไฮเมกะลอนเชอร์)"
+  },
+  {
+    "name_tw": "高達試作0號機",
+    "name_hk": "高達試作0號機",
+    "name_cn": "高达试作0号机",
+    "name_jp": "ガンダム試作0号機",
+    "name_en": "Gundam GP00",
+    "name_th": "กันดั้มรุ่นทดลองหมายเลข 0"
+  },
+  {
+    "name_tw": "高達試作1號機",
+    "name_hk": "高達試作1號機",
+    "name_cn": "高达试作1号机",
+    "name_jp": "ガンダム試作1号機",
+    "name_en": "Gundam GP01",
+    "name_th": "กันดั้มรุ่นทดลองหมายเลข 1"
+  },
+  {
+    "name_tw": "高達試作1號機全方位推進型",
+    "name_hk": "高達試作1號機全方位推進型",
+    "name_cn": "高达试作1号机全方位推进型",
+    "name_jp": "ガンダム試作1号機フルバーニアン",
+    "name_en": "Gundam GP01Fb",
+    "name_th": "กันดั้มรุ่นทดลองหมายเลข 1 ฟูลเบิร์นเนิร์น"
+  },
+  {
+    "name_tw": "高達試作2號機",
+    "name_hk": "高達試作2號機",
+    "name_cn": "高达试作2号机",
+    "name_jp": "ガンダム試作2号機",
+    "name_en": "Gundam GP02A",
+    "name_th": "กันดั้มรุ่นทดลองหมายเลข 2"
+  },
+  {
+    "name_tw": "高達維度爾",
+    "name_hk": "高達維度爾",
+    "name_cn": "高达·维达尔",
+    "name_jp": "ガンダム・ヴィダール",
+    "name_en": "Gundam Vidar",
+    "name_th": "กันดั้มวีดาร์"
+  },
+  {
+    "name_tw": "高達錫蒙力",
+    "name_hk": "高達錫蒙力",
+    "name_cn": "高达・锡蒙力",
+    "name_jp": "ガンダム・キマリス",
+    "name_en": "Gundam Kimaris",
+    "name_th": "กันดั้มคิมาริส"
+  },
+  {
+    "name_tw": "高達錫蒙力維度爾",
+    "name_hk": "高達錫蒙力維度爾",
+    "name_cn": "高达·锡蒙力维达尔",
+    "name_jp": "ガンダム・キマリスヴィダール",
+    "name_en": "Gundam Kimaris Vidar",
+    "name_th": "กันดั้มคิมาริสวีดาร์"
+  },
+  {
+    "name_tw": "高達錫蒙力騎兵（騎兵形態）",
+    "name_hk": "高達錫蒙力騎兵（騎兵形態）",
+    "name_cn": "高达・锡蒙力 骑兵型（骑兵形态）",
+    "name_jp": "ガンダム・キマリストルーパー（トルーパー形態）",
+    "name_en": "Gundam Kimaris Trooper (Trooper Mode)",
+    "name_th": "กันดั้มคิมาริสทรูเปอร์ (ทรูเปอร์ฟอร์ม)"
+  },
+  {
+    "name_tw": "基西莉亞・薩比＆格瓦金",
+    "name_hk": "基絲莉亞・薩比＆格瓦金",
+    "name_cn": "基西莉亚・扎比＆格瓦金",
+    "name_jp": "キシリア・ザビ＆グワジン",
+    "name_en": "Kycilia Zabi & Gwazine",
+    "name_th": "คิซิเลีย ซาบี้ & กวาซีน"
+  },
+  {
+    "name_tw": "基姆・金格納",
+    "name_hk": "基姆・金格納",
+    "name_cn": "基姆·金卡拉姆",
+    "name_jp": "ギム・ギンガナム",
+    "name_en": "Gym Ghingnham",
+    "name_th": "กิม กิงกานัม"
+  },
+  {
+    "name_tw": "基拉・大和",
+    "name_hk": "基拉・大和",
+    "name_cn": "基拉・大和",
+    "name_jp": "キラ・ヤマト",
+    "name_en": "Kira Yamato",
+    "name_th": "คิระ ยามาโตะ"
+  },
+  {
+    "name_tw": "基恩",
+    "name_hk": "捷武",
+    "name_cn": "基恩",
+    "name_jp": "ジン",
+    "name_en": "Ginn",
+    "name_th": "จินน์"
+  },
+  {
+    "name_tw": "基恩（米蓋爾・艾曼專用機）",
+    "name_hk": "捷武（米基爾・艾文）",
+    "name_cn": "基恩（米凯尔・艾曼专用机）",
+    "name_jp": "ジン（ミゲル・アイマン専用機）",
+    "name_en": "Miguel's Ginn",
+    "name_th": "จินน์ (ของมิเกล ไอแมน)"
+  },
+  {
+    "name_tw": "堅實的支援",
+    "name_hk": "堅實的支援",
+    "name_cn": "坚实的支援",
+    "name_jp": "堅実な支援",
+    "name_en": "Steady Support",
+    "name_th": "การสนับสนุนที่มั่นคง"
+  },
+  {
+    "name_tw": "堅德拉",
+    "name_hk": "傑德拿",
+    "name_cn": "坚德拉",
+    "name_jp": "ゼイドラ",
+    "name_en": "Zeydra",
+    "name_th": "เซย์ดรา"
+  },
+  {
+    "name_tw": "宿命的戰鬥",
+    "name_hk": "宿命的戰鬥",
+    "name_cn": "宿命之战",
+    "name_jp": "宿命の戦い",
+    "name_en": "Destined Battle",
+    "name_th": "ศึกแห่งโชคชะตา"
+  },
+  {
+    "name_tw": "密斯特拉爾",
+    "name_hk": "密托拉",
+    "name_cn": "密斯特拉尔",
+    "name_jp": "ミストラル",
+    "name_en": "Mistral",
+    "name_th": "มิสทรัล"
+  },
+  {
+    "name_tw": "專守防衛",
+    "name_hk": "專守防衛",
+    "name_cn": "专守防卫",
+    "name_jp": "専守防衛",
+    "name_en": "Exclusively Defense-Oriented Policy",
+    "name_th": "การป้องกันเน้นตั้งรับ"
+  },
+  {
+    "name_tw": "崔尼提",
+    "name_hk": "三位一體",
+    "name_cn": "特里尼迪",
+    "name_jp": "トリニティ",
+    "name_en": "Trinity",
+    "name_th": "ทรินิตี้"
+  },
+  {
+    "name_tw": "崔尼提艦",
+    "name_hk": "三位一體艦",
+    "name_cn": "特里尼迪舰",
+    "name_jp": "トリニティ艦",
+    "name_en": "Trinity Warship",
+    "name_th": "ยานรบทรินิตี้"
+  },
+  {
+    "name_tw": "帶來變革者",
+    "name_hk": "帶來變革者",
+    "name_cn": "带来变革者",
+    "name_jp": "変革をもたらすもの",
+    "name_en": "Reformationist",
+    "name_th": "ผู้นำมาซึ่งการเปลี่ยนแปลง"
+  },
+  {
+    "name_tw": "張五飛",
+    "name_hk": "張五飛",
+    "name_cn": "张五飞",
+    "name_jp": "張五飛",
+    "name_en": "Chang Wufei",
+    "name_th": "จางอู๋เฟย"
+  },
+  {
+    "name_tw": "強大的壓力",
+    "name_hk": "強大的壓力",
+    "name_cn": "强大的压力",
+    "name_jp": "強大な圧力",
+    "name_en": "Overwhelming Pressure",
+    "name_th": "แรงกดดันมหาศาล"
+  },
+  {
+    "name_tw": "強攻型衝擊高達",
+    "name_hk": "強攻型脈衝高達",
+    "name_cn": "威力型脉冲高达",
+    "name_jp": "フォースインパルスガンダム",
+    "name_en": "Force Impulse Gundam",
+    "name_th": "ฟอร์ซอิมพัลส์กันดั้ม"
+  },
+  {
+    "name_tw": "強敵來襲",
+    "name_hk": "強敵來襲",
+    "name_cn": "强敌来袭",
+    "name_jp": "強敵襲来",
+    "name_en": "Fierce Enemy Assault",
+    "name_th": "ศัตรูแกร่งบุกโจมตี"
+  },
+  {
+    "name_tw": "救世高達",
+    "name_hk": "救世高達",
+    "name_cn": "救世主高达",
+    "name_jp": "セイバーガンダム",
+    "name_en": "Saviour Gundam",
+    "name_th": "เซเวอร์กันดั้ม"
+  },
+  {
+    "name_tw": "敘述高達 A裝備（EX）",
+    "name_hk": "敘述高達 A裝備（EX）",
+    "name_cn": "NT高达A装备（EX）",
+    "name_jp": "ナラティブガンダムA装備（EX）",
+    "name_en": "Narrative Gundam A-Packs (EX)",
+    "name_th": "นาแรทีฟกันดั้ม อุปกรณ์แบบ A (EX)"
+  },
+  {
+    "name_tw": "斬擊型薩克幽靈",
+    "name_hk": "閃擊渣古幻影",
+    "name_cn": "斩击型扎古幻影",
+    "name_jp": "スラッシュザクファントム",
+    "name_en": "Slash Zaku Phantom",
+    "name_th": "สแลชซาคุแฟนธอม"
+  },
+  {
+    "name_tw": "旋風拳",
+    "name_hk": "旋風拳",
+    "name_cn": "旋风飞拳",
+    "name_jp": "サイクロンパンチ",
+    "name_en": "Cyclone Punch",
+    "name_th": "ไซโคลนพันช์"
+  },
+  {
+    "name_tw": "旋風高達",
+    "name_hk": "旋風高達",
+    "name_cn": "旋风高达",
+    "name_jp": "トルネードガンダム",
+    "name_en": "Tornado Gundam",
+    "name_th": "ทอร์นาโดกันดั้ม"
+  },
+  {
+    "name_tw": "梅比烏斯",
+    "name_hk": "米別斯",
+    "name_cn": "梅比乌斯",
+    "name_jp": "メビウス",
+    "name_en": "Moebius",
+    "name_th": "โมเบียส"
+  },
+  {
+    "name_tw": "梅比烏斯（維和部隊）",
+    "name_hk": "梅比烏斯（和平締造者隊）",
+    "name_cn": "梅比乌斯（和平创造者部队）",
+    "name_jp": "メビウス（ピースメーカー隊）",
+    "name_en": "Moebius (Peacemaker Team)",
+    "name_th": "เมบิอุส （หน่วยพีซเมกเกอร์)"
+  },
+  {
+    "name_tw": "梅比烏斯零式",
+    "name_hk": "米別斯零式",
+    "name_cn": "梅比乌斯零式",
+    "name_jp": "メビウスゼロ",
+    "name_en": "Moebius Zero",
+    "name_th": "โมเบียสซีโร่"
+  },
+  {
+    "name_tw": "梅亞・希瓦",
+    "name_hk": "梅亞・希瓦",
+    "name_cn": "梅亚・希瓦",
+    "name_jp": "メイア・シヴァ",
+    "name_en": "Meir Siva",
+    "name_th": "เมอา ชิวา"
+  },
+  {
+    "name_tw": "梅莉貝爾・卡吉特",
+    "name_hk": "梅莉貝爾・卡吉特",
+    "name_cn": "梅莉贝尔·卡吉特",
+    "name_jp": "メリーベル・ガジット",
+    "name_en": "Merrybell Gadget",
+    "name_th": "เมอรี่เบล แกดเจ็ต"
+  },
+  {
+    "name_tw": "梅塔斯",
+    "name_hk": "密達斯",
+    "name_cn": "梅塔斯",
+    "name_jp": "メタス",
+    "name_en": "Methuss",
+    "name_th": "เมธัส"
+  },
+  {
+    "name_tw": "梅薩F01型",
+    "name_hk": "梅薩F01型",
+    "name_cn": "梅萨F01型",
+    "name_jp": "メッサーF01型",
+    "name_en": "Messer Type-F01",
+    "name_th": "เมสเซอร์  ไทป์ F01"
+  },
+  {
+    "name_tw": "梅薩F02型",
+    "name_hk": "梅薩F02型",
+    "name_cn": "梅萨F02型",
+    "name_jp": "メッサーF02型",
+    "name_en": "Messer Type-F02",
+    "name_th": "เมสเซอร์ ไทป์ F02"
+  },
+  {
+    "name_tw": "梅薩F02型 佈雷",
+    "name_hk": "梅薩F02型 佈雷裝備",
+    "name_cn": "梅萨F02型布雷",
+    "name_jp": "メッサーF02型 マインレイヤー",
+    "name_en": "Messer Type-F02 Minelayer",
+    "name_th": "เมสเซอร์  ไทป์ F02 ไมน์เลเยอร์"
+  },
+  {
+    "name_tw": "梅薩F型裸裝 指揮官機",
+    "name_hk": "梅薩F型裸裝 指揮官機",
+    "name_cn": "梅萨F型Naked（指挥官机）",
+    "name_jp": "メッサーF型 ネイキッド 指揮官機",
+    "name_en": "Messer (Type-F Naked) (Commander Type)",
+    "name_th": "เมสเซอร์ ไทป์ F เน็คเคด เครื่อง ผบ."
+  },
+  {
+    "name_tw": "梅薩拉",
+    "name_hk": "密沙羅",
+    "name_cn": "梅萨拉",
+    "name_jp": "メッサーラ",
+    "name_en": "Messala",
+    "name_th": "เมสซาลา"
+  },
+  {
+    "name_tw": "梅薩拉（MA形態）",
+    "name_hk": "密沙拿（MA形態）",
+    "name_cn": "梅萨拉（MA形态）",
+    "name_jp": "メッサーラ（MA形態）",
+    "name_en": "Messala (MA Mode)",
+    "name_th": "เมสซาลา (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "深厚的愛情",
+    "name_hk": "深厚的愛情",
+    "name_cn": "深厚的爱情",
+    "name_jp": "深い愛情",
+    "name_en": "Deep Devotion",
+    "name_th": "ความรักลึกซึ้ง"
+  },
+  {
+    "name_tw": "深淵高達",
+    "name_hk": "深淵高達",
+    "name_cn": "深渊高达",
+    "name_jp": "アビスガンダム",
+    "name_en": "Abyss Gundam",
+    "name_th": "อบีสกันดั้ม"
+  },
+  {
+    "name_tw": "深淵高達（MA形態）",
+    "name_hk": "深淵高達（MA形態）",
+    "name_cn": "深渊高达（MA形态）",
+    "name_jp": "アビスガンダム（MA形態）",
+    "name_en": "Abyss Gundam (MA Mode)",
+    "name_th": "อบีสกันดั้ม (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "混沌高達",
+    "name_hk": "混沌高達",
+    "name_cn": "混沌高达",
+    "name_jp": "カオスガンダム",
+    "name_en": "Chaos Gundam",
+    "name_th": "เคออสกันดั้ม"
+  },
+  {
+    "name_tw": "混沌高達（MA形態）",
+    "name_hk": "混沌高達（MA形態）",
+    "name_cn": "混沌高达（MA形态）",
+    "name_jp": "カオスガンダム（MA形態）",
+    "name_en": "Chaos Gundam (MA Mode)",
+    "name_th": "เคออสกันดั้ม (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "猛將聯合",
+    "name_hk": "猛者的連攜",
+    "name_cn": "猛将联合",
+    "name_jp": "猛者の連携",
+    "name_en": "Fierce Unity",
+    "name_th": "ความร่วมมือของผู้กล้า"
+  },
+  {
+    "name_tw": "現場潛入員",
+    "name_hk": "現地潛入員",
+    "name_cn": "现场潜入员",
+    "name_jp": "現地潜入員",
+    "name_en": "Infiltrator Present",
+    "name_th": "เจ้าหน้าที่แทรกซึมในพื้นที่จริง"
+  },
+  {
+    "name_tw": "畢格・朗格",
+    "name_hk": "比格・朗格",
+    "name_cn": "比格・朗格",
+    "name_jp": "ビグ・ラング",
+    "name_en": "Big-Rang",
+    "name_th": "บิ๊กแรงก์"
+  },
+  {
+    "name_tw": "畢格・薩姆",
+    "name_hk": "魔霸",
+    "name_cn": "比格・萨姆",
+    "name_jp": "ビグ・ザム",
+    "name_en": "Big Zam",
+    "name_th": "บิ๊กแซม"
+  },
+  {
+    "name_tw": "畢格羅",
+    "name_hk": "宇宙魔蟹",
+    "name_cn": "比格罗",
+    "name_jp": "ビグロ",
+    "name_en": "Bigro",
+    "name_th": "บิโกร"
+  },
+  {
+    "name_tw": "畢賽德・佩因",
+    "name_hk": "畢賽德・佩因",
+    "name_cn": "毕赛德・佩因",
+    "name_jp": "ビサイド・ペイン",
+    "name_en": "Beside Pain",
+    "name_th": "บีไซด์ เพน"
+  },
+  {
+    "name_tw": "異端高達紅色機改（EX）",
+    "name_hk": "迷惘高達紅色機改（EX）",
+    "name_cn": "异端高达红色机改（EX）",
+    "name_jp": "ガンダムアストレイ レッドフレーム改（EX）",
+    "name_en": "Gundam Astray Red Frame Custom (EX)",
+    "name_th": "กันดั้มแอสเทรย์เรดเฟรมไค (EX)"
+  },
+  {
+    "name_tw": "笨拙地接近",
+    "name_hk": "拙劣的手法",
+    "name_cn": "笨拙地接近",
+    "name_jp": "不器用なアプローチ",
+    "name_en": "Awkward Approach",
+    "name_th": "การเข้าหาแบบไม่ชำนาญ"
+  },
+  {
+    "name_tw": "莎拉・薩比亞羅夫",
+    "name_hk": "莎拉・薩比洛夫",
+    "name_cn": "萨拉・扎比亚洛夫",
+    "name_jp": "サラ・ザビアロフ",
+    "name_en": "Sarah Zabiarov",
+    "name_th": "ซาร่าห์  ซาเบียรอฟ"
+  },
+  {
+    "name_tw": "部隊指令",
+    "name_hk": "部隊指令",
+    "name_cn": "部队指令",
+    "name_jp": "部隊指令",
+    "name_en": "Field Directive",
+    "name_th": "ผู้บัญชาการกองกำลัง"
+  },
+  {
+    "name_tw": "陶拉斯",
+    "name_hk": "特拉士",
+    "name_cn": "杜拉士",
+    "name_jp": "トーラス",
+    "name_en": "Taurus",
+    "name_th": "ทอรัส"
+  },
+  {
+    "name_tw": "陶拉斯（山克王國規格）",
+    "name_hk": "特拉士（山克王國規格）",
+    "name_cn": "杜拉士（桑古王国式样）",
+    "name_jp": "トーラス（サンクキングダム仕様）",
+    "name_en": "Taurus (Sanc Kingdom)",
+    "name_th": "ทอรัส (รุ่นแซงค์คิงดอม)"
+  },
+  {
+    "name_tw": "陶拉斯（諾茵機）",
+    "name_hk": "特拉士（奈茵機）",
+    "name_cn": "杜拉士（诺茵机）",
+    "name_jp": "トーラス（ノイン機）",
+    "name_en": "Noin's Taurus",
+    "name_th": "ทอรัส (หุ่นของนอยน์)"
+  },
+  {
+    "name_tw": "陸戰用傑鋼A型（獵人頭部隊規格）",
+    "name_hk": "陸戰用積根A型（人類狩獵者規格）",
+    "name_cn": "陆战型杰刚A型 猎人式样",
+    "name_jp": "陸戦用ジェガンＡ型 マン・ハンター仕様",
+    "name_en": "Jegan Ground Type-A (Man Hunter)",
+    "name_th": "เจกันภาคพื้นดิน ไทป์ A สำหรับแมนฮันเตอร์"
+  },
+  {
+    "name_tw": "雪兒・亞克斯迪卡",
+    "name_hk": "雪兒・亞克斯迪卡",
+    "name_cn": "雪儿・亚克斯迪卡",
+    "name_jp": "シャル・アクスティカ",
+    "name_en": "Chall Acustica",
+    "name_th": "ชาล อคุสติก้า"
+  },
+  {
+    "name_tw": "雪拉・瑪斯",
+    "name_hk": "馬茜・瑪斯",
+    "name_cn": "塞拉・玛斯",
+    "name_jp": "セイラ・マス",
+    "name_en": "Sayla Mass",
+    "name_th": "เซล่า แมส"
+  },
+  {
+    "name_tw": "雪拉專用輕加農",
+    "name_hk": "馬茜專用輕鐳射大砲",
+    "name_cn": "塞拉专用轻加农",
+    "name_jp": "セイラ専用軽キャノン",
+    "name_en": "Sayla's Light-Type Guncannon",
+    "name_th": "แคนนอนรุ่นเบาของเซล่า"
+  },
+  {
+    "name_tw": "麥吉利斯・法里德",
+    "name_hk": "麥基利斯・法里度",
+    "name_cn": "麦基利斯・法里德",
+    "name_jp": "マクギリス・ファリド",
+    "name_en": "McGillis Fareed",
+    "name_th": "แม็คกิลิส ฟารีด"
+  },
+  {
+    "name_tw": "傑・祖魯",
+    "name_hk": "傑・祖魯",
+    "name_cn": "杰・祖鲁",
+    "name_jp": "ゼー・ズール",
+    "name_en": "Zee Zulu",
+    "name_th": "ซี ซูลู"
+  },
+  {
+    "name_tw": "傑卡克",
+    "name_hk": "傑卡克",
+    "name_cn": "杰卡克",
+    "name_jp": "ゼーゴック",
+    "name_en": "Ze'Gok",
+    "name_th": "เซก็อก"
+  },
+  {
+    "name_tw": "傑尼斯改",
+    "name_hk": "積尼斯改",
+    "name_cn": "杰尼斯改",
+    "name_jp": "ジェニス改",
+    "name_en": "Jenice Custom",
+    "name_th": "เจนิซรุ่นปรับปรุง"
+  },
+  {
+    "name_tw": "傑克斯・馬吉斯",
+    "name_hk": "薩古斯・瑪基斯",
+    "name_cn": "杰克斯・马吉斯",
+    "name_jp": "ゼクス・マーキス",
+    "name_en": "Zechs Merquise",
+    "name_th": "เซคส์ เมอร์คิส"
+  },
+  {
+    "name_tw": "傑利特・梅薩",
+    "name_hk": "尊尼特・密沙",
+    "name_cn": "杰里德・梅萨",
+    "name_jp": "ジェリド・メサ",
+    "name_en": "Jerid Messa",
+    "name_th": "เจริด เมสซ่า"
+  },
+  {
+    "name_tw": "傑邦・葛尼",
+    "name_hk": "傑邦・葛尼",
+    "name_cn": "卡班・古尼",
+    "name_jp": "ギャバン・グーニー",
+    "name_en": "Gavane Goonny",
+    "name_th": "กาวาน กูนี่"
+  },
+  {
+    "name_tw": "傑邦專用伯爾加納",
+    "name_hk": "傑邦專用博加農",
+    "name_cn": "卡班・古尼专用博加农",
+    "name_jp": "ギャバン専用ボルジャーノン",
+    "name_en": "Gavane's Borjarnon",
+    "name_th": "บอร์จานอนของกาวาน"
+  },
+  {
+    "name_tw": "傑特・亞敘塔",
+    "name_hk": "傑特・亞敘塔",
+    "name_cn": "捷多·亚西塔",
+    "name_jp": "ジュドー・アーシタ",
+    "name_en": "Judau Ashta",
+    "name_th": "จูโด อาชิตะ"
+  },
+  {
+    "name_tw": "傑爾古格",
+    "name_hk": "格魯古古",
+    "name_cn": "格鲁古古",
+    "name_jp": "ゲルググ",
+    "name_en": "Gelgoog",
+    "name_th": "เกลกุ๊ก"
+  },
+  {
+    "name_tw": "傑爾古格 菅井座機（GQ）",
+    "name_hk": "格魯古古 菅井機（GQ）",
+    "name_cn": "格鲁古古 菅井机（GQ）",
+    "name_jp": "ゲルググ スガイ機（GQ）",
+    "name_en": "Sugai's Gelgoog (GQ)",
+    "name_th": "เกลกุ๊ก หุ่นของสุกะอิ （GQ）"
+  },
+  {
+    "name_tw": "傑爾古格（GQ）",
+    "name_hk": "格魯古古（GQ）",
+    "name_cn": "格鲁古古（GQ）",
+    "name_jp": "ゲルググ（GQ）",
+    "name_en": "Gelgoog (GQ)",
+    "name_th": "เกลกุ๊ก (GQ)"
+  },
+  {
+    "name_tw": "傑諾亞斯",
+    "name_hk": "榭魯艾斯",
+    "name_cn": "杰诺亚斯",
+    "name_jp": "ジェノアス",
+    "name_en": "Genoace",
+    "name_th": "เจโนอัซ"
+  },
+  {
+    "name_tw": "傑諾亞斯特裝型",
+    "name_hk": "榭魯艾斯特裝型",
+    "name_cn": "杰诺亚斯改装型",
+    "name_jp": "ジェノアスカスタム",
+    "name_en": "Genoace Custom",
+    "name_th": "เจโนอัซคัสตอม"
+  },
+  {
+    "name_tw": "傑鋼",
+    "name_hk": "積根",
+    "name_cn": "杰刚",
+    "name_jp": "ジェガン",
+    "name_en": "Jegan",
+    "name_th": "เจกัน"
+  },
+  {
+    "name_tw": "傑鋼（凱拉機）",
+    "name_hk": "積根（姬拉機）",
+    "name_cn": "杰刚（凯拉机）",
+    "name_jp": "ジェガン（ケーラ機）",
+    "name_en": "Kayra's Jegan",
+    "name_th": "เจกัน (หุ่นของเคย์ร่า)"
+  },
+  {
+    "name_tw": "凱利・雷茲那",
+    "name_hk": "凱利・雷茲那",
+    "name_cn": "凯利·雷兹纳",
+    "name_jp": "ケリィ・レズナー",
+    "name_en": "Kelley Layzner",
+    "name_th": "เคลลี่ เรยซ์เนอร์"
+  },
+  {
+    "name_tw": "凱拉・蘇",
+    "name_hk": "姬拉・遜",
+    "name_cn": "凯拉・苏",
+    "name_jp": "ケーラ・スゥ",
+    "name_en": "Kayra Su",
+    "name_th": "เคย์ร่า ซู"
+  },
+  {
+    "name_tw": "凱的決心",
+    "name_hk": "凱的決意",
+    "name_cn": "凯的决心",
+    "name_jp": "カイの決意",
+    "name_en": "Kai's Resolve",
+    "name_th": "การตัดสินใจอันแน่วแน่ของไค"
+  },
+  {
+    "name_tw": "創建突擊高達（全裝備型）（EX）",
+    "name_hk": "創戰突擊高達（全裝備型）（EX）",
+    "name_cn": "全装备型创制强袭高达（EX）",
+    "name_jp": "ビルドストライクガンダム（フルパッケージ）（EX）",
+    "name_en": "Build Strike Gundam (Full Package) (EX)",
+    "name_th": "บิลด์สไตรค์กันดั้ม (ฟูลแพ็กเกจ)(EX)"
+  },
+  {
+    "name_tw": "勝利與敗北的軌跡",
+    "name_hk": "勝利與敗北的軌跡",
+    "name_cn": "胜利与败北的轨迹",
+    "name_jp": "勝利と敗北の軌跡",
+    "name_en": "The Path to Victory or Defeat",
+    "name_th": "วิถีแห่งชัยชนะและความพ่ายแพ้"
+  },
+  {
+    "name_tw": "勞達・尼爾",
+    "name_hk": "勞達・尼路",
+    "name_cn": "劳达・尼尔",
+    "name_jp": "ラウダ・ニール",
+    "name_en": "Lauda Neill",
+    "name_th": "เลาด้า นีล"
+  },
+  {
+    "name_tw": "喀帝爾",
+    "name_hk": "加迪爾",
+    "name_cn": "加蒂尔",
+    "name_jp": "ガディール",
+    "name_en": "Gadeel",
+    "name_th": "กาดีล"
+  },
+  {
+    "name_tw": "復仇的決心",
+    "name_hk": "復仇的決心",
+    "name_cn": "复仇的决心",
+    "name_jp": "仇討ちの決意",
+    "name_en": "Heart Set on Revenge",
+    "name_th": "ความมุ่งมั่นในการแก้แค้น"
+  },
+  {
+    "name_tw": "惡魔審判者",
+    "name_hk": "惡魔審判者",
+    "name_cn": "恶魔审判者",
+    "name_jp": "ミカエリス",
+    "name_en": "Michaelis",
+    "name_th": "มิคาเอลิส"
+  },
+  {
+    "name_tw": "提耶利亞・厄德",
+    "name_hk": "迪尼亞・艾迪",
+    "name_cn": "提耶利亚・厄德",
+    "name_jp": "ティエリア・アーデ",
+    "name_en": "Tieria Erde",
+    "name_th": "ทีเอเรีย เออร์เด้"
+  },
+  {
+    "name_tw": "揮之不去的執念",
+    "name_hk": "揮之不去的執念",
+    "name_cn": "不灭的执念",
+    "name_jp": "消えぬ執念",
+    "name_en": "Undying Persistence",
+    "name_th": "ความยึดมั่นที่ไม่เลือนหาย"
+  },
+  {
+    "name_tw": "斑豹高達",
+    "name_hk": "班豹高達",
+    "name_cn": "班豹高达",
+    "name_jp": "ガンダムレオパルド",
+    "name_en": "Gundam Leopard",
+    "name_th": "กันดั้มเลโอพาร์ด"
+  },
+  {
+    "name_tw": "斑豹毀滅者高達",
+    "name_hk": "斑豹毀滅者高達",
+    "name_cn": "班豹毁灭者高达",
+    "name_jp": "ガンダムレオパルドデストロイ",
+    "name_en": "Gundam Leopard Destroy",
+    "name_th": "กันดั้มเลโอพาร์ดเดสทรอย"
+  },
+  {
+    "name_tw": "普洛斯佩拉・墨丘利",
+    "name_hk": "普洛斯佩拉・墨丘利",
+    "name_cn": "普洛斯佩拉・墨丘利",
+    "name_jp": "プロスペラ・マーキュリー",
+    "name_en": "Prospera Mercury",
+    "name_th": "พรอสเพรา เมอร์คิวรี่"
+  },
+  {
+    "name_tw": "普露十二號",
+    "name_hk": "波蕾十二",
+    "name_cn": "普露十二",
+    "name_jp": "プルトゥエルブ",
+    "name_en": "Ple-Twelve",
+    "name_th": "Ple-Twelve"
+  },
+  {
+    "name_tw": "智將的驕傲",
+    "name_hk": "智將的驕傲",
+    "name_cn": "智将的骄傲",
+    "name_jp": "知将のプライド",
+    "name_en": "Wise Leader's Pride",
+    "name_th": "ศักดิ์ศรีแม่ทัพผู้ชาญฉลาด"
+  },
+  {
+    "name_tw": "智慧女神號",
+    "name_hk": "智慧女神號",
+    "name_cn": "密涅瓦号",
+    "name_jp": "ミネルバ",
+    "name_en": "Minerva",
+    "name_th": "มิเนอร์วา"
+  },
+  {
+    "name_tw": "最後的任務",
+    "name_hk": "最後的任務",
+    "name_cn": "最后的任务",
+    "name_jp": "最後の任務",
+    "name_en": "Final Duty",
+    "name_th": "ภารกิจสุดท้าย"
+  },
+  {
+    "name_tw": "最後的勝利者",
+    "name_hk": "最後的勝利者",
+    "name_cn": "最后的胜利者",
+    "name_jp": "最後の勝利者",
+    "name_en": "The Final Victor",
+    "name_th": "ผู้ชนะคนสุดท้าย"
+  },
+  {
+    "name_tw": "殘命",
+    "name_hk": "殘命",
+    "name_cn": "维达尔",
+    "name_jp": "ヴィダール",
+    "name_en": "Vidar",
+    "name_th": "วีดาร์"
+  },
+  {
+    "name_tw": "渡河穿林",
+    "name_hk": "渡河穿林",
+    "name_cn": "渡河穿林",
+    "name_jp": "河を渡って木立を抜けて",
+    "name_en": "Over the River and Through the Woods",
+    "name_th": "ข้ามแม่น้ำและผ่านป่า"
+  },
+  {
+    "name_tw": "渴望和平的心",
+    "name_hk": "渴望和平的心",
+    "name_cn": "渴望和平之心",
+    "name_jp": "平和を望む心",
+    "name_en": "Hoping for Peace",
+    "name_th": "หัวใจใฝ่หาสันติภาพ"
+  },
+  {
+    "name_tw": "無限正義高達",
+    "name_hk": "無限正義高達",
+    "name_cn": "无限正义高达",
+    "name_jp": "インフィニットジャスティスガンダム",
+    "name_en": "Infinite Justice Gundam",
+    "name_th": "อินฟินิทจัสติสกันดั้ม"
+  },
+  {
+    "name_tw": "無差別的暴力",
+    "name_hk": "無差別的暴力",
+    "name_cn": "无差别的暴力",
+    "name_jp": "無差別な暴力",
+    "name_en": "Indiscriminate Violence",
+    "name_th": "ทำลายล้างแบบไม่เลือกหน้า"
+  },
+  {
+    "name_tw": "菊一文字",
+    "name_hk": "菊一文字",
+    "name_cn": "菊一文字",
+    "name_jp": "ガーベラ・ストレート",
+    "name_en": "Gerbera Straight",
+    "name_th": "กาเบร่า สเตรท"
+  },
+  {
+    "name_tw": "華沙哥高達",
+    "name_hk": "華沙哥高達",
+    "name_cn": "维萨戈高达",
+    "name_jp": "ガンダムヴァサーゴ",
+    "name_en": "Gundam Virsago",
+    "name_th": "กันดั้มเวอร์ซาโก"
+  },
+  {
+    "name_tw": "華沙哥高達&阿斯特龍高達",
+    "name_hk": "華沙哥高達＆阿斯特龍高達",
+    "name_cn": "维萨戈高达&阿斯塔隆高达",
+    "name_jp": "ガンダムヴァサーゴ&ガンダムアシュタロン",
+    "name_en": "Gundam Virsago & Gundam Ashtaron",
+    "name_th": "กันดั้มเวอร์ซาโก & กันดั้มแอชทารอน"
+  },
+  {
+    "name_tw": "菲利特・明日野",
+    "name_hk": "菲利特・明日野",
+    "name_cn": "菲利特・明日野",
+    "name_jp": "フリット・アスノ",
+    "name_en": "Flit Asuno",
+    "name_th": "ฟลิท อาซุโนะ"
+  },
+  {
+    "name_tw": "菲爾西的懇求",
+    "name_hk": "菲爾斯的懇求",
+    "name_cn": "菲尔西的恳求",
+    "name_jp": "フェルシーの懇願",
+    "name_en": "Felsi's Plea",
+    "name_th": "คำวิงวอนของเฟลซี่"
+  },
+  {
+    "name_tw": "貳・村雨",
+    "name_hk": "杜・村雨",
+    "name_cn": "杜・村雨",
+    "name_jp": "ドゥー・ムラサメ",
+    "name_en": "Deux Murasame",
+    "name_th": "เดอซ์ มุราซาเมะ"
+  },
+  {
+    "name_tw": "超級高達",
+    "name_hk": "超級高達",
+    "name_cn": "超级高达",
+    "name_jp": "スーパーガンダム",
+    "name_en": "Super Gundam",
+    "name_th": "ซูเปอร์กันดั้ม"
+  },
+  {
+    "name_tw": "隆德・吉納・薩哈克",
+    "name_hk": "隆德・吉納・薩哈克",
+    "name_cn": "隆德・吉纳・萨哈克",
+    "name_jp": "ロンド・ギナ・サハク",
+    "name_en": "Rondo Gina Sahaku",
+    "name_th": "รอนโด้ กิน่า ซาฮาคุ"
+  },
+  {
+    "name_tw": "雅芝・古魯明",
+    "name_hk": "亞芝・古魯明",
+    "name_cn": "阿吉・古鲁明",
+    "name_jp": "アジー・グルミン",
+    "name_en": "Azee Gurumin",
+    "name_th": "อาซี  กูรูมิน"
+  },
+  {
+    "name_tw": "雅金・杜威",
+    "name_hk": "亞金・杜域",
+    "name_cn": "雅金・杜维",
+    "name_jp": "ヤキン・ドゥーエ",
+    "name_en": "Jachin Due",
+    "name_th": "ยาคินดูเอ้"
+  },
+  {
+    "name_tw": "雅絲娜・愛爾瑪莉特",
+    "name_hk": "雅絲娜・愛爾瑪莉特",
+    "name_cn": "雅丝娜・爱尔玛莉特",
+    "name_jp": "アスナ・エルマリート",
+    "name_en": "Asuna Elmarit",
+    "name_th": "อาซูนะ เอลมาริต"
+  },
+  {
+    "name_tw": "黃昏的魔彈",
+    "name_hk": "黃昏的魔彈",
+    "name_cn": "黄昏的魔弹",
+    "name_jp": "黄昏の魔弾",
+    "name_en": "The Magic Bullet of Dusk",
+    "name_th": "กระสุนปีศาจสนธยา"
+  },
+  {
+    "name_tw": "傳說高達",
+    "name_hk": "傳說高達",
+    "name_cn": "传说高达",
+    "name_jp": "レジェンドガンダム",
+    "name_en": "Legend Gundam",
+    "name_th": "เลเจนด์กันดั้ม"
+  },
+  {
+    "name_tw": "傷害控制",
+    "name_hk": "傷害控制",
+    "name_cn": "伤害控制",
+    "name_jp": "ダメージコントロール",
+    "name_en": "Damage Control",
+    "name_th": "ดาเมจคอนโทรล"
+  },
+  {
+    "name_tw": "奧爾・尼達",
+    "name_hk": "亞路・列特",
+    "name_cn": "奥尔・尼达",
+    "name_jp": "アウル・ニーダ",
+    "name_en": "Auel Neider",
+    "name_th": "อาว นีเดอร์"
+  },
+  {
+    "name_tw": "奧德羅・亨利克",
+    "name_hk": "奧迪羅・漢寧古",
+    "name_cn": "奥德罗・亨里克",
+    "name_jp": "オデロ・ヘンリーク",
+    "name_en": "Odelo Henrik",
+    "name_th": "โอเดโล่ เฮนริค"
+  },
+  {
+    "name_tw": "意外事變",
+    "name_hk": "意外事變",
+    "name_cn": "意外事变",
+    "name_jp": "予期せぬ出来事",
+    "name_en": "Unforeseen Incident",
+    "name_th": "เหตุการณ์ไม่คาดคิด"
+  },
+  {
+    "name_tw": "愛哭鬼寶",
+    "name_hk": "愛哭鬼寶",
+    "name_cn": "爱哭鬼珀",
+    "name_jp": "泣き虫ポゥ",
+    "name_en": "Crybaby Poe",
+    "name_th": "โปว์จอมขี้แย"
+  },
+  {
+    "name_tw": "愛羅比・普露",
+    "name_hk": "愛羅比・普露",
+    "name_cn": "艾露比·普露",
+    "name_jp": "エルピー・プル",
+    "name_en": "Elpeo Ple",
+    "name_th": "Elpeo Ple"
+  },
+  {
+    "name_tw": "愛麗絲・克洛德",
+    "name_hk": "愛麗絲・克洛德",
+    "name_cn": "爱丽丝・克洛德",
+    "name_jp": "エリス・クロード",
+    "name_en": "Ellis Claude",
+    "name_th": "เอลิส คล็อด"
+  },
+  {
+    "name_tw": "新吉翁克",
+    "name_hk": "新自護號",
+    "name_cn": "新吉翁号",
+    "name_jp": "ネオ・ジオング",
+    "name_en": "Neo Zeong",
+    "name_th": "นีโอซีอองก์"
+  },
+  {
+    "name_tw": "新安州",
+    "name_hk": "新安州",
+    "name_cn": "新安州",
+    "name_jp": "シナンジュ",
+    "name_en": "Sinanju",
+    "name_th": "ซินันจู"
+  },
+  {
+    "name_tw": "新的脈動",
+    "name_hk": "新的鼓動",
+    "name_cn": "新的心跳",
+    "name_jp": "新たな鼓動",
+    "name_en": "A New Sign",
+    "name_th": "จังหวะใหม่"
+  },
+  {
+    "name_tw": "暗中活動者",
+    "name_hk": "暗中活動者",
+    "name_cn": "暗中活动者",
+    "name_jp": "暗躍するもの",
+    "name_en": "Covert Operative",
+    "name_th": "ผู้ปฏิบัติการลับ"
+  },
+  {
+    "name_tw": "暗黑掌",
+    "name_hk": "暗黑絕掌",
+    "name_cn": "黑暗绝掌",
+    "name_jp": "ダークネスフィンガー",
+    "name_en": "Darkness Finger",
+    "name_th": "ดาร์คเนสฟิงเกอร์"
+  },
+  {
+    "name_tw": "極限高達",
+    "name_hk": "極限高達",
+    "name_cn": "极限高达",
+    "name_jp": "エクストリームガンダム",
+    "name_en": "Extreme Gundam",
+    "name_th": "เอ็กซ์ตรีมกันดั้ม"
+  },
+  {
+    "name_tw": "毀滅高達",
+    "name_hk": "毀滅高達",
+    "name_cn": "毁灭高达",
+    "name_jp": "デストロイガンダム",
+    "name_en": "Destroy Gundam",
+    "name_th": "เดสทรอยกันดั้ม"
+  },
+  {
+    "name_tw": "毀滅高達（MA型態）",
+    "name_hk": "毀滅高達（MA型態）",
+    "name_cn": "毁灭高达（MA形态）",
+    "name_jp": "デストロイガンダム（MA形態）",
+    "name_en": "Destroy Gundam (MA Mode)",
+    "name_th": "เดสทรอยกันดั้ม (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "溫和的音色",
+    "name_hk": "柔和的音色",
+    "name_cn": "温和的音色",
+    "name_jp": "穏やかな音色",
+    "name_en": "Peaceful Timbre",
+    "name_th": "น้ำเสียงอันอ่อนโยน"
+  },
+  {
+    "name_tw": "溫柔的本性",
+    "name_hk": "溫柔的本性",
+    "name_cn": "温柔的心性",
+    "name_jp": "優しい心根",
+    "name_en": "Kindhearted",
+    "name_th": "ก้นบึ้งจิตใจที่อ่อนโยน"
+  },
+  {
+    "name_tw": "滅火之風",
+    "name_hk": "滅火之風",
+    "name_cn": "灭火之风",
+    "name_jp": "火消しの風",
+    "name_en": "A Wind Against Fires",
+    "name_th": "สายลมดับเพลิง"
+  },
+  {
+    "name_tw": "獅電改（流星號）",
+    "name_hk": "獅電改（流星號）",
+    "name_cn": "狮电改（流星号）",
+    "name_jp": "獅電改（流星号）",
+    "name_en": "Shiden Custom (Ryusei-Go)",
+    "name_th": "ชิเดนรุ่นปรับปรุง (ริวเซย์โก)"
+  },
+  {
+    "name_tw": "禁忌的兵器",
+    "name_hk": "禁忌的兵器",
+    "name_cn": "禁忌的兵器",
+    "name_jp": "禁じられた兵器",
+    "name_en": "Unsanctioned Ordnance",
+    "name_th": "อาวุธต้องห้าม"
+  },
+  {
+    "name_tw": "禁斷高達",
+    "name_hk": "禁斷高達",
+    "name_cn": "禁断高达",
+    "name_jp": "フォビドゥンガンダム",
+    "name_en": "Forbidden Gundam",
+    "name_th": "ฟอร์บิดเดนกันดั้ม"
+  },
+  {
+    "name_tw": "聖加百列學園",
+    "name_hk": "聖加百列學園",
+    "name_cn": "圣加布里埃尔学园",
+    "name_jp": "聖ガブリエル学園",
+    "name_en": "Saint Gabriel Institute",
+    "name_th": "โรงเรียนเซนต์กาเบรียล"
+  },
+  {
+    "name_tw": "腦波傳導哈囉（EX）",
+    "name_hk": "精神感應哈囉（EX）",
+    "name_cn": "精神感应哈罗 （EX）",
+    "name_jp": "サイコ・ハロ （EX）",
+    "name_en": "Psycho Haro (EX)",
+    "name_th": "ไซโค ฮาโล่ (EX)"
+  },
+  {
+    "name_tw": "腦波傳導型薩克",
+    "name_hk": "精神感應渣古",
+    "name_cn": "精神感应扎古",
+    "name_jp": "サイコ・ザク",
+    "name_en": "Psycho Zaku",
+    "name_th": "ไซโค ซาคุ"
+  },
+  {
+    "name_tw": "腦波傳導型薩克（EX）",
+    "name_hk": "精神感應渣古（EX）",
+    "name_cn": "精神感应扎古（EX）",
+    "name_jp": "サイコ・ザク（EX）",
+    "name_en": "Psycho Zaku (EX)",
+    "name_th": "ไซโค ซาคุ (EX)"
+  },
+  {
+    "name_tw": "萬年和平號",
+    "name_hk": "萬年和平號",
+    "name_cn": "万年和平号",
+    "name_jp": "ピースミリオン",
+    "name_en": "Peacemillion",
+    "name_th": "พีซมิลเลียน"
+  },
+  {
+    "name_tw": "葛克",
+    "name_hk": "戰蟹",
+    "name_cn": "战蟹",
+    "name_jp": "ゴッグ",
+    "name_en": "Gogg",
+    "name_th": "ก๊อก"
+  },
+  {
+    "name_tw": "葛拉漢・耶卡",
+    "name_hk": "古萊哈姆・依卡",
+    "name_cn": "格拉汉姆・艾卡",
+    "name_jp": "グラハム・エーカー",
+    "name_en": "Graham Aker",
+    "name_th": "เกรแฮม เอเคอร์"
+  },
+  {
+    "name_tw": "葛拉漢專用聯合旗幟式特裝型",
+    "name_hk": "古萊哈姆專用聯邦旗幟特裝型",
+    "name_cn": "格拉汉姆专用联合战旗式改装型",
+    "name_jp": "グラハム専用ユニオンフラッグカスタム",
+    "name_en": "Graham's Union Flag Custom",
+    "name_th": "ยูเนี่ยนแฟล็กคัสตอมสำหรับเกรแฮม"
+  },
+  {
+    "name_tw": "葛拉漢專用聯合旗幟式特裝型Ⅱ（GN旗幟式）",
+    "name_hk": "古萊哈姆專用聯邦旗幟特裝型Ⅱ（GN旗幟）",
+    "name_cn": "格拉汉姆专用联合战旗式改装型Ⅱ（GN战旗式）",
+    "name_jp": "グラハム専用ユニオンフラッグカスタムⅡ（GNフラッグ）",
+    "name_en": "Graham's Union Flag Custom Ⅱ (GN Flag)",
+    "name_th": "ยูเนี่ยนแฟล็กคัสตอม II ของเกรแฮม (GN แฟล็ก)"
+  },
+  {
+    "name_tw": "葛蒂・露號",
+    "name_hk": "葛蒂・露",
+    "name_cn": "葛蒂・露",
+    "name_jp": "ガーティ・ルー",
+    "name_en": "Girty Lue",
+    "name_th": "เกอร์ตี้ ลู"
+  },
+  {
+    "name_tw": "葵絲・帕拉亞",
+    "name_hk": "姬絲・帕拉雅",
+    "name_cn": "葵丝・帕拉雅",
+    "name_jp": "クェス・パラヤ",
+    "name_en": "Quess Paraya",
+    "name_th": "เควส พารายา"
+  },
+  {
+    "name_tw": "蒂法・安迪爾＆和平號",
+    "name_hk": "荻花・安迪爾＆自由號",
+    "name_cn": "蒂法・安迪尔＆自由号",
+    "name_jp": "ティファ・アディール＆フリーデン",
+    "name_en": "Tiffa Adill & Freeden",
+    "name_th": "ทีฟา อาดีล & ฟรีเดน"
+  },
+  {
+    "name_tw": "裘尼・韓斯",
+    "name_hk": "基尼・戒司",
+    "name_cn": "邱尼・盖斯",
+    "name_jp": "ギュネイ・ガス",
+    "name_en": "Gyunei Guss",
+    "name_th": "กิวเนย์ กัส"
+  },
+  {
+    "name_tw": "解鎖開發路徑圖",
+    "name_hk": "開發路線圖解放",
+    "name_cn": "解锁开发路径图",
+    "name_jp": "開発経路図の解放",
+    "name_en": "Unlocking the Development Diagram",
+    "name_th": "ปลดล็อกแผนผังพัฒนา"
+  },
+  {
+    "name_tw": "試作亞席瑪TR-3[基哈爾]",
+    "name_hk": "試作亞斯曼TR-3[基哈爾]",
+    "name_cn": "试作型亚希玛TR-3[基哈尔]",
+    "name_jp": "試作アッシマーTR-3［キハール］",
+    "name_en": "Prototype Asshimar TR-3 \"Kehaar\"",
+    "name_th": "อัชชิม่ารุ่นต้นแบบ TR3 ［คีฮาร］"
+  },
+  {
+    "name_tw": "資源衛星帛琉",
+    "name_hk": "資源衛星帛琉",
+    "name_cn": "资源卫星帛琉",
+    "name_jp": "資源衛星パラオ",
+    "name_en": "Mining Asteroid Palau",
+    "name_th": "ดาวเทียมทรัพยากร ปาเลา"
+  },
+  {
+    "name_tw": "賈布羅",
+    "name_hk": "賈布羅",
+    "name_cn": "贾布罗",
+    "name_jp": "ジャブロー",
+    "name_en": "Jaburo",
+    "name_th": "จาบูโร"
+  },
+  {
+    "name_tw": "賈米爾・尼特",
+    "name_hk": "舒文・尼特",
+    "name_cn": "贾米尔・尼特",
+    "name_jp": "ジャミル・ニート",
+    "name_en": "Jamil Neate",
+    "name_th": "จามิล นีท"
+  },
+  {
+    "name_tw": "賈貝理",
+    "name_hk": "札比連",
+    "name_cn": "杰维林",
+    "name_jp": "ジャベリン",
+    "name_en": "Javelin",
+    "name_th": "จาเวลิน"
+  },
+  {
+    "name_tw": "跨越苦難",
+    "name_hk": "跨越苦難",
+    "name_cn": "跨越苦难",
+    "name_jp": "苦難を越えて",
+    "name_en": "Overcoming Hardships",
+    "name_th": "ก้าวข้ามความยากลำบาก"
+  },
+  {
+    "name_tw": "達尼斯",
+    "name_hk": "達尼斯",
+    "name_cn": "达乌尼斯",
+    "name_jp": "ダウネス",
+    "name_en": "Downes",
+    "name_th": "ดาวเนส"
+  },
+  {
+    "name_tw": "達里巴爾迪",
+    "name_hk": "達里魯巴路迪",
+    "name_cn": "达利尔巴尔德",
+    "name_jp": "ダリルバルデ",
+    "name_en": "Darilbalde",
+    "name_th": "ดาริลบาลเด"
+  },
+  {
+    "name_tw": "零件",
+    "name_hk": "零件",
+    "name_cn": "零件",
+    "name_jp": "パーツ",
+    "name_en": "Parts",
+    "name_th": "พาร์ต"
+  },
+  {
+    "name_tw": "雷・札・巴雷爾",
+    "name_hk": "尼爾・乍・巴里路",
+    "name_cn": "雷・扎・巴雷尔",
+    "name_jp": "レイ・ザ・バレル",
+    "name_en": "Rey Za Burrel",
+    "name_th": "เรย์ ซา บาเรล"
+  },
+  {
+    "name_tw": "雷恩・艾姆",
+    "name_hk": "雷恩・艾姆",
+    "name_cn": "雷恩・艾姆",
+    "name_jp": "レーン・エイム",
+    "name_en": "Lane Aim",
+    "name_th": "เลน เอม"
+  },
+  {
+    "name_tw": "雷烏路拉",
+    "name_hk": "留露拉號",
+    "name_cn": "略儒拉号",
+    "name_jp": "レウルーラ",
+    "name_en": "Rewloola",
+    "name_th": "เรวลูลา"
+  },
+  {
+    "name_tw": "馳騁戰場的思念",
+    "name_hk": "馳騁戰場的想念",
+    "name_cn": "驰骋战场的念想",
+    "name_jp": "戦場を駆ける想い",
+    "name_en": "Battlefield Emotions",
+    "name_th": "ความรู้สึกที่โลดแล่นในสนามรบ"
+  },
+  {
+    "name_tw": "嘉美尤・維達",
+    "name_hk": "嘉美尤・維達",
+    "name_cn": "卡缪・维丹",
+    "name_jp": "カミーユ・ビダン",
+    "name_en": "Kamille Bidan",
+    "name_th": "คามิว บีดัน"
+  },
+  {
+    "name_tw": "嘉羅德・蘭＆蒂法・安迪爾",
+    "name_hk": "卡洛・萊＆荻花・安迪爾",
+    "name_cn": "加罗德・兰＆蒂法・安迪尔",
+    "name_jp": "ガロード・ラン＆ティファ・アディール",
+    "name_en": "Garrod Ran & Tiffa Adill",
+    "name_th": "การ์รอด รัน & ทีฟา อาดีล"
+  },
+  {
+    "name_tw": "夥伴情誼",
+    "name_hk": "夥伴意識",
+    "name_cn": "伙伴意识",
+    "name_jp": "仲間意識",
+    "name_en": "Comrades Come First",
+    "name_th": "สำนึกรู้แห่งมิตรภาพ"
+  },
+  {
+    "name_tw": "對家人的思念",
+    "name_hk": "對家人的思念",
+    "name_cn": "对家人的思念",
+    "name_jp": "家族への想い",
+    "name_en": "Familial Devotion",
+    "name_th": "ความคิดถึงครอบครัว"
+  },
+  {
+    "name_tw": "對露的競爭心",
+    "name_hk": "對露的競爭心",
+    "name_cn": "对露的竞争心",
+    "name_jp": "ルーへの対抗心",
+    "name_en": "Rivalry with Roux",
+    "name_th": "ใจมุ่งมั่นเอาชนะลู"
+  },
+  {
+    "name_tw": "歌姬號",
+    "name_hk": "迪娃女神號",
+    "name_cn": "歌姬号",
+    "name_jp": "ディーヴァ",
+    "name_en": "Diva",
+    "name_th": "ดีวา"
+  },
+  {
+    "name_tw": "滿身瘡痍",
+    "name_hk": "滿身創痍",
+    "name_cn": "满身疮痍",
+    "name_jp": "満身創痍",
+    "name_en": "Thoroughly Damaged",
+    "name_th": "บาดแผลทั่วร่าง"
+  },
+  {
+    "name_tw": "漁火",
+    "name_hk": "漁火",
+    "name_cn": "渔火",
+    "name_jp": "イサリビ",
+    "name_en": "Isaribi",
+    "name_th": "อิซาริบิ"
+  },
+  {
+    "name_tw": "漏影",
+    "name_hk": "漏影",
+    "name_cn": "漏影",
+    "name_jp": "漏影",
+    "name_en": "Rouei",
+    "name_th": "โรเอย์"
+  },
+  {
+    "name_tw": "漢摩拉比",
+    "name_hk": "赫巴比",
+    "name_cn": "汉布拉比",
+    "name_jp": "ハンブラビ",
+    "name_en": "Hambrabi",
+    "name_th": "ฮัมบราบี"
+  },
+  {
+    "name_tw": "漢摩拉比（GQ）",
+    "name_hk": "赫巴比（GQ）",
+    "name_cn": "汉布拉比（GQ）",
+    "name_jp": "ハンブラビ（GQ）",
+    "name_en": "Hambrabi (GQ)",
+    "name_th": "ฮัมบราบี (GQ)"
+  },
+  {
+    "name_tw": "瑪希羅",
+    "name_hk": "瑪希羅",
+    "name_cn": "马希罗",
+    "name_jp": "マヒロー",
+    "name_en": "Mahiroo",
+    "name_th": "มาฮิโร"
+  },
+  {
+    "name_tw": "瑪希羅（史特洛機）",
+    "name_hk": "瑪希羅（史特洛機）",
+    "name_cn": "马希罗（斯泰罗机）",
+    "name_jp": "マヒロー（ステロ機）",
+    "name_en": "Stero's Mahiroo",
+    "name_th": "มาฮิโร (หุ่นของสเตโร)"
+  },
+  {
+    "name_tw": "瑪貝特・芬格哈特",
+    "name_hk": "瑪比得・芬格哈特",
+    "name_cn": "玛贝特・菲因格哈特",
+    "name_jp": "マーベット・フィンガーハット",
+    "name_en": "Marbet Fingerhat",
+    "name_th": "มาร์เบ็ต ฟิงเกอร์แฮต"
+  },
+  {
+    "name_tw": "瑪莉妲・庫魯斯",
+    "name_hk": "瑪莉妲・庫魯斯",
+    "name_cn": "玛丽达・库尔斯",
+    "name_jp": "マリーダ・クルス",
+    "name_en": "Marida Cruz",
+    "name_th": "มาริด้า ครูซ"
+  },
+  {
+    "name_tw": "瑪莉娜・伊士麥＆托勒密號2",
+    "name_hk": "瑪莉娜・伊斯梅爾＆托勒密號2",
+    "name_cn": "玛丽娜・伊士麦＆托勒密号2型",
+    "name_jp": "マリナ・イスマイール＆プトレマイオス2",
+    "name_en": "Marina Ismail & Ptolemaios 2",
+    "name_th": "มารีน่า อิสมาอิล & ปโตเลไมออส 2"
+  },
+  {
+    "name_tw": "瑪雅的信念",
+    "name_hk": "瑪雅的信念",
+    "name_cn": "玛瓦的信念",
+    "name_jp": "マウアーの信念",
+    "name_en": "Mouar’s Determination",
+    "name_th": "ความเชื่อมั่นของเมอเรอร์"
+  },
+  {
+    "name_tw": "監視者",
+    "name_hk": "監視者",
+    "name_cn": "监视者",
+    "name_jp": "目付け役",
+    "name_en": "Inspector",
+    "name_th": "ผู้เฝ้าจับตามอง"
+  },
+  {
+    "name_tw": "端白星高達",
+    "name_hk": "端白星高達",
+    "name_cn": "高达・端白星",
+    "name_jp": "ガンダム・端白星",
+    "name_en": "Gundam Hajiroboshi",
+    "name_th": "กันดั้มฮาจิโรโบชิ"
+  },
+  {
+    "name_tw": "端白星高達（第2形態）",
+    "name_hk": "端白星高達（第2形態）",
+    "name_cn": "高达・端白星（第2形态）",
+    "name_jp": "ガンダム・端白星（第2形態）",
+    "name_en": "Gundam Hajiroboshi (2nd Form)",
+    "name_th": "กันดั้มฮาจิโรโบชิ (ฟอร์มที่ 2)"
+  },
+  {
+    "name_tw": "精神支柱",
+    "name_hk": "精神支柱",
+    "name_cn": "精神支柱",
+    "name_jp": "精神的支柱",
+    "name_en": "Spiritual Support",
+    "name_th": "เสาหลักทางจิตใจ"
+  },
+  {
+    "name_tw": "維薩里號",
+    "name_hk": "維薩里號",
+    "name_cn": "维萨里号",
+    "name_jp": "ヴェサリウス",
+    "name_en": "Vesalius",
+    "name_th": "เวซาเลียส"
+  },
+  {
+    "name_tw": "蒼白騎士（陸戰重裝規格）",
+    "name_hk": "蒼白騎士（陸戰重裝規格）",
+    "name_cn": "苍白骑士（陆战重装式样）",
+    "name_jp": "ペイルライダー（陸戦重装仕様）",
+    "name_en": "Pale Rider (Ground Heavy Equipment Type)",
+    "name_th": "เพลไรเดอร์ (รุ่นติดอาวุธหนักสู้รบภาคพื้นดิน)"
+  },
+  {
+    "name_tw": "蒼藍命運1號機（EX）",
+    "name_hk": "蒼藍命運1號機（EX）",
+    "name_cn": "蓝色命运1号机（EX）",
+    "name_jp": "ブルーディスティニー1号機（EX）",
+    "name_en": "Blue Destiny Unit-1 (EX)",
+    "name_th": "บลูเดสตินี่ หมายเลข 1 (EX)"
+  },
+  {
+    "name_tw": "蓋布蘭",
+    "name_hk": "基布蘭",
+    "name_cn": "加普兰",
+    "name_jp": "ギャプラン",
+    "name_en": "Gaplant",
+    "name_th": "แกปแลน"
+  },
+  {
+    "name_tw": "蓋布蘭TR-5[弗萊爾]1號機",
+    "name_hk": "卡博羅TR5[弗萊爾]1號機",
+    "name_cn": "加普兰TR-5[弗莱尔]1号机",
+    "name_jp": "ギャプランTR-5［フライルー］1号機",
+    "name_en": "Gaplant TR-5 \"Hrairoo\" Unit 1",
+    "name_th": "แกปแลน TR-5 [ไฮรรู] หมายเลข 1"
+  },
+  {
+    "name_tw": "蓋里歐・鮑德溫",
+    "name_hk": "蓋里奧・巴特韋恩",
+    "name_cn": "加里奥・巴度温",
+    "name_jp": "ガエリオ・ボードウィン",
+    "name_en": "Gaelio Bauduin",
+    "name_th": "กาเอลิโอ บอร์ดวิน"
+  },
+  {
+    "name_tw": "蓋茲（指揮官用）",
+    "name_hk": "基捷（指揮官用）",
+    "name_cn": "盖兹（指挥官用）",
+    "name_jp": "ゲイツ（指揮官用）",
+    "name_en": "GuAIZ (Commander Type)",
+    "name_th": "เกซ (สำหรับ ผบ.)"
+  },
+  {
+    "name_tw": "銀色斯摩",
+    "name_hk": "銀色斯摩",
+    "name_cn": "银色苏摩",
+    "name_jp": "シルバースモー",
+    "name_en": "SUMO Silver Type",
+    "name_th": "ซิลเวอร์ซูโม่"
+  },
+  {
+    "name_tw": "銀彈",
+    "name_hk": "銀彈",
+    "name_cn": "银弹",
+    "name_jp": "シルヴァ・バレト",
+    "name_en": "Silver Bullet",
+    "name_th": "ซิลเวอร์บูลเล็ต"
+  },
+  {
+    "name_tw": "骰子高達",
+    "name_hk": "骰子高達",
+    "name_cn": "骰子高达",
+    "name_jp": "サイコロガンダム",
+    "name_en": "Saikoro Gundam",
+    "name_th": "ไซโคโรกันดั้ม"
+  },
+  {
+    "name_tw": "鳳・村雨",
+    "name_hk": "科・姆拉沙美",
+    "name_cn": "村雨凤",
+    "name_jp": "フォウ・ムラサメ",
+    "name_en": "Four Murasame",
+    "name_th": "โฟร์ มุราซาเมะ"
+  },
+  {
+    "name_tw": "鳳凰高達（能力解放）（EX）",
+    "name_hk": "鳳凰高達（能力解放）（EX）",
+    "name_cn": "凤凰高达（能力解放）（EX）",
+    "name_jp": "フェニックスガンダム（能力解放）（EX）",
+    "name_en": "Phoenix Gundam (Power Unleashed) (EX)",
+    "name_th": "ฟีนิกซ์กันดั้ม (ปลดล็อกพลัง)(EX)"
+  },
+  {
+    "name_tw": "齊克羅加（MA形態）（GQ）",
+    "name_hk": "奇格羅加（MA形態）（GQ）",
+    "name_cn": "基克罗格（MA形态）（GQ）",
+    "name_jp": "キケロガ（MA形態）（GQ）",
+    "name_en": "Kikeroga (MA Mode) (GQ)",
+    "name_th": "คิเคโรกะ （MAฟอร์ม）（GQ）"
+  },
+  {
+    "name_tw": "齊克羅加（MS型態）（GQ)",
+    "name_hk": "齊克羅加（MS型態）（GQ)",
+    "name_cn": "基克罗格（MS形态）（GQ）",
+    "name_jp": "キケロガ（MS形態）（GQ）",
+    "name_en": "Kikeroga (MS Mode) (GQ)",
+    "name_th": "คิเคโรกะ (MSฟอร์ม)(GQ)"
+  },
+  {
+    "name_tw": "審判女神高達",
+    "name_hk": "審判女神高達",
+    "name_cn": "审判女神高达",
+    "name_jp": "ガンダムプルトーネ",
+    "name_en": "Gundam Plutone",
+    "name_th": "กันดั้มพลูโตเน่"
+  },
+  {
+    "name_tw": "廣告氣球",
+    "name_hk": "廣告氣球",
+    "name_cn": "广告气球",
+    "name_jp": "アドバルーン",
+    "name_en": "Ad Balloon",
+    "name_th": "แอดบอลลูน"
+  },
+  {
+    "name_tw": "廣域殲滅",
+    "name_hk": "廣域殲滅",
+    "name_cn": "广域歼灭",
+    "name_jp": "広域殲滅",
+    "name_en": "Widespread Annihilation",
+    "name_th": "กวาดล้างวงกว้าง"
+  },
+  {
+    "name_tw": "德天使高達",
+    "name_hk": "高達華塞亞",
+    "name_cn": "德天使高达",
+    "name_jp": "ガンダムヴァーチェ",
+    "name_en": "Gundam Virtue",
+    "name_th": "กันดั้มเวอร์ชิว"
+  },
+  {
+    "name_tw": "德天使高達（TRANS-AM）",
+    "name_hk": "高達華塞亞（TRANS-AM）",
+    "name_cn": "德天使高达（Trans-Am）",
+    "name_jp": "ガンダムヴァーチェ（トランザム）",
+    "name_en": "Gundam Virtue (Trans-Am)",
+    "name_th": "กันดั้มเวอร์ชิว (แทรนซั่ม)"
+  },
+  {
+    "name_tw": "德姆大刀型",
+    "name_hk": "大魔大刀型",
+    "name_cn": "大魔大刀型",
+    "name_jp": "ドム・グロウスバイル",
+    "name_en": "Dom Gross Beil",
+    "name_th": "ดอมกรอสไบล์"
+  },
+  {
+    "name_tw": "德姆無腿型",
+    "name_hk": "大魔無腿型",
+    "name_cn": "大魔无腿型",
+    "name_jp": "ドム・バインニヒツ",
+    "name_en": "Dom Bein Nichts",
+    "name_th": "ดอมไบน์นิคส์"
+  },
+  {
+    "name_tw": "德姆熱帶型",
+    "name_hk": "德姆熱帶型",
+    "name_cn": "大魔热带型",
+    "name_jp": "ドム・トローペン",
+    "name_en": "Dom Tropen",
+    "name_th": "ดอมโทรเพน"
+  },
+  {
+    "name_tw": "德姆騎兵",
+    "name_hk": "德姆騎兵",
+    "name_cn": "大魔骑兵",
+    "name_jp": "ドムトルーパー",
+    "name_en": "Dom Trooper",
+    "name_th": "ดอมทรูเปอร์"
+  },
+  {
+    "name_tw": "德席爾・加列特",
+    "name_hk": "迪斯路・加列圖",
+    "name_cn": "德西尔・加勒特",
+    "name_jp": "デシル・ガレット",
+    "name_en": "Desil Galette",
+    "name_th": "เดซิล กาเล็ต"
+  },
+  {
+    "name_tw": "德特雷斯",
+    "name_hk": "多托列斯",
+    "name_cn": "多托列斯",
+    "name_jp": "ドートレス",
+    "name_en": "Daughtress",
+    "name_th": "โดเทรส"
+  },
+  {
+    "name_tw": "德特雷斯・武裝型",
+    "name_hk": "多托列斯・武裝型",
+    "name_cn": "炮击型多托列斯",
+    "name_jp": "ドートレス・ウェポン",
+    "name_en": "Daughtress Weapon",
+    "name_th": "โดเทรสเวพอน"
+  },
+  {
+    "name_tw": "德特雷斯・指揮型",
+    "name_hk": "多托列斯・指揮型",
+    "name_cn": "多托列斯指挥官用型",
+    "name_jp": "ドートレス・コマンド",
+    "name_en": "Daughtress Command",
+    "name_th": "โดเทรสคอมมานด์"
+  },
+  {
+    "name_tw": "德特雷斯・飛行型",
+    "name_hk": "多托列斯・飛行型",
+    "name_cn": "飞行型多托列斯",
+    "name_jp": "ドートレス・フライヤー",
+    "name_en": "Daughtress Flyer",
+    "name_th": "โดเทรสฟลายเออร์"
+  },
+  {
+    "name_tw": "德特雷斯HMC智鼠德特雷斯",
+    "name_hk": "多托列斯HMC智鼠",
+    "name_cn": "指挥官用高机动型多托列斯“智袋鼠”",
+    "name_jp": "ドートレスHMCワイズワラビー",
+    "name_en": "Daughtress High Mobility Command Wise Wallaby",
+    "name_th": "โดเทรส HMC ไวส์วัลลาบี"
+  },
+  {
+    "name_tw": "德萊森（帶袖的規格）",
+    "name_hk": "達拉森（帶袖規格）",
+    "name_cn": "德莱森（带袖的式样）",
+    "name_jp": "ドライセン（袖付き仕様）",
+    "name_en": "Dreissen (Sleeves)",
+    "name_th": "ดรายเซิ่น (รุ่นกลุ่มปลอกแขนเสื้อ)"
+  },
+  {
+    "name_tw": "德爾塔普拉斯",
+    "name_hk": "Delta Plus",
+    "name_cn": "德尔塔PLUS",
+    "name_jp": "デルタプラス",
+    "name_en": "Delta Plus",
+    "name_th": "เดลต้าพลัส"
+  },
+  {
+    "name_tw": "德爾塔普拉斯（WAVE RIDER形態）",
+    "name_hk": "Delta Plus（WAVE RIDER形態）",
+    "name_cn": "德尔塔PLUS（冲浪者形态）",
+    "name_jp": "デルタプラス（ウェイブライダー形態）",
+    "name_en": "Delta Plus (Waverider Mode)",
+    "name_th": "เดลต้าพลัส (เวฟไรเดอร์ฟอร์ม)"
+  },
+  {
+    "name_tw": "德魯斯特",
+    "name_hk": "德魯斯特",
+    "name_cn": "德鲁斯特",
+    "name_jp": "デスルター",
+    "name_en": "Desultor",
+    "name_th": "เดซูลเตอร์"
+  },
+  {
+    "name_tw": "暴風高達",
+    "name_hk": "暴風高達",
+    "name_cn": "暴风高达",
+    "name_jp": "バスターガンダム",
+    "name_en": "Buster Gundam",
+    "name_th": "บัสเตอร์กันดั้ม"
+  },
+  {
+    "name_tw": "歐格",
+    "name_hk": "歐格",
+    "name_cn": "奥格",
+    "name_jp": "オッゴ",
+    "name_en": "Oggo",
+    "name_th": "อ็อกโก"
+  },
+  {
+    "name_tw": "歐格的號令",
+    "name_hk": "奧加的號令",
+    "name_cn": "奥尔加的号令",
+    "name_jp": "オルガの号令",
+    "name_en": "Orga's Order",
+    "name_th": "คำสั่งของออร์ก้า"
+  },
+  {
+    "name_tw": "歐爾巴・佛羅斯特",
+    "name_hk": "歐巴・福洛斯特",
+    "name_cn": "奥尔巴・弗罗斯特",
+    "name_jp": "オルバ・フロスト",
+    "name_en": "Olba Frost",
+    "name_th": "ออลบา ฟรอสท์"
+  },
+  {
+    "name_tw": "歐魯卡＆庫洛特＆夏尼",
+    "name_hk": "奧加＆古朗度＆沙里",
+    "name_cn": "奥尔加＆克罗特＆夏尼",
+    "name_jp": "オルガ＆クロト＆シャニ",
+    "name_en": "Orga, Crot, and Shani",
+    "name_th": "ออร์ก้า  & โครโต & ชานี่"
+  },
+  {
+    "name_tw": "潘娜洛普",
+    "name_hk": "潘尼洛普",
+    "name_cn": "佩涅罗佩",
+    "name_jp": "ペーネロペー",
+    "name_en": "Penelope",
+    "name_th": "เพเนโลเป้"
+  },
+  {
+    "name_tw": "潘娜洛普（中型形態）",
+    "name_hk": "潘尼洛普（中間形態）",
+    "name_cn": "佩涅罗佩（中间形态）",
+    "name_jp": "ペーネロペー（ミドル・フォーム）",
+    "name_en": "Penelope (Middle Form)",
+    "name_th": "เพเนโลเป้ (มิดเดิลฟอร์ม)"
+  },
+  {
+    "name_tw": "潘娜洛普（飛行形態）",
+    "name_hk": "潘娜洛普（飛行形態）",
+    "name_cn": "佩涅罗佩（飞翔形态）",
+    "name_jp": "ペーネロペー（フライト・フォーム）",
+    "name_en": "Penelope (Flight Form)",
+    "name_th": "เพเนโลเป้ (ไฟลท์ฟอร์ม)"
+  },
+  {
+    "name_tw": "瘟神高達",
+    "name_hk": "瘟神高達",
+    "name_cn": "灾厄高达",
+    "name_jp": "カラミティガンダム",
+    "name_en": "Calamity Gundam",
+    "name_th": "คาลามิตีกันดั้ม"
+  },
+  {
+    "name_tw": "瘟神高達＆獵殺高達",
+    "name_hk": "瘟神高達＆獵殺高達",
+    "name_cn": "灾厄高达&强夺高达",
+    "name_jp": "カラミティガンダム＆レイダーガンダム",
+    "name_en": "Calamity Gundam & Raider Gundam",
+    "name_th": "คาลามิตีกันดั้ม & เรดเดอร์กันดั้ม"
+  },
+  {
+    "name_tw": "衝擊高達",
+    "name_hk": "脈衝高達",
+    "name_cn": "脉冲高达",
+    "name_jp": "インパルスガンダム",
+    "name_en": "Impulse Gundam",
+    "name_th": "อิมพัลส์กันดั้ม"
+  },
+  {
+    "name_tw": "靠散彈可不行啊！",
+    "name_hk": "靠散彈可不行啊！",
+    "name_cn": "靠散弹是没用的！",
+    "name_jp": "散弾ではなぁ！",
+    "name_en": "Not with Scattershot!",
+    "name_th": "แค่ลูกปรายเอาฉันไม่ลงหรอก!"
+  },
+  {
+    "name_tw": "齒輪的倔強",
+    "name_hk": "齒輪的意志",
+    "name_cn": "齿轮的倔强",
+    "name_jp": "歯車の意地",
+    "name_en": "The Stubborn Cog",
+    "name_th": "เจตจำนงของฟันเฟือง"
+  },
+  {
+    "name_tw": "奮起吧國民！",
+    "name_hk": "站起來吧國民！",
+    "name_cn": "奋起吧！国民！",
+    "name_jp": "立てよ国民！",
+    "name_en": "Citizens, Take a Stand!",
+    "name_th": "จงลุกขึ้นมาชาวประชา!"
+  },
+  {
+    "name_tw": "戰技精進",
+    "name_hk": "戰技精進",
+    "name_cn": "战技精进",
+    "name_jp": "戦技の向上",
+    "name_en": "Improved Technique",
+    "name_th": "ยกระดับทักษะการรบ"
+  },
+  {
+    "name_tw": "戰狼",
+    "name_hk": "戰狼",
+    "name_cn": "斗狼",
+    "name_jp": "ヒルドルブ",
+    "name_en": "Hildolfr",
+    "name_th": "ฮิลดอล์ฟ"
+  },
+  {
+    "name_tw": "戰鬥神金格納",
+    "name_hk": "戰鬥神金格納",
+    "name_cn": "战斗神金卡拉姆",
+    "name_jp": "戦闘神ギンガナム",
+    "name_en": "God of War Ghingnham",
+    "name_th": "เทพนักรบ กิงกานัม"
+  },
+  {
+    "name_tw": "戰略級兵器",
+    "name_hk": "戰略級兵器",
+    "name_cn": "战略级兵器",
+    "name_jp": "戦略級兵器",
+    "name_en": "Strategic Arms",
+    "name_th": "อาวุธยุทธศาตร์"
+  },
+  {
+    "name_tw": "戰術訓練",
+    "name_hk": "戰術訓練",
+    "name_cn": "战术训练",
+    "name_jp": "戦術訓練",
+    "name_en": "Tactical Training",
+    "name_th": "ฝึกซ้อมยุทธวิธี"
+  },
+  {
+    "name_tw": "戰術預報員",
+    "name_hk": "戰術預報士",
+    "name_cn": "战术预报员",
+    "name_jp": "戦術予報士",
+    "name_en": "Tactical Visionary",
+    "name_th": "นักพยากรณ์ยุทธวิธี"
+  },
+  {
+    "name_tw": "戰團對決",
+    "name_hk": "軍團戰",
+    "name_cn": "军团战",
+    "name_jp": "クランバトル",
+    "name_en": "Clan Battle",
+    "name_th": "แคลนแบทเทิล"
+  },
+  {
+    "name_tw": "戰騎高達",
+    "name_hk": "戰騎高達",
+    "name_cn": "战骑高达",
+    "name_jp": "ガンダム・シュバルゼッテ",
+    "name_en": "Gundam Schwarzette",
+    "name_th": "กันดั้มชวาร์สเซ็ตเต้"
+  },
+  {
+    "name_tw": "戰艦巡航",
+    "name_hk": "戰艦巡航",
+    "name_cn": "战舰巡航",
+    "name_jp": "戦艦巡航",
+    "name_en": "Warship Cruise",
+    "name_th": "ส่งยานรบลาดตระเวน"
+  },
+  {
+    "name_tw": "曉（大鷲）",
+    "name_hk": "曉（大鷲裝備）",
+    "name_cn": "拂晓（大鹫）",
+    "name_jp": "アカツキ（オオワシ）",
+    "name_en": "Akatsuki (Oowashi)",
+    "name_th": "อาคัตสึกิ (โอวาชิ)"
+  },
+  {
+    "name_tw": "曉（不知火）",
+    "name_hk": "曉（不知火）",
+    "name_cn": "拂晓（不知火）",
+    "name_jp": "アカツキ（シラヌイ）",
+    "name_en": "Akatsuki (Shiranui)",
+    "name_th": "อาคัตสึกิ (ชิรานุอิ)"
+  },
+  {
+    "name_tw": "機師志願",
+    "name_hk": "成為機師的志願",
+    "name_cn": "成为机师的志愿",
+    "name_jp": "パイロットへの志願",
+    "name_en": "Aspiring Pilot",
+    "name_th": "การสมัครเป็นนักบิน"
+  },
+  {
+    "name_tw": "機動型突擊高達",
+    "name_hk": "機動型突擊高達",
+    "name_cn": "翔翼型强袭高达",
+    "name_jp": "エールストライクガンダム",
+    "name_en": "Aile Strike Gundam",
+    "name_th": "เอลสไตรค์กันดั้ม"
+  },
+  {
+    "name_tw": "機械人偶部隊",
+    "name_hk": "機械人偶部隊",
+    "name_cn": "机械人偶部队",
+    "name_jp": "機械人形部隊",
+    "name_en": "Machine Doll Squad",
+    "name_th": "หน่วยทหารตุ๊กตาจักรกล"
+  },
+  {
+    "name_tw": "機體奪取",
+    "name_hk": "機體奪取",
+    "name_cn": "机体夺取",
+    "name_jp": "機体奪取",
+    "name_en": "Airframe​ Seizure",
+    "name_th": "ยึดชิงโมบิลสูท"
+  },
+  {
+    "name_tw": "歷史的分歧點",
+    "name_hk": "歷史的分歧點",
+    "name_cn": "历史的分岔点",
+    "name_jp": "歴史の分岐点",
+    "name_en": "Turning Point of History",
+    "name_th": "จุดแยกของประวัติศาสตร์"
+  },
+  {
+    "name_tw": "激昂",
+    "name_hk": "激昂",
+    "name_cn": "激昂",
+    "name_jp": "激昂",
+    "name_en": "Indignation",
+    "name_th": "บันดาลโทสะ"
+  },
+  {
+    "name_tw": "燕式格・雷茲（艾因機）",
+    "name_hk": "舒華爾比・古尼捷（艾因機）",
+    "name_cn": "施瓦尔贝・格雷兹 （艾因机）",
+    "name_jp": "シュヴァルベ・グレイズ（アイン機）",
+    "name_en": "Ein's Schwalbe Graze",
+    "name_th": "ชวาลเบเกรซ (หุ่นของไอน์)"
+  },
+  {
+    "name_tw": "燕式格・雷茲（蓋里歐機）",
+    "name_hk": "舒華爾比・古尼捷（蓋里奧機）",
+    "name_cn": "施瓦尔贝・格雷兹 （加里奥机）",
+    "name_jp": "シュヴァルベ・グレイズ（ガエリオ機）",
+    "name_en": "Gaelio's Schwalbe Graze",
+    "name_th": "ชวาลเบเกรซ (หุ่นของกาเอลิโอ)"
+  },
+  {
+    "name_tw": "燕式格雷茲（麥吉利斯機）",
+    "name_hk": "舒華爾比・古尼捷（麥基利斯機）",
+    "name_cn": "施瓦尔贝・格雷兹 (麦基利斯机)",
+    "name_jp": "シュヴァルべ・グレイズ （マクギリス機）",
+    "name_en": "McGillis' Schwalbe Graze",
+    "name_th": "ชวาลเบเกรซ (หุ่นของแม็คกิลิส)"
+  },
+  {
+    "name_tw": "獨角獸高達（破壞模式）",
+    "name_hk": "獨角獸高達（破壞模式）",
+    "name_cn": "独角兽高达（毁灭模式）",
+    "name_jp": "ユニコーンガンダム（デストロイモード）",
+    "name_en": "Unicorn Gundam (Destroy Mode)",
+    "name_th": "ยูนิคอร์นกันดั้ม (เดสทรอยโหมด)"
+  },
+  {
+    "name_tw": "獨角獸高達（獨角獸模式）",
+    "name_hk": "獨角獸高達（獨角獸模式）",
+    "name_cn": "独角兽高达（独角兽模式）",
+    "name_jp": "ユニコーンガンダム（ユニコーンモード）",
+    "name_en": "Unicorn Gundam (Unicorn Mode)",
+    "name_th": "ยูนิคอร์นกันดั้ม (ยูนิคอร์นโหมด)"
+  },
+  {
+    "name_tw": "獨角獸高達（覺醒）",
+    "name_hk": "獨角獸高達（覺醒）",
+    "name_cn": "独角兽高达（觉醒）",
+    "name_jp": "ユニコーンガンダム（覚醒）",
+    "name_en": "Unicorn Gundam (Awakened)",
+    "name_th": "ยูนิคอร์นกันดั้ม (ปลุกพลัง)"
+  },
+  {
+    "name_tw": "獨角獸高達2號機 報喪女妖（破壞模式）",
+    "name_hk": "獨角獸高達2號機 報喪女妖（破壞模式）",
+    "name_cn": "独角兽高达2号机 报丧女妖（毁灭模式）",
+    "name_jp": "ユニコーンガンダム2号機 バンシィ（デストロイモード）",
+    "name_en": "Unicorn Gundam 02 Banshee (Destroy Mode)",
+    "name_th": "ยูนิคอร์นกันดั้มหมายเลข 2 แบนชี (เดสทรอยโหมด)"
+  },
+  {
+    "name_tw": "獨角獸高達2號機 報喪女妖（獨角獸模式）",
+    "name_hk": "獨角獸高達2號機 報喪女妖（獨角獸模式）",
+    "name_cn": "独角兽高达2号机 报丧女妖（独角兽模式）",
+    "name_jp": "ユニコーンガンダム2号機 バンシィ（ユニコーンモード）",
+    "name_en": "Unicorn Gundam 02 Banshee (Unicorn Mode)",
+    "name_th": "ยูนิคอร์นกันดั้มหมายเลข 2 แบนชี (ยูนิคอร์นโหมด)"
+  },
+  {
+    "name_tw": "獨角獸高達2號機 報喪女妖・命運女神型（破壞模式）",
+    "name_hk": "獨角獸高達2號機 報喪女妖・命運女神型（破壞模式）",
+    "name_cn": "独角兽高达2号机 报丧女妖・命运女神（毁灭模式）",
+    "name_jp": "ユニコーンガンダム2号機 バンシィ・ノルン（デストロイモード）",
+    "name_en": "Unicorn Gundam 02 Banshee Norn (Destroy Mode)",
+    "name_th": "ยูนิคอร์นกันดั้มหมายเลข 2 แบนชี นอร์น (เดสทรอยโหมด)"
+  },
+  {
+    "name_tw": "獨角獸高達2號機 報喪女妖・命運女神型（獨角獸模式）",
+    "name_hk": "獨角獸高達2號機 報喪女妖・命運女神型（獨角獸模式）",
+    "name_cn": "独角兽高达2号机 报丧女妖・命运女神（独角兽模式）",
+    "name_jp": "ユニコーンガンダム2号機 バンシィ・ノルン（ユニコーンモード）",
+    "name_en": "Unicorn Gundam 02 Banshee Norn (Unicorn Mode)",
+    "name_th": "ยูนิคอร์นกันดั้มหมายเลข 2 แบนชี นอร์น (ยูนิคอร์นโหมด)"
+  },
+  {
+    "name_tw": "獨眼巨人隊",
+    "name_hk": "獨眼巨人小隊",
+    "name_cn": "独眼巨人队",
+    "name_jp": "サイクロプス隊",
+    "name_en": "Cyclops Team",
+    "name_th": "หน่วยไซคลอปส์"
+  },
+  {
+    "name_tw": "獨斷出擊",
+    "name_hk": "擅自出擊",
+    "name_cn": "擅自出击",
+    "name_jp": "無断出撃",
+    "name_en": "Unheralded Attack",
+    "name_th": "ออกโจมตีโดยพลการ"
+  },
+  {
+    "name_tw": "穆托",
+    "name_hk": "穆托",
+    "name_cn": "穆托",
+    "name_jp": "ムットゥー",
+    "name_en": "Muttowooo",
+    "name_th": "มุทโทวู"
+  },
+  {
+    "name_tw": "興奮狀態",
+    "name_hk": "興奮狀態",
+    "name_cn": "兴奋状态",
+    "name_jp": "興奮状態",
+    "name_en": "On Edge",
+    "name_th": "สภาวะตื่นเต้น"
+  },
+  {
+    "name_tw": "螢火",
+    "name_hk": "螢火",
+    "name_cn": "萤火",
+    "name_jp": "ホタルビ",
+    "name_en": "Hotarubi",
+    "name_th": "โฮตารุบิ"
+  },
+  {
+    "name_tw": "選配零件",
+    "name_hk": "選擇性零件",
+    "name_cn": "选配零件",
+    "name_jp": "オプションパーツ",
+    "name_en": "Modification",
+    "name_th": "ออปชั่นพาร์ท"
+  },
+  {
+    "name_tw": "鋼加農",
+    "name_hk": "鐳射大砲",
+    "name_cn": "钢加农",
+    "name_jp": "ガンキャノン",
+    "name_en": "Guncannon",
+    "name_th": "กันแคนนอน"
+  },
+  {
+    "name_tw": "鋼加農（108）&鋼加農（109）",
+    "name_hk": "鐳射大砲（108）＆鐳射大砲（109）",
+    "name_cn": "钢加农（108）&钢加农（109）",
+    "name_jp": "ガンキャノン（108）&ガンキャノン（109）",
+    "name_en": "Guncannon (108) & Guncannon (109)",
+    "name_th": "กันแคนนอน (108) & กันแคนนอน (109)"
+  },
+  {
+    "name_tw": "鋼加農（GQ）",
+    "name_hk": "鐳射大砲（GQ）",
+    "name_cn": "钢加农（GQ）",
+    "name_jp": "ガンキャノン（GQ）",
+    "name_en": "Guncannon (GQ)",
+    "name_th": "กันแคนนอน (GQ)"
+  },
+  {
+    "name_tw": "鋼伊基",
+    "name_hk": "鋼伊哲",
+    "name_cn": "钢伊吉",
+    "name_jp": "ガンイージ",
+    "name_en": "Gun EZ",
+    "name_th": "กัน EZ"
+  },
+  {
+    "name_tw": "鋼沃爾瓦",
+    "name_hk": "鋼沃爾瓦",
+    "name_cn": "钢沃尔瓦",
+    "name_jp": "ガンヴォルヴァ",
+    "name_en": "Gundvölva",
+    "name_th": "กันด์วอลว่า"
+  },
+  {
+    "name_tw": "鋼坦克",
+    "name_hk": "太空坦克",
+    "name_cn": "钢坦克",
+    "name_jp": "ガンタンク",
+    "name_en": "Guntank",
+    "name_th": "กันแทงค์"
+  },
+  {
+    "name_tw": "鋼普拉斯達",
+    "name_hk": "鋼布拉斯塔",
+    "name_cn": "钢普拉斯达",
+    "name_jp": "ガンブラスター",
+    "name_en": "Gun Blaster",
+    "name_th": "กันบลาสเตอร์"
+  },
+  {
+    "name_tw": "鋼鐵般的忠誠",
+    "name_hk": "鋼鐵般的忠誠",
+    "name_cn": "钢铁般的忠诚",
+    "name_jp": "鋼の忠誠",
+    "name_en": "Steely Loyalty",
+    "name_th": "ความภักดีดุจเหล็กกล้า"
+  },
+  {
+    "name_tw": "靜寂・零",
+    "name_hk": "寂靜・零",
+    "name_cn": "静寂・零",
+    "name_jp": "クワイエット・ゼロ",
+    "name_en": "Quiet Zero",
+    "name_th": "ไควเอทซีโร่"
+  },
+  {
+    "name_tw": "優雅的舉止",
+    "name_hk": "優雅的舉止",
+    "name_cn": "优雅的举止",
+    "name_jp": "優雅な物腰",
+    "name_en": "Graceful Demeanor",
+    "name_th": "ท่วงท่าสง่างาม"
+  },
+  {
+    "name_tw": "嶺司",
+    "name_hk": "澪司",
+    "name_cn": "岭司",
+    "name_jp": "レイジ",
+    "name_en": "Reiji",
+    "name_th": "เรย์จิ"
+  },
+  {
+    "name_tw": "戴瑞・羅倫茲",
+    "name_hk": "達里爾・洛倫茲",
+    "name_cn": "达里尔・洛伦兹",
+    "name_jp": "ダリル・ローレンツ",
+    "name_en": "Daryl Lorenz",
+    "name_th": "ดาริล ลอว์เรนซ์"
+  },
+  {
+    "name_tw": "擬・阿卡馬",
+    "name_hk": "擬・阿卡馬",
+    "name_cn": "拟・阿卡马",
+    "name_jp": "ネェル・アーガマ",
+    "name_en": "Nahel Argama",
+    "name_th": "เนลอากามา"
+  },
+  {
+    "name_tw": "瞬發型薩克幽靈（雷専用機）",
+    "name_hk": "烈火渣古幻影（尼爾專用機）",
+    "name_cn": "瞬发型扎古幻影（雷专用机）",
+    "name_jp": "ブレイズザクファントム（レイ専用機）",
+    "name_en": "Rey's Blaze Zaku Phantom",
+    "name_th": "เบลซซาคุแฟนธอม (หุ่นของเรย์)"
+  },
+  {
+    "name_tw": "總統府",
+    "name_hk": "大總統府",
+    "name_cn": "总统府",
+    "name_jp": "大統領府",
+    "name_en": "Presidential Office",
+    "name_th": "ทำเนียบประธานาธิบดี"
+  },
+  {
+    "name_tw": "聯合旗幟式",
+    "name_hk": "聯邦旗幟",
+    "name_cn": "联合战旗式",
+    "name_jp": "ユニオンフラッグ",
+    "name_en": "Union Flag",
+    "name_th": "ยูเนี่ยนแฟล็ก"
+  },
+  {
+    "name_tw": "蕾柯亞的氣息",
+    "name_hk": "莉哥亞的氣息",
+    "name_cn": "蕾柯亚的气息",
+    "name_jp": "レコアの気配",
+    "name_en": "Reccoa's Shadow",
+    "name_th": "วี่แววของเร็คคอร์ด"
+  },
+  {
+    "name_tw": "薔薇怒吼",
+    "name_hk": "薔薇怒吼",
+    "name_cn": "玫瑰呼啸",
+    "name_jp": "ローゼススクリーマー",
+    "name_en": "Rose Screamer",
+    "name_th": "โรเซสสครีมเมอร์"
+  },
+  {
+    "name_tw": "賽達斯",
+    "name_hk": "賽達斯",
+    "name_cn": "杰达斯",
+    "name_jp": "ゼダス",
+    "name_en": "Zedas",
+    "name_th": "เซดัส"
+  },
+  {
+    "name_tw": "賽達斯M",
+    "name_hk": "戰達斯M",
+    "name_cn": "杰达斯M",
+    "name_jp": "ゼダスM",
+    "name_en": "Zedas M",
+    "name_th": "เซดัส M"
+  },
+  {
+    "name_tw": "賽達斯R",
+    "name_hk": "戰達斯R",
+    "name_cn": "杰达斯R",
+    "name_jp": "ゼダスR",
+    "name_en": "Zedas R",
+    "name_th": "เซดัส R"
+  },
+  {
+    "name_tw": "邁向命運",
+    "name_hk": "邁向命運",
+    "name_cn": "迈向命运",
+    "name_jp": "運命の先へ",
+    "name_en": "Towards Destiny",
+    "name_th": "สู่ปลายทางแห่งโชคชะตา"
+  },
+  {
+    "name_tw": "邂逅",
+    "name_hk": "邂逅",
+    "name_cn": "邂逅",
+    "name_jp": "邂逅",
+    "name_en": "Encounter",
+    "name_th": "การพบพานแห่งโชคชะตา"
+  },
+  {
+    "name_tw": "隱密作戰",
+    "name_hk": "隱密作戰",
+    "name_cn": "隐秘作战",
+    "name_jp": "隠密作戦",
+    "name_en": "Stealth Stratagem",
+    "name_th": "ปฏิบัติการลับ"
+  },
+  {
+    "name_tw": "擴散光束砲",
+    "name_hk": "擴散光束砲",
+    "name_cn": "扩散光束炮",
+    "name_jp": "拡散ビーム砲",
+    "name_en": "Diffuse Beam Cannon",
+    "name_th": "ปืนใหญ่บีมกระจาย"
+  },
+  {
+    "name_tw": "獵犬",
+    "name_hk": "獵犬",
+    "name_cn": "猎犬",
+    "name_jp": "バウンド・ドック",
+    "name_en": "Baund Doc",
+    "name_th": "บาวด์ด็อก"
+  },
+  {
+    "name_tw": "獵殺高達",
+    "name_hk": "獵殺高達",
+    "name_cn": "强夺高达",
+    "name_jp": "レイダーガンダム",
+    "name_en": "Raider Gundam",
+    "name_th": "เรดเดอร์กันดั้ม"
+  },
+  {
+    "name_tw": "獵殺高達（MA形態）",
+    "name_hk": "獵殺高達（MA形態）",
+    "name_cn": "强夺高达（MA形态）",
+    "name_jp": "レイダーガンダム（MA形態）",
+    "name_en": "Raider Gundam (MA Mode)",
+    "name_th": "เรดเดอร์กันดั้ม (MAฟอร์ม)"
+  },
+  {
+    "name_tw": "薩伍特",
+    "name_hk": "渣烏度",
+    "name_cn": "萨伍特",
+    "name_jp": "ザウート",
+    "name_en": "ZuOOT",
+    "name_th": "ซวูท"
+  },
+  {
+    "name_tw": "薩克 四蛇眼規格[雪怪]（GQ）",
+    "name_hk": "渣古 四蛇眼規格[雪怪]（GQ）",
+    "name_cn": "扎古 四蛇眼规格（雪怪）（GQ）",
+    "name_jp": "ザク フォースネークアイズ仕様［イエティ］（GQ）",
+    "name_en": "Zaku (Four Snake Eyes') [YETI] (GQ)",
+    "name_th": "ซาคุ รุ่นโฟร์สเนคอายส์ [เยติ](GQ)"
+  },
+  {
+    "name_tw": "薩克・海中型",
+    "name_hk": "渣古・海中型",
+    "name_cn": "水手扎古",
+    "name_jp": "ザク・マリナー",
+    "name_en": "Zaku Mariner",
+    "name_th": "ซาคุมาริเนอร์"
+  },
+  {
+    "name_tw": "薩克Ⅰ",
+    "name_hk": "渣古I",
+    "name_cn": "扎古Ⅰ",
+    "name_jp": "ザクⅠ",
+    "name_en": "Zaku Ⅰ",
+    "name_th": "ซาคุวัน"
+  },
+  {
+    "name_tw": "薩克Ⅰ狙擊型",
+    "name_hk": "渣古Ⅰ・狙擊型",
+    "name_cn": "狙击型扎古Ⅰ",
+    "name_jp": "ザクⅠ・スナイパータイプ",
+    "name_en": "Zaku I Sniper Type",
+    "name_th": "ซาคุวัน สไนเปอร์ไทป์"
+  },
+  {
+    "name_tw": "薩克Ⅱ",
+    "name_hk": "渣古Ⅱ",
+    "name_cn": "扎古Ⅱ",
+    "name_jp": "ザクⅡ",
+    "name_en": "Zaku Ⅱ",
+    "name_th": "ซาคุทู"
+  },
+  {
+    "name_tw": "薩克Ⅱ（夏亞・阿茲那布爾機）",
+    "name_hk": "渣古Ⅱ（馬沙・亞斯洛布機）",
+    "name_cn": "扎古Ⅱ（夏亚・阿兹纳布尔机）",
+    "name_jp": "ザクⅡ（シャア・アズナブル機）",
+    "name_en": "Char's Zaku Ⅱ",
+    "name_th": "ซาคุทู (ของชาร์ อัสนาเบิล)"
+  },
+  {
+    "name_tw": "薩克ⅡF2型",
+    "name_hk": "薩克ⅡF2型",
+    "name_cn": "扎古ⅡF2型",
+    "name_jp": "ザクⅡF2型",
+    "name_en": "Zaku Ⅱ F2",
+    "name_th": "ซาคุทู รุ่น F2"
+  },
+  {
+    "name_tw": "薩克ⅡF2型（地球聯邦軍配色）",
+    "name_hk": "薩克ⅡF2型（地球聯邦軍配色）",
+    "name_cn": "扎古ⅡF2型（地球联邦军专用色）",
+    "name_jp": "ザクⅡF2型（地球連邦軍カラー）",
+    "name_en": "Zaku Ⅱ F2 (EFSF)",
+    "name_th": "ซาคุทู รุ่น F2 (สีกองทัพสหพันธ์โลก)"
+  },
+  {
+    "name_tw": "薩克Ⅱ改",
+    "name_hk": "渣古Ⅱ改",
+    "name_cn": "扎古Ⅱ改",
+    "name_jp": "ザクⅡ改",
+    "name_en": "Zaku Ⅱ FZ",
+    "name_th": "ซาคุทูรุ่นปรับปรุง"
+  },
+  {
+    "name_tw": "薩克Ⅲ（袖章軍團規格）",
+    "name_hk": "渣古Ⅲ（帶袖規格）",
+    "name_cn": "扎古Ⅲ（带袖的式样）",
+    "name_jp": "ザクⅢ（袖付き仕様）",
+    "name_en": "Zaku Ⅲ (Sleeves)",
+    "name_th": "ซาคุทรี (รุ่นกลุ่มปลอกแขนเสื้อ)"
+  },
+  {
+    "name_tw": "薩克雷洛",
+    "name_hk": "渣古尼羅",
+    "name_cn": "扎古莱罗",
+    "name_jp": "ザクレロ",
+    "name_en": "Zakrello",
+    "name_th": "ซาเครลโล"
+  },
+  {
+    "name_tw": "薩克戰士",
+    "name_hk": "渣古戰士",
+    "name_cn": "扎古勇士",
+    "name_jp": "ザクウォーリア",
+    "name_en": "Zaku Warrior",
+    "name_th": "ซาคุวอริเออร์"
+  },
+  {
+    "name_tw": "轉生式荷姆薇潔",
+    "name_hk": "轉生式荷姆薇潔",
+    "name_cn": "转生式荷姆薇洁",
+    "name_jp": "ヘルムヴィーゲ・リンカー",
+    "name_en": "Helmwige Reincar",
+    "name_th": "เฮลมวิจ รินคาร์"
+  },
+  {
+    "name_tw": "雙劍型衝擊高達",
+    "name_hk": "雙劍型脈衝高達",
+    "name_cn": "巨剑型脉冲高达",
+    "name_jp": "ソードインパルスガンダム",
+    "name_en": "Sword Impulse Gundam",
+    "name_th": "ซอร์ดอิมพัลส์กันดั้ม"
+  },
+  {
+    "name_tw": "雙頭龍高達",
+    "name_hk": "雙頭龍高達",
+    "name_cn": "双头龙高达",
+    "name_jp": "アルトロンガンダム",
+    "name_en": "Altron Gundam",
+    "name_th": "อัลทรอนกันดั้ม"
+  },
+  {
+    "name_tw": "雙頭龍高達（EW版）",
+    "name_hk": "雙頭龍高達（EW版）",
+    "name_cn": "双头龙高达（EW版）",
+    "name_jp": "アルトロンガンダム（EW版）",
+    "name_en": "Altron Gundam (EW)",
+    "name_th": "อัลทรอนกันดั้ม (เวอร์ชัน EW)"
+  },
+  {
+    "name_tw": "雙髻鯊",
+    "name_hk": "鎚頭鯊號",
+    "name_cn": "战锤",
+    "name_jp": "ハンマーヘッド",
+    "name_en": "Hammerhead",
+    "name_th": "แฮมเมอร์เฮด"
+  },
+  {
+    "name_tw": "離戰場還有幾英里？",
+    "name_hk": "距離戰場還有幾英里？",
+    "name_cn": "离战场还有几英里？",
+    "name_jp": "戦場までは何マイル？",
+    "name_en": "How Many Miles to the Battlefield?",
+    "name_th": "อีกกี่ไมล์กว่าจะถึงสนามรบ"
+  },
+  {
+    "name_tw": "騎士式格雷茲（地上戰規格）",
+    "name_hk": "古尼捷烈達（地上戰規格）",
+    "name_cn": "格雷兹・骑士型 （地上战式样）",
+    "name_jp": "グレイズリッター（地上戦仕様）",
+    "name_en": "Graze Ritter (Ground Type)",
+    "name_th": "เกรซริตเตอร์ (รุ่นต่อสู้ภาคพื้นดิน)"
+  },
+  {
+    "name_tw": "騎士式格雷茲（凱爾妲機/地上戰規格）",
+    "name_hk": "古尼捷烈達（嘉達機/地上戰規格）",
+    "name_cn": "格雷兹・骑士型（卡尔塔机/地上战式样）",
+    "name_jp": "グレイズリッター（カルタ機／地上戦仕様）",
+    "name_en": "Carta's Graze Ritter (Ground Type)",
+    "name_th": "เกรซริตเตอร์ (หุ่นของคัลต้า / รุ่นต่อสู้ภาคพื้นดิน)"
+  },
+  {
+    "name_tw": "爆烈空王高達",
+    "name_hk": "爆烈空王高達",
+    "name_cn": "空中霸王爆裂者高达",
+    "name_jp": "ガンダムエアマスターバースト",
+    "name_en": "Gundam Airmaster Burst",
+    "name_th": "กันดั้มแอร์มาสเตอร์เบิร์สท์"
+  },
+  {
+    "name_tw": "爆破型衝擊高達",
+    "name_hk": "爆破型脈衝高達",
+    "name_cn": "轰击型脉冲高达",
+    "name_jp": "ブラストインパルスガンダム",
+    "name_en": "Blast Impulse Gundam",
+    "name_th": "บลาสท์อิมพัลส์กันดั้ม"
+  },
+  {
+    "name_tw": "羅妮・賈維",
+    "name_hk": "羅妮・賈維",
+    "name_cn": "罗妮・贾维",
+    "name_jp": "ロニ・ガーベイ",
+    "name_en": "Loni Garvey",
+    "name_th": "โลนิ การ์วี"
+  },
+  {
+    "name_tw": "羅莎米亞・巴達姆",
+    "name_hk": "麗莎米亞・巴達姆",
+    "name_cn": "罗莎米亚・巴达姆",
+    "name_jp": "ロザミア・バダム",
+    "name_en": "Rosamia Badam",
+    "name_th": "โรซาเมีย บาดัม"
+  },
+  {
+    "name_tw": "羅森・祖魯",
+    "name_hk": "羅森・祖魯",
+    "name_cn": "罗森・祖鲁",
+    "name_jp": "ローゼン・ズール",
+    "name_en": "Rozen Zulu",
+    "name_th": "โรเซน ซูลู"
+  },
+  {
+    "name_tw": "羅蘭・謝亞克",
+    "name_hk": "羅蘭・謝亞克",
+    "name_cn": "罗兰・谢亚克",
+    "name_jp": "ロラン・セアック",
+    "name_en": "Loran Cehack",
+    "name_th": "โลรัน เซอัค"
+  },
+  {
+    "name_tw": "鏡高達",
+    "name_hk": "鏡高達",
+    "name_cn": "明镜高达",
+    "name_jp": "ガンダムシュピーゲル",
+    "name_en": "Shadow Gundam",
+    "name_th": "กันดั้มชปีเกล"
+  },
+  {
+    "name_tw": "寶華教典・十絕陣",
+    "name_hk": "寶華教典・十絕陣",
+    "name_cn": "宝华教典・十绝阵",
+    "name_jp": "宝華教典・十絶陣",
+    "name_en": "Hoka Kyoten Juzetsujin",
+    "name_th": "โฮกะเคียวเทน จูเซ็ตสึจิน"
+  },
+  {
+    "name_tw": "艦砲射撃",
+    "name_hk": "艦砲射擊",
+    "name_cn": "舰炮射击",
+    "name_jp": "艦砲射撃",
+    "name_en": "Naval Bombardment",
+    "name_th": "ยิงปืนยานรบ"
+  },
+  {
+    "name_tw": "艦橋船員",
+    "name_hk": "艦橋船員",
+    "name_cn": "舰桥船员",
+    "name_jp": "ブリッジクルー",
+    "name_en": "Bridge Crew",
+    "name_th": "ลูกเรือสะพานเดินเรือ"
+  },
+  {
+    "name_tw": "蘇萊塔・墨丘利",
+    "name_hk": "蘇萊塔・墨丘利",
+    "name_cn": "斯莱塔・墨丘利",
+    "name_jp": "スレッタ・マーキュリー",
+    "name_en": "Suletta Mercury",
+    "name_th": "ซูเล็ตต้า เมอร์คิวรี่"
+  },
+  {
+    "name_tw": "覺悟的表露",
+    "name_hk": "覺悟的表露",
+    "name_cn": "觉悟的表露",
+    "name_jp": "覚悟の表れ",
+    "name_en": "A Show of Resolve",
+    "name_th": "แสดงความมุ่งมั่น"
+  },
+  {
+    "name_tw": "覺醒的力量",
+    "name_hk": "覺醒的力量",
+    "name_cn": "觉醒的力量",
+    "name_jp": "目覚める力",
+    "name_en": "Awakened Power",
+    "name_th": "พลังแห่งการตื่นรู้"
+  },
+  {
+    "name_tw": "蘭吉雷茲（茱麗葉機）",
+    "name_hk": "蘭吉雷茲（茱麗葉機）",
+    "name_cn": "雷金雷兹（朱莉塔机）",
+    "name_jp": "レギンレイズ（ジュリエッタ機）",
+    "name_en": "Julieta's Reginlaze",
+    "name_th": "เรกินเลซ (หุ่นของจูเลียตตา)"
+  },
+  {
+    "name_tw": "蘭吉雷茲茱麗亞",
+    "name_hk": "蘭吉雷茲茱麗亞",
+    "name_cn": "雷金雷兹朱莉娅",
+    "name_jp": "レギンレイズ・ジュリア",
+    "name_en": "Reginlaze Julia",
+    "name_th": "เรกินเลซจูเลีย"
+  },
+  {
+    "name_tw": "蘭德曼・羅迪",
+    "name_hk": "蘭度曼・羅迪",
+    "name_cn": "兰度曼・罗迪",
+    "name_jp": "ランドマン・ロディ",
+    "name_en": "Landman Rodi",
+    "name_th": "แลนด์แมน โรดี้"
+  },
+  {
+    "name_tw": "鐵人式桃子",
+    "name_hk": "鐵人桃子",
+    "name_cn": "铁人桃子",
+    "name_jp": "ティエレンタオツー",
+    "name_en": "Tieren Taozi",
+    "name_th": "เที่ยเหรินเถาจื่อ"
+  },
+  {
+    "name_tw": "鐵人式高機動型",
+    "name_hk": "鐵人高機動型",
+    "name_cn": "铁人高机动型",
+    "name_jp": "ティエレン高機動型",
+    "name_en": "Tieren High Mobility Type",
+    "name_th": "เที่ยเหรินไฮโมบิลิตี้ไทป์"
+  },
+  {
+    "name_tw": "鐵血戰術",
+    "name_hk": "冷徹的戰術",
+    "name_cn": "沉着锐敏的战术",
+    "name_jp": "冷徹な戦術",
+    "name_en": "Ruthless Tactics",
+    "name_th": "กลยุทธ์สุขุมเยือกเย็น"
+  },
+  {
+    "name_tw": "鐵拳火箭彈",
+    "name_hk": "鐵拳火箭彈",
+    "name_cn": "铁拳火箭弹",
+    "name_jp": "シュツルム・ファウスト",
+    "name_en": "Sturm Faust",
+    "name_th": "สเติร์ม ฟาวสต์"
+  },
+  {
+    "name_tw": "鐵拳制裁",
+    "name_hk": "鐵拳制裁",
+    "name_cn": "铁拳制裁",
+    "name_jp": "鉄拳制裁",
+    "name_en": "Iron-Fisted Discipline",
+    "name_th": "ลงโทษด้วยหมัดเหล็ก"
+  },
+  {
+    "name_tw": "鐵球",
+    "name_hk": "鐵球",
+    "name_cn": "铁球",
+    "name_jp": "ボール",
+    "name_en": "Ball",
+    "name_th": "บอล"
+  },
+  {
+    "name_tw": "鐵華團機動工兵",
+    "name_hk": "鐵華團機動工兵",
+    "name_cn": "铁华团机动工兵",
+    "name_jp": "鉄華団モビルワーカー",
+    "name_en": "Mobile Worker (Tekkadan)",
+    "name_th": "เท็กกะดันโมบิลเวิร์คเกอร์"
+  },
+  {
+    "name_tw": "鐵與血",
+    "name_hk": "鐵與血",
+    "name_cn": "铁与血",
+    "name_jp": "鉄と血と",
+    "name_en": "With Iron and Blood",
+    "name_th": "เหล็กและเลือด"
+  },
+  {
+    "name_tw": "鐵騎高達",
+    "name_hk": "鐵騎高達",
+    "name_cn": "铁骑高达",
+    "name_jp": "ガンダム・ファラクト",
+    "name_en": "Gundam Pharact",
+    "name_th": "กันดั้มฟาแรกต์"
+  },
+  {
+    "name_tw": "露・魯卡",
+    "name_hk": "露・魯卡",
+    "name_cn": "露·鲁卡",
+    "name_jp": "ルー・ルカ",
+    "name_en": "Roux Louka",
+    "name_th": "ลู ลูก้า"
+  },
+  {
+    "name_tw": "露娜・瑪那＆運載基地",
+    "name_hk": "露娜・瑪那＆運載基地",
+    "name_cn": "露娜・玛娜&运载基地",
+    "name_jp": "ルーナ・マナ＆キャリー・ベース",
+    "name_en": "Luna Mana & Carry Base",
+    "name_th": "ลูน่า มานา & แครี่ เบส"
+  },
+  {
+    "name_tw": "露娜瑪莉亞・霍克",
+    "name_hk": "露娜瑪利亞・賀古",
+    "name_cn": "露娜玛莉亚・霍克",
+    "name_jp": "ルナマリア・ホーク",
+    "name_en": "Lunamaria Hawke",
+    "name_th": "ลูน่ามาเรีย ฮอว์ค"
+  },
+  {
+    "name_tw": "魔女與新娘",
+    "name_hk": "魔女與新娘",
+    "name_cn": "魔女与新娘",
+    "name_jp": "魔女と花嫁",
+    "name_en": "The Witch and the Bride",
+    "name_th": "แม่มดกับเจ้าสาว"
+  },
+  {
+    "name_tw": "魔靈高達",
+    "name_hk": "魔靈高達",
+    "name_cn": "魔灵高达",
+    "name_jp": "ガンダム・ルブリス",
+    "name_en": "Gundam Lfrith",
+    "name_th": "กันดั้มลูฟริท"
+  },
+  {
+    "name_tw": "鰹魚級戰艦",
+    "name_hk": "鰹魚級戰艦",
+    "name_cn": "鲣鱼级战舰",
+    "name_jp": "スキップジャック級戦艦",
+    "name_en": "Skipjack-class Warship",
+    "name_th": "ยานรบชั้นสกิปแจ็ค"
+  }
+]
