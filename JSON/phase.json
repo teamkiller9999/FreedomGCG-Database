@@ -1,0 +1,162 @@
+[
+  {
+    "name_tw": "單位機體",
+    "name_hk": "單位機體",
+    "name_cn": "单位机体",
+    "name_jp": "ユニット",
+    "name_en": "Unit",
+    "name_th": "ยูนิต"
+  },
+  {
+    "name_tw": "駕駛員",
+    "name_hk": "駕駛員",
+    "name_cn": "驾驶员",
+    "name_jp": "パイロット",
+    "name_en": "Pilot",
+    "name_th": "นักบิน"
+  },
+  {
+    "name_tw": "指令卡",
+    "name_hk": "指令卡",
+    "name_cn": "指令卡",
+    "name_jp": "コマンド",
+    "name_en": "Command",
+    "name_th": "คำสั่ง"
+  },
+  {
+    "name_tw": "基地卡",
+    "name_hk": "基地卡",
+    "name_cn": "基地卡",
+    "name_jp": "ベース",
+    "name_en": "Base",
+    "name_th": "เบส"
+  },
+  {
+    "name_tw": "資源",
+    "name_hk": "資源",
+    "name_cn": "资源",
+    "name_jp": "リソース",
+    "name_en": "Resource",
+    "name_th": "ทรัพยากร"
+  },
+  {
+    "name_tw": "牌組",
+    "name_hk": "牌組",
+    "name_cn": "牌组",
+    "name_jp": "デッキ",
+    "name_en": "Deck",
+    "name_th": "เด็ค"
+  },
+  {
+    "name_tw": "盾牌基地",
+    "name_hk": "盾牌基地",
+    "name_cn": "盾牌基地",
+    "name_jp": "シールドベース",
+    "name_en": "Shield Base",
+    "name_th": "ฐานโล่"
+  },
+  {
+    "name_tw": "戰鬥區域",
+    "name_hk": "戰鬥區域",
+    "name_cn": "战斗区域",
+    "name_jp": "戦闘エリア",
+    "name_en": "Battle Area",
+    "name_th": "พื้นที่การต่อสู้"
+  },
+  {
+    "name_tw": "棄牌區",
+    "name_hk": "棄牌區",
+    "name_cn": "弃牌区",
+    "name_jp": "トラッシュ",
+    "name_en": "Trash",
+    "name_th": "กองทิ้ง"
+  },
+  {
+    "name_tw": "等級",
+    "name_hk": "等級",
+    "name_cn": "等级",
+    "name_jp": "レベル",
+    "name_en": "Level",
+    "name_th": "เลเวล"
+  },
+  {
+    "name_tw": "費用",
+    "name_hk": "費用",
+    "name_cn": "费用",
+    "name_jp": "コスト",
+    "name_en": "Cost",
+    "name_th": "คอสต์"
+  },
+  {
+    "name_tw": "攻擊力",
+    "name_hk": "攻擊力",
+    "name_cn": "攻击力",
+    "name_jp": "AP（攻撃力）",
+    "name_en": "AP (Attack Points)",
+    "name_th": "AP (พลังโจมตี)"
+  },
+  {
+    "name_tw": "生命值",
+    "name_hk": "生命值",
+    "name_cn": "生命值",
+    "name_jp": "HP（耐久力）",
+    "name_en": "HP (Health Points)",
+    "name_th": "HP (พลังชีวิต)"
+  },
+  {
+    "name_tw": "主要階段",
+    "name_hk": "主要階段",
+    "name_cn": "主要阶段",
+    "name_jp": "メインフェイズ",
+    "name_en": "Main Phase",
+    "name_th": "เฟสหลัก"
+  },
+  {
+    "name_tw": "結束階段",
+    "name_hk": "結束階段",
+    "name_cn": "结束阶段",
+    "name_jp": "終了フェイズ",
+    "name_en": "End Phase",
+    "name_th": "เฟสจบ"
+  },
+  {
+    "name_tw": "部署",
+    "name_hk": "部署",
+    "name_cn": "部署",
+    "name_jp": "展開",
+    "name_en": "Deploy",
+    "name_th": "ส่งลงสนาม"
+  },
+  {
+    "name_tw": "攻擊",
+    "name_hk": "攻擊",
+    "name_cn": "攻击",
+    "name_jp": "攻撃",
+    "name_en": "Attack",
+    "name_th": "โจมตี"
+  },
+  {
+    "name_tw": "配對",
+    "name_hk": "配對",
+    "name_cn": "配对",
+    "name_jp": "ペア",
+    "name_en": "Pair",
+    "name_th": "จับคู่"
+  },
+  {
+    "name_tw": "連結",
+    "name_hk": "連結",
+    "name_cn": "连结",
+    "name_jp": "リンク",
+    "name_en": "Link",
+    "name_th": "ลิงก์"
+  },
+  {
+    "name_tw": "爆發",
+    "name_hk": "爆發",
+    "name_cn": "爆发",
+    "name_jp": "バースト",
+    "name_en": "Burst",
+    "name_th": "เบิร์สต์"
+  }
+]
